@@ -1,0 +1,616 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+$card-radius: 16px; // same as the landing page panels
+
+// One card. Its size comes from --card, the width.
+.sandesh-card {
+  --card: 272px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: var(--card);
+  height: calc(var(--card) * 1.5);
+  border-radius: $card-radius;
+  overflow: hidden;
+  background: $color-background;
+  color: $color-foreground;
+  text-align: left;
+
+  &--back {
+    align-items: center;
+    justify-content: center;
+    background: $color-primary-light;
+    border: 1px solid #fed7aa;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid $color-primary;
+      border-radius: $radius-lg;
+    }
+  }
+
+  // The book from the logo, cut out of logo.png and tinted
+  &__mark {
+    width: calc(var(--card) * 0.42);
+    aspect-ratio: 3 / 2;
+    background: $color-primary-dark;
+    mask: url("/logo.png") left center / auto 100% no-repeat;
+  }
+
+  &__image {
+    position: relative;
+    flex: 0 0 46%;
+
+    img {
+      object-fit: cover;
+      object-position: 84% 30%;
+    }
+  }
+
+  &__path {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-xs;
+    padding: 4px 10px;
+    border-radius: $radius-sm;
+    background: $color-background;
+    color: $color-primary-text;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: $spacing-md 20px;
+  }
+
+  &__sanskrit {
+    font-size: $font-size-lg;
+    color: $color-primary-text;
+  }
+
+  &__message {
+    margin-top: $spacing-sm;
+    font-size: 22px;
+    font-weight: $font-weight-bold;
+    line-height: 1.35;
+    text-wrap: pretty;
+  }
+
+  &__ref {
+    margin-top: auto;
+    font-size: $font-size-sm;
+    color: $color-soft-text;
+  }
+}
+
+// Verse and practice beside a card
+.sandesh-meaning {
+  &__ref {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: $radius-sm;
+    background: $color-primary;
+    color: white;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__verse {
+    margin: $spacing-md 0 $spacing-lg;
+    font-size: $font-size-xl;
+    line-height: 1.7;
+  }
+
+  &__today strong {
+    display: block;
+    font-weight: $font-weight-semibold;
+    color: $color-primary-text;
+  }
+}
+
+.sandesh-tools {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+
+  &__button {
+    @include flex-center;
+    width: 48px;
+    height: 48px;
+    border-radius: $radius-full;
+    background: $color-secondary;
+    color: $color-primary-text;
+    @include smooth-transition(all);
+
+    &:hover {
+      background: $color-primary-lighter;
+    }
+
+    @include focus-visible;
+  }
+
+  &__note {
+    font-size: $font-size-sm;
+  }
+}
+
+// Stage: the site's painted hero with the deck on it
+.sandesh-stage {
+  &__painting {
+    animation: sandesh-fade 600ms ease-out;
+  }
+
+  &__overlay {
+    background: linear-gradient(
+      100deg,
+      rgba($color-primary-text, 0.97) 0%,
+      rgba($color-primary-text, 0.9) 45%,
+      rgba($color-primary, 0.6) 100%
+    );
+  }
+
+  &__container {
+    display: grid;
+    align-items: center;
+    gap: $spacing-2xl;
+    min-height: 560px;
+
+    @include tablet-up {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @include mobile {
+      gap: $spacing-lg;
+      padding-bottom: $spacing-2xl;
+    }
+  }
+
+  &__text {
+    color: white;
+
+    @include mobile {
+      order: 1;
+    }
+  }
+
+  &__kicker {
+    margin-bottom: $spacing-md;
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-tight;
+
+    @include mobile {
+      @include visually-hidden;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $spacing-md;
+    margin-top: $spacing-xl;
+  }
+
+  .sandesh-meaning {
+    animation: sandesh-rise 400ms 500ms ease-out both;
+
+    &__ref {
+      background: white;
+      color: $color-primary-text;
+    }
+
+    &__today strong {
+      color: $color-primary-lighter;
+    }
+  }
+
+  .sandesh-tools__button {
+    background: rgba(255, 255, 255, 0.95);
+
+    &:hover {
+      background: white;
+      transform: scale(1.06);
+    }
+  }
+
+  :focus-visible {
+    outline-color: white;
+  }
+
+  // On phones the drawn card comes first, then its meaning
+  @include mobile {
+    &--open .sandesh-stage__text {
+      order: 2;
+    }
+
+    &__actions .btn {
+      flex: 1 1 100%;
+      text-align: center;
+      justify-content: center;
+    }
+
+    .hero__title {
+      font-size: 36px;
+    }
+  }
+}
+
+.sandesh-deck {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 432px;
+  perspective: 1400px;
+  touch-action: pan-y;
+  user-select: none;
+
+  @include mobile {
+    order: 1;
+    min-height: 368px;
+
+    .sandesh-card {
+      --card: 228px;
+    }
+  }
+
+  &__fan {
+    @include button-reset;
+    position: relative;
+    width: 272px;
+    height: 408px;
+    touch-action: pan-y;
+
+    @include mobile {
+      width: 228px;
+      height: 342px;
+    }
+
+    &:disabled {
+      cursor: default;
+    }
+  }
+
+  // Nine backs held like a hand of cards
+  &__card {
+    --turn: calc((var(--i) - 4) * 5.5deg);
+    position: absolute;
+    inset: 0;
+    transform-origin: 50% 130%;
+    transform: rotate(var(--turn)) scale(0.88);
+    transition: transform 450ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    filter: drop-shadow(0 2px 4px rgba(124, 45, 18, 0.25));
+
+    @include mobile {
+      --turn: calc((var(--i) - 4) * 3.4deg);
+    }
+  }
+
+  &__fan:hover:not(:disabled) &__card {
+    transform: rotate(calc(var(--turn) * 1.14)) scale(0.88);
+  }
+
+  .sandesh-stage--shuffling &__card {
+    animation: sandesh-riffle 700ms cubic-bezier(0.5, 0.05, 0.3, 1) 2 both;
+    animation-delay: calc(var(--i) * 14ms);
+  }
+
+  &__drawn {
+    position: absolute;
+    animation: sandesh-lift 800ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    filter: drop-shadow(0 16px 24px rgba(124, 45, 18, 0.35));
+  }
+
+  &__flip {
+    position: relative;
+    transform-style: preserve-3d;
+    animation: sandesh-flip 800ms cubic-bezier(0.45, 0, 0.2, 1) both;
+
+    > * {
+      backface-visibility: hidden;
+    }
+
+    > .sandesh-card--back {
+      position: absolute;
+      inset: 0;
+      transform: rotateY(180deg);
+    }
+  }
+}
+
+@keyframes sandesh-riffle {
+  0%,
+  100% {
+    transform: translateY(calc(var(--i) * -2px)) scale(0.88);
+  }
+  35% {
+    transform: translate(calc(var(--side) * 84px), calc(var(--i) * -4px)) rotate(calc(var(--side) * 9deg)) scale(0.88);
+  }
+  60% {
+    transform: translate(calc(var(--side) * 64px), calc(var(--i) * -6px)) rotate(calc(var(--side) * 4deg)) scale(0.88);
+  }
+}
+
+@keyframes sandesh-lift {
+  from {
+    transform: translateY(24px) scale(0.88);
+  }
+  50% {
+    transform: translateY(-24px) scale(1.04);
+  }
+}
+
+@keyframes sandesh-flip {
+  from {
+    transform: rotateY(180deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes sandesh-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes sandesh-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+// Sections under a hero
+.sandesh-section {
+  @include container;
+  padding-top: $spacing-3xl;
+  padding-bottom: $spacing-3xl;
+
+  & + & {
+    padding-top: 0;
+  }
+
+  @include mobile {
+    padding-top: $spacing-2xl;
+    padding-bottom: $spacing-2xl;
+  }
+
+  &__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: $spacing-md;
+
+    h2 {
+      font-size: 32px;
+      font-weight: $font-weight-bold;
+      line-height: $line-height-tight;
+
+      @include mobile {
+        font-size: 28px;
+      }
+    }
+
+    > span {
+      flex-shrink: 0;
+      font-size: $font-size-xl;
+      font-weight: $font-weight-semibold;
+      color: $color-primary-text;
+    }
+  }
+
+  &__ask {
+    margin-top: $spacing-xl;
+  }
+
+  &__lead {
+    margin-top: $spacing-sm;
+    max-width: 640px;
+    color: $color-soft-text;
+  }
+}
+
+// The 52 cards
+.sandesh-album {
+  margin-top: $spacing-xl;
+  border-top: 1px solid $color-border;
+
+  &__row {
+    display: grid;
+    grid-template-columns: 184px 1fr;
+    gap: $spacing-lg;
+    padding: $spacing-lg 0;
+    border-bottom: 1px solid $color-border;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing-md;
+    }
+  }
+
+  &__head {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    align-content: center;
+    align-items: center;
+
+    svg {
+      color: $color-primary-dark;
+    }
+
+    h3 {
+      font-size: $font-size-xl;
+      font-weight: $font-weight-semibold;
+    }
+
+    p,
+    span {
+      grid-column: 2;
+      font-size: $font-size-sm;
+      color: $color-soft-text;
+    }
+
+    @include mobile {
+      grid-template-columns: 28px auto 1fr;
+
+      p {
+        grid-column: 2 / -1;
+        grid-row: 2;
+      }
+
+      span {
+        grid-column: 3;
+        grid-row: 1;
+        text-align: right;
+      }
+    }
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(13, 1fr);
+    gap: 6px;
+
+    @include tablet {
+      grid-template-columns: repeat(7, 1fr);
+    }
+
+    @include mobile {
+      grid-template-columns: repeat(7, 1fr);
+    }
+  }
+
+  &__card {
+    @include button-reset;
+    position: relative;
+    aspect-ratio: 2 / 3;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    border-radius: $radius-md;
+    overflow: hidden;
+    font-size: $font-size-sm;
+    background: $color-primary-light;
+    box-shadow: inset 0 0 0 1px #fed7aa;
+    color: $color-primary-text;
+
+    > span {
+      margin: auto;
+    }
+
+    &--open {
+      box-shadow: none;
+      @include smooth-transition(transform);
+
+      img {
+        object-fit: cover;
+        object-position: 84% 30%;
+      }
+
+      > span {
+        position: relative;
+        width: 100%;
+        margin: 0;
+        padding: 2px 0;
+        background: rgba(255, 255, 255, 0.92);
+        font-weight: $font-weight-semibold;
+        text-align: center;
+      }
+
+      > svg {
+        position: absolute;
+        top: 4px;
+        right: 4px;
+        color: $color-primary-dark;
+      }
+
+      &:hover {
+        transform: translateY(-4px);
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-primary-dark;
+        outline-offset: 2px;
+      }
+    }
+  }
+}
+
+.sandesh-dialog {
+  margin: auto;
+  width: min(768px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  border: none;
+  border-radius: $card-radius;
+  background: $color-background;
+  color: $color-foreground;
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+  }
+
+  &__content {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: $spacing-xl;
+    padding: $spacing-xl;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      justify-items: center;
+      padding: $spacing-lg;
+    }
+
+    > .sandesh-card {
+      border: 1px solid $color-border;
+    }
+  }
+
+  &__side {
+    padding-top: $spacing-lg;
+
+    @include mobile {
+      padding-top: 0;
+    }
+  }
+
+  &__close {
+    @include button-reset;
+    @include flex-center;
+    position: absolute;
+    top: $spacing-sm;
+    right: $spacing-sm;
+    z-index: 1;
+    width: 44px;
+    height: 44px;
+    color: $color-muted;
+
+    &:hover {
+      color: $color-primary;
+    }
+
+    @include focus-visible;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $spacing-md;
+    margin-top: $spacing-lg;
+  }
+}

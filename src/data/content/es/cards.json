@@ -1,0 +1,210 @@
+{
+  "karma-01": {
+    "message": "Tienes derecho a tu trabajo, nunca a sus resultados.",
+    "practice": "Haz hoy una tarea con toda tu atención, sin pensar en el resultado."
+  },
+  "karma-02": {
+    "message": "Mantén el equilibrio en el éxito y el fracaso: eso es yoga.",
+    "practice": "Mira con la misma calma un acierto y un tropiezo de hoy."
+  },
+  "karma-03": {
+    "message": "El yoga es la destreza en la acción.",
+    "practice": "Elige una tarea pequeña y hazla lo mejor que puedas."
+  },
+  "karma-04": {
+    "message": "En el buen camino, ningún esfuerzo se pierde.",
+    "practice": "Retoma hoy, solo cinco minutos, un buen hábito que habías dejado."
+  },
+  "karma-05": {
+    "message": "Actuar es mejor que no actuar.",
+    "practice": "Da el primer paso de esa tarea que has ido aplazando."
+  },
+  "karma-06": {
+    "message": "Haz siempre lo que debe hacerse, sin apego.",
+    "practice": "Ayuda hoy a alguien sin esperar nada a cambio."
+  },
+  "karma-07": {
+    "message": "La gente aprende de lo que haces.",
+    "practice": "Haz primero lo que te gustaría que hicieran los demás."
+  },
+  "karma-08": {
+    "message": "Mejor tu propio camino, aun imperfecto, que copiar el ajeno.",
+    "practice": "Suelta hoy una comparación con otra persona."
+  },
+  "karma-09": {
+    "message": "La sabiduría es guardar la calma interior en plena acción.",
+    "practice": "Detente un minuto en medio del trabajo y observa tu respiración."
+  },
+  "karma-10": {
+    "message": "Vive en el mundo sin que te moje, como la hoja del loto.",
+    "practice": "Si hoy te hiere un comentario, deja que resbale."
+  },
+  "karma-11": {
+    "message": "Es yogui quien cumple su deber sin depender del fruto.",
+    "practice": "Cumple hoy una responsabilidad sin quejarte."
+  },
+  "karma-12": {
+    "message": "Nadie que obra el bien llega a mal fin.",
+    "practice": "Haz hoy una buena acción en silencio y no se lo cuentes a nadie."
+  },
+  "karma-13": {
+    "message": "Tu propio trabajo puede ser una forma de adoración.",
+    "practice": "Ofrece la primera tarea del día antes de empezarla."
+  },
+  "bhakti-01": {
+    "message": "De la manera en que te acercas a mí, así te recibo.",
+    "practice": "Di hoy una oración breve con tus propias palabras."
+  },
+  "bhakti-02": {
+    "message": "Todo está ensartado en mí, como cuentas en un hilo.",
+    "practice": "Encuentra algo en común con alguien que veas hoy."
+  },
+  "bhakti-03": {
+    "message": "Sea cual sea la forma que adores, yo hago firme tu fe.",
+    "practice": "Escucha hoy con respeto a alguien que te hable de su fe."
+  },
+  "bhakti-04": {
+    "message": "Yo llevo la carga de quienes viven unidos a mí.",
+    "practice": "Escribe una preocupación y déjala por hoy en manos de Dios."
+  },
+  "bhakti-05": {
+    "message": "Acepto hasta una hoja o una flor, si se da con amor.",
+    "practice": "Regala hoy a alguien algo pequeño, con cariño."
+  },
+  "bhakti-06": {
+    "message": "Todo lo que hagas, hazlo como ofrenda a mí.",
+    "practice": "Empieza la comida de hoy con un momento de gratitud."
+  },
+  "bhakti-07": {
+    "message": "Soy igual con todos los seres; nadie me es ajeno.",
+    "practice": "Habla hoy con amabilidad a alguien con quien te cuesta tratar."
+  },
+  "bhakti-08": {
+    "message": "Quien se entrega a mí jamás se pierde.",
+    "practice": "Perdónate hoy un viejo error."
+  },
+  "bhakti-09": {
+    "message": "No odies a nadie; ten amistad y compasión con todos.",
+    "practice": "Deséale el bien, en silencio, a alguien que te haya molestado."
+  },
+  "bhakti-10": {
+    "message": "Amo a quien no perturba a nadie ni se deja perturbar.",
+    "practice": "Haz hoy una pequeña pausa antes de hablar."
+  },
+  "bhakti-11": {
+    "message": "Con la mente en mí, superarás todo obstáculo por mi gracia.",
+    "practice": "Acuérdate de Dios un instante antes de la parte más difícil del día."
+  },
+  "bhakti-12": {
+    "message": "Pon tu mente en mí y vendrás a mí, porque te amo.",
+    "practice": "Dedica hoy dos minutos al nombre que para ti es sagrado."
+  },
+  "bhakti-13": {
+    "message": "Ven a mí en busca de refugio; no te aflijas.",
+    "practice": "Suelta, solo por hoy, una cosa que no puedes controlar."
+  },
+  "jnana-01": {
+    "message": "El cuerpo cambia; quien habita en él, no.",
+    "practice": "Mira una foto de tu infancia y pregúntate: ¿qué no ha cambiado?"
+  },
+  "jnana-02": {
+    "message": "El ser interior nunca nace y nunca muere.",
+    "practice": "Comparte un buen recuerdo de alguien que ya no está."
+  },
+  "jnana-03": {
+    "message": "Ningún arma corta el ser interior; ningún fuego lo quema.",
+    "practice": "Recuerda un momento difícil del que ya saliste."
+  },
+  "jnana-04": {
+    "message": "Pregunta con humildad y quienes saben te guiarán.",
+    "practice": "Pregunta a alguien que sepa sobre algo que no entiendes."
+  },
+  "jnana-05": {
+    "message": "Nada purifica como el conocimiento.",
+    "practice": "Lee hoy algo valioso durante diez minutos."
+  },
+  "jnana-06": {
+    "message": "La fe lleva al conocimiento, y el conocimiento, a la paz.",
+    "practice": "Sigue hoy con lo que estás aprendiendo y confía en ello."
+  },
+  "jnana-07": {
+    "message": "Todo ser vivo es una parte eterna de mí.",
+    "practice": "Da hoy las gracias a alguien cuyo trabajo suele pasar inadvertido."
+  },
+  "jnana-08": {
+    "message": "Soy el atman que habita en el corazón de cada ser.",
+    "practice": "Escucha hoy a una persona hasta el final, sin interrumpir."
+  },
+  "jnana-09": {
+    "message": "Quien ve a Dios en todos no se daña ni a sí mismo.",
+    "practice": "Dite hoy una palabra dura menos."
+  },
+  "jnana-10": {
+    "message": "Vivo en el corazón de todos.",
+    "practice": "Cierra los ojos un minuto y escucha el silencio que hay en ti."
+  },
+  "jnana-11": {
+    "message": "Suelta el deseo, la ira y la codicia.",
+    "practice": "Observa cuál de los tres se te acercó más hoy."
+  },
+  "jnana-12": {
+    "message": "Lo que al principio amarga puede acabar siendo néctar.",
+    "practice": "Haz hoy un poco de algo que cuesta, pero te hace bien."
+  },
+  "jnana-13": {
+    "message": "Reflexiona a fondo y luego haz lo que elijas.",
+    "practice": "Escribe los dos lados de una decisión que tienes pendiente."
+  },
+  "dhyana-01": {
+    "message": "El gozo y la pena vienen y van; sopórtalos con paciencia.",
+    "practice": "Dile a lo que hoy te pesa: esto también pasará."
+  },
+  "dhyana-02": {
+    "message": "La mente firme no se agita en la pena ni ansía el placer.",
+    "practice": "Respira hondo tres veces antes de tu próxima reacción."
+  },
+  "dhyana-03": {
+    "message": "Recoge los sentidos como la tortuga recoge sus miembros.",
+    "practice": "Aléjate hoy del teléfono durante media hora."
+  },
+  "dhyana-04": {
+    "message": "Sin anhelo ni aversión, la mente encuentra claridad.",
+    "practice": "Mira hoy algo sin llamarlo bueno ni malo."
+  },
+  "dhyana-05": {
+    "message": "Sé como el océano: siempre llenándose, siempre en calma.",
+    "practice": "Deja pasar hoy un deseo fugaz sin seguirlo."
+  },
+  "dhyana-06": {
+    "message": "Soy el amigo de todo ser; saberlo te dará paz.",
+    "practice": "Si hoy sientes soledad, llama a alguien cercano."
+  },
+  "dhyana-07": {
+    "message": "Elévate por tus propias fuerzas; en ti tienes un amigo.",
+    "practice": "Háblate hoy como le hablarías a un buen amigo."
+  },
+  "dhyana-08": {
+    "message": "Come, duerme y trabaja con equilibrio.",
+    "practice": "Elige hoy una hora para acostarte y cúmplela."
+  },
+  "dhyana-09": {
+    "message": "La mente entrenada es una lámpara donde no sopla el viento.",
+    "practice": "Descansa la atención en una llama o en tu respiración dos minutos."
+  },
+  "dhyana-10": {
+    "message": "Adonde vaya la mente, tráela de vuelta con suavidad.",
+    "practice": "Cuando tu atención se escape, no te regañes; solo vuelve."
+  },
+  "dhyana-11": {
+    "message": "Siente como tuyas la alegría y la pena de los demás.",
+    "practice": "Pregunta hoy a alguien cómo está de verdad."
+  },
+  "dhyana-12": {
+    "message": "Con práctica, hasta la mente inquieta se puede dominar.",
+    "practice": "Empieza a sentarte en silencio cinco minutos al día, siempre a la misma hora."
+  },
+  "dhyana-13": {
+    "message": "Serenidad, dulzura y silencio son la disciplina de la mente.",
+    "practice": "Guarda hoy diez minutos de silencio."
+  }
+}

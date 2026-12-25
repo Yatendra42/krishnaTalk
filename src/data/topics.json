@@ -1,0 +1,379 @@
+[
+  {
+    "id": "result-anxiety",
+    "verses": [
+      "2.47",
+      "2.48",
+      "18.58"
+    ],
+    "next": [
+      "fear",
+      "restless-mind"
+    ]
+  },
+  {
+    "id": "exam",
+    "verses": [
+      "2.47",
+      "6.17",
+      "6.26"
+    ],
+    "next": [
+      "restless-mind",
+      "failure"
+    ]
+  },
+  {
+    "id": "job",
+    "verses": [
+      "18.46",
+      "2.50",
+      "3.19"
+    ],
+    "next": [
+      "result-anxiety",
+      "purpose"
+    ]
+  },
+  {
+    "id": "fear",
+    "verses": [
+      "2.40",
+      "18.66",
+      "4.10"
+    ],
+    "next": [
+      "result-anxiety",
+      "strength"
+    ]
+  },
+  {
+    "id": "anger",
+    "verses": [
+      "2.63",
+      "16.21",
+      "5.23"
+    ],
+    "next": [
+      "conflict",
+      "forgiveness"
+    ]
+  },
+  {
+    "id": "grief",
+    "verses": [
+      "2.20",
+      "2.13",
+      "2.22"
+    ],
+    "next": [
+      "soul",
+      "loneliness"
+    ]
+  },
+  {
+    "id": "sadness",
+    "verses": [
+      "2.14",
+      "6.5",
+      "2.56"
+    ],
+    "next": [
+      "loneliness",
+      "strength"
+    ]
+  },
+  {
+    "id": "confusion",
+    "verses": [
+      "2.7",
+      "18.63",
+      "3.35"
+    ],
+    "next": [
+      "purpose",
+      "fear"
+    ]
+  },
+  {
+    "id": "failure",
+    "verses": [
+      "2.40",
+      "6.40",
+      "2.48"
+    ],
+    "next": [
+      "result-anxiety",
+      "strength"
+    ]
+  },
+  {
+    "id": "restless-mind",
+    "verses": [
+      "6.35",
+      "6.26",
+      "6.19"
+    ],
+    "next": [
+      "meditation",
+      "habit"
+    ]
+  },
+  {
+    "id": "meditation",
+    "verses": [
+      "6.10",
+      "6.19",
+      "6.25"
+    ],
+    "next": [
+      "restless-mind",
+      "peace"
+    ]
+  },
+  {
+    "id": "loneliness",
+    "verses": [
+      "6.30",
+      "9.29",
+      "15.15"
+    ],
+    "next": [
+      "sadness",
+      "love"
+    ]
+  },
+  {
+    "id": "comparison",
+    "verses": [
+      "3.35",
+      "12.13"
+    ],
+    "next": [
+      "purpose",
+      "ego"
+    ]
+  },
+  {
+    "id": "conflict",
+    "verses": [
+      "12.15",
+      "17.15",
+      "6.32"
+    ],
+    "next": [
+      "anger",
+      "forgiveness"
+    ]
+  },
+  {
+    "id": "forgiveness",
+    "verses": [
+      "9.30",
+      "9.31",
+      "18.66"
+    ],
+    "next": [
+      "conflict",
+      "faith"
+    ]
+  },
+  {
+    "id": "habit",
+    "verses": [
+      "2.62",
+      "3.37",
+      "6.35"
+    ],
+    "next": [
+      "restless-mind",
+      "laziness"
+    ]
+  },
+  {
+    "id": "laziness",
+    "verses": [
+      "3.8",
+      "6.16",
+      "18.39"
+    ],
+    "next": [
+      "habit",
+      "purpose"
+    ]
+  },
+  {
+    "id": "purpose",
+    "verses": [
+      "3.35",
+      "18.46",
+      "3.19"
+    ],
+    "next": [
+      "job",
+      "confusion"
+    ]
+  },
+  {
+    "id": "ego",
+    "verses": [
+      "3.27",
+      "16.18",
+      "18.58"
+    ],
+    "next": [
+      "comparison",
+      "gratitude"
+    ]
+  },
+  {
+    "id": "money",
+    "verses": [
+      "16.21",
+      "17.20",
+      "2.70"
+    ],
+    "next": [
+      "peace",
+      "gratitude"
+    ]
+  },
+  {
+    "id": "faith",
+    "verses": [
+      "9.22",
+      "9.26",
+      "4.39"
+    ],
+    "next": [
+      "other-paths",
+      "peace"
+    ]
+  },
+  {
+    "id": "other-paths",
+    "verses": [
+      "4.11",
+      "7.21"
+    ],
+    "next": [
+      "faith",
+      "equality"
+    ]
+  },
+  {
+    "id": "soul",
+    "verses": [
+      "2.20",
+      "2.22",
+      "2.23"
+    ],
+    "next": [
+      "grief",
+      "karma"
+    ]
+  },
+  {
+    "id": "karma",
+    "verses": [
+      "2.47",
+      "3.19",
+      "4.18"
+    ],
+    "next": [
+      "purpose",
+      "result-anxiety"
+    ]
+  },
+  {
+    "id": "peace",
+    "verses": [
+      "2.70",
+      "2.66",
+      "5.29"
+    ],
+    "next": [
+      "meditation",
+      "gratitude"
+    ]
+  },
+  {
+    "id": "gratitude",
+    "verses": [
+      "9.27",
+      "17.16"
+    ],
+    "next": [
+      "peace",
+      "ego"
+    ]
+  },
+  {
+    "id": "love",
+    "verses": [
+      "12.13",
+      "9.29",
+      "2.14"
+    ],
+    "next": [
+      "loneliness",
+      "conflict"
+    ]
+  },
+  {
+    "id": "leadership",
+    "verses": [
+      "3.21",
+      "18.46"
+    ],
+    "next": [
+      "job",
+      "ego"
+    ]
+  },
+  {
+    "id": "balance",
+    "verses": [
+      "6.16",
+      "6.17",
+      "17.8"
+    ],
+    "next": [
+      "meditation",
+      "habit"
+    ]
+  },
+  {
+    "id": "equality",
+    "verses": [
+      "5.18",
+      "9.29"
+    ],
+    "next": [
+      "other-paths",
+      "ego"
+    ]
+  },
+  {
+    "id": "violence",
+    "verses": [
+      "16.2",
+      "16.3"
+    ],
+    "next": [
+      "anger",
+      "forgiveness"
+    ]
+  },
+  {
+    "id": "strength",
+    "verses": [
+      "6.5",
+      "2.40"
+    ],
+    "next": [
+      "fear",
+      "failure"
+    ]
+  }
+]

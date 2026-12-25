@@ -99,6 +99,7 @@
     display: flex;
     gap: $spacing-md;
     flex-wrap: wrap;
+    align-items: center;
   }
 }
 
@@ -114,6 +115,7 @@
 
   &--white {
     background: white;
+    border: 2px solid white; // same height as the outlined button beside it
     color: $color-primary;
     &:hover {
       transform: translateY(-2px);
@@ -135,12 +137,177 @@
       background: $color-primary-dark;
     }
   }
+  &--muted {
+    background: $color-secondary;
+    color: $color-foreground;
+    &:hover {
+      background: $color-border;
+    }
+  }
+  &--icon {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+  &:disabled {
+    cursor: default;
+    transform: none;
+    box-shadow: none;
+  }
   &--outline-white {
     border: 2px solid white;
     color: white;
     &:hover {
       background: rgba(255, 255, 255, 0.1);
     }
+  }
+}
+
+// Today's practice
+.landing-practice {
+  padding: $spacing-3xl $spacing-md 0;
+  text-align: center;
+
+  h2 {
+    font-size: 36px;
+    font-weight: $font-weight-bold;
+    margin: 0 0 $spacing-sm 0;
+
+    @include mobile {
+      font-size: 28px;
+    }
+  }
+
+  &__sub {
+    color: $color-muted;
+    margin: 0 0 $spacing-2xl 0;
+    font-size: 16px;
+  }
+
+  &__panel {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    border: 1px solid $color-border;
+    text-align: left;
+  }
+
+  &__steps {
+    display: grid;
+    gap: 1px;
+    background: $color-border;
+
+    @include tablet-up {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__step {
+    background: white;
+
+    > a,
+    > button {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      align-content: start;
+      width: 100%;
+      height: 100%;
+      padding: $spacing-xl $spacing-lg;
+      text-align: left;
+      @include smooth-transition(background);
+
+      &:hover {
+        background: $color-primary-light;
+
+        svg {
+          transform: translateX(4px);
+        }
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-primary;
+        outline-offset: -4px;
+      }
+    }
+
+    &--done > a,
+    &--done > button {
+      background: $color-primary-light;
+    }
+  }
+
+  &__num {
+    grid-row: span 3;
+    font-size: 28px;
+    font-weight: $font-weight-bold;
+    line-height: 1;
+    color: $color-primary;
+
+    svg,
+    a:hover & svg {
+      transform: none;
+    }
+  }
+
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
+    line-height: 1.3;
+  }
+
+  &__about {
+    margin: $spacing-xs 0 $spacing-md;
+    font-size: $font-size-md;
+    color: $color-soft-text;
+  }
+
+  &__go {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-xs;
+    font-size: 15px;
+    font-weight: $font-weight-semibold;
+    color: $color-primary-text;
+
+    svg {
+      @include smooth-transition(transform);
+    }
+  }
+
+  &__lamps {
+    @include flex-between;
+    gap: $spacing-lg;
+    padding: $spacing-lg;
+    border-top: 1px solid $color-border;
+    background: $color-muted-background;
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: -4px;
+    }
+
+    @include mobile {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  &__run {
+    font-size: $font-size-md;
+    color: $color-soft-text;
+
+    strong {
+      display: block;
+      font-size: $font-size-xl;
+      font-weight: $font-weight-semibold;
+      color: $color-foreground;
+    }
+  }
+
+  &__week {
+    display: flex;
+    justify-content: space-between;
+    gap: $spacing-md;
+    min-height: 52px;
   }
 }
 

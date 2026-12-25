@@ -10,6 +10,8 @@ export const viewport: Viewport = {
 };
 import '../../styles/globals.scss';
 import SmoothScrolling from '@/app/components/SmoothScrolling';
+import { AskKrishnaLauncher } from '@/app/components/AskKrishna';
+import { MilestoneNotice } from '@/app/components/MyJourney';
 import initTranslations from '@/i18n';
 import TranslationsProvider from '@/app/components/TranslationsProvider';
 
@@ -125,10 +127,12 @@ export default async function RootLayout({
             style={{ display: 'none', visibility: 'hidden' }}
           />
         </noscript>
-        <TranslationsProvider locale={locale} resources={resources} namespaces={['translation']}>
+        <TranslationsProvider locale={locale} resources={{ [locale]: resources[locale] }} namespaces={['translation']}>
           <SmoothScrolling>
             {children}
           </SmoothScrolling>
+          <AskKrishnaLauncher />
+          <MilestoneNotice />
         </TranslationsProvider>
       </body>
     </html>

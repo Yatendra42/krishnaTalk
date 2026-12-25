@@ -1,0 +1,148 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.journey-lamps {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  gap: $spacing-lg $spacing-sm;
+  min-height: 52px;
+  margin-top: $spacing-xl;
+
+  @include mobile {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
+
+.journey-chapters {
+  .landing-all__grid {
+    margin-bottom: 0;
+
+    @include tablet-up {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include desktop-up {
+      grid-template-columns: repeat(6, 1fr);
+    }
+  }
+
+  .landing-all__cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: $spacing-lg $spacing-md;
+
+    p {
+      margin-bottom: $spacing-md;
+      color: $color-soft-text;
+    }
+  }
+
+  .landing-all__num {
+    @include flex-center;
+    min-height: 36px;
+  }
+
+  .reading-progress__bar {
+    width: 100%;
+    margin-top: auto;
+  }
+}
+
+.journey-milestones {
+  display: grid;
+  column-gap: $spacing-2xl;
+  margin-top: $spacing-lg;
+  border-top: 1px solid $color-border;
+
+  @include desktop-up {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    min-height: 80px;
+    border-bottom: 1px solid $color-border;
+    color: $color-soft-text;
+    font-size: $font-size-md;
+
+    > svg {
+      flex-shrink: 0;
+      color: $color-muted-foreground;
+    }
+
+    strong {
+      display: block;
+      font-size: 16px;
+      font-weight: $font-weight-semibold;
+      color: $color-foreground;
+    }
+
+    &--done > svg,
+    &--done .journey-milestones__count {
+      color: $color-primary-dark;
+    }
+  }
+
+  &__count {
+    margin-left: auto;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.journey-reset {
+  color: $color-soft-text;
+
+  &__confirm {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $spacing-md;
+    margin-top: $spacing-md;
+
+    p {
+      flex-basis: 100%;
+      color: $color-foreground;
+      font-weight: $font-weight-medium;
+    }
+  }
+}
+
+.milestone-notice {
+  position: fixed;
+  top: 72px;
+  left: 0;
+  right: 0;
+  z-index: $z-modal + 1;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    padding: 12px $spacing-lg 12px $spacing-md;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    background: $color-background;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    font-size: $font-size-sm;
+    color: $color-soft-text;
+    pointer-events: auto;
+    animation: ask-open $transition-slow ease-out;
+  }
+
+  svg {
+    color: $color-primary-dark;
+  }
+
+  strong {
+    display: block;
+    font-size: 16px;
+    font-weight: $font-weight-semibold;
+    color: $color-foreground;
+  }
+}

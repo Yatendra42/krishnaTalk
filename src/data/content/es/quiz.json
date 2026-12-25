@@ -1,0 +1,488 @@
+[
+  {
+    "verse": "1.1",
+    "question": "¿De quién es la pregunta que abre la Gita?",
+    "options": [
+      "De Dhritarashtra",
+      "De Arjuna",
+      "De Duryodhana"
+    ]
+  },
+  {
+    "verse": "1.21",
+    "question": "¿Dónde pide Arjuna a Krishna que detenga el carro?",
+    "options": [
+      "Entre los dos ejércitos",
+      "A solas, frente a Bhishma",
+      "A la orilla del río"
+    ]
+  },
+  {
+    "verse": "1.47",
+    "question": "¿Qué hace Arjuna al final del primer capítulo?",
+    "options": [
+      "Deja su arco y sus flechas y se sienta en el carro",
+      "Da comienzo a la batalla",
+      "Se marcha al bosque"
+    ]
+  },
+  {
+    "verse": "2.47",
+    "question": "Según Krishna, ¿a qué tenemos derecho?",
+    "options": [
+      "A nuestro trabajo",
+      "A los frutos del trabajo",
+      "A decidir por los demás"
+    ]
+  },
+  {
+    "verse": "2.22",
+    "question": "¿Con qué se compara el cambio de cuerpo del ser?",
+    "options": [
+      "Con cambiarse la ropa gastada",
+      "Con un río que se seca",
+      "Con una lámpara que se apaga"
+    ]
+  },
+  {
+    "verse": "2.62",
+    "question": "¿Qué surge primero cuando alguien no deja de pensar en los objetos de los sentidos?",
+    "options": [
+      "El apego",
+      "El conocimiento",
+      "La paz"
+    ]
+  },
+  {
+    "verse": "3.8",
+    "question": "Según Krishna, ¿qué es mejor que no actuar?",
+    "options": [
+      "Actuar",
+      "Esperar",
+      "Discutir"
+    ]
+  },
+  {
+    "verse": "3.21",
+    "question": "¿Qué efecto tiene la conducta de una persona destacada?",
+    "options": [
+      "Los demás la siguen",
+      "No influye en nadie",
+      "La gente se aleja"
+    ]
+  },
+  {
+    "verse": "3.37",
+    "question": "¿A qué se llama aquí el enemigo?",
+    "options": [
+      "Al deseo y la ira",
+      "A un rey vecino",
+      "A la pobreza"
+    ]
+  },
+  {
+    "verse": "4.7",
+    "question": "¿Cuándo se manifiesta el Señor?",
+    "options": [
+      "Cuando el dharma se debilita y el adharma se alza",
+      "En cada luna llena",
+      "Solo después de ganar una guerra"
+    ]
+  },
+  {
+    "verse": "4.34",
+    "question": "¿Cómo se aconseja obtener el conocimiento?",
+    "options": [
+      "Con humildad, preguntas y servicio",
+      "Solo mediante el debate",
+      "Pagando por él"
+    ]
+  },
+  {
+    "verse": "4.38",
+    "question": "¿Qué purifica como ninguna otra cosa en este mundo?",
+    "options": [
+      "El conocimiento",
+      "La fama",
+      "La riqueza"
+    ]
+  },
+  {
+    "verse": "5.10",
+    "question": "¿Con qué se compara a quien actúa sin apego?",
+    "options": [
+      "Con la hoja del loto, que el agua no moja",
+      "Con una nube en el cielo",
+      "Con una piedra en la arena"
+    ]
+  },
+  {
+    "verse": "5.18",
+    "question": "¿Cómo miran los sabios a todos los seres?",
+    "options": [
+      "Con los mismos ojos",
+      "Con temor",
+      "Con lástima"
+    ]
+  },
+  {
+    "verse": "5.29",
+    "question": "¿Qué es el Señor, según este verso, para todos los seres?",
+    "options": [
+      "Un amigo",
+      "Un rey lejano",
+      "Un juez"
+    ]
+  },
+  {
+    "verse": "6.5",
+    "question": "¿Quién puede ser nuestro amigo y también nuestro enemigo?",
+    "options": [
+      "Uno mismo",
+      "La familia",
+      "El destino"
+    ]
+  },
+  {
+    "verse": "6.19",
+    "question": "¿Con qué se compara una mente dominada?",
+    "options": [
+      "Con una lámpara en un lugar sin viento",
+      "Con un río que fluye",
+      "Con un pájaro en vuelo"
+    ]
+  },
+  {
+    "verse": "6.35",
+    "question": "¿Cómo se domina la mente inquieta?",
+    "options": [
+      "Con práctica y desapego",
+      "Con fuerza e ira",
+      "Durmiendo más"
+    ]
+  },
+  {
+    "verse": "7.7",
+    "question": "¿Cómo está todo sostenido en el Señor?",
+    "options": [
+      "Como cuentas en un hilo",
+      "Como hojas en un árbol",
+      "Como estrellas en el cielo"
+    ]
+  },
+  {
+    "verse": "7.16",
+    "question": "¿Cuántas clases de personas adoran al Señor?",
+    "options": [
+      "Cuatro",
+      "Dos",
+      "Diez"
+    ]
+  },
+  {
+    "verse": "7.19",
+    "question": "¿Qué comprende la persona sabia al cabo de muchos nacimientos?",
+    "options": [
+      "Que Vasudeva lo es todo",
+      "Que el mundo no tiene sentido",
+      "Que solo la acción es real"
+    ]
+  },
+  {
+    "verse": "8.5",
+    "question": "¿Qué alcanza quien recuerda al Señor en el momento de la muerte?",
+    "options": [
+      "El estado de ser del Señor",
+      "Un reino",
+      "Una larga vida"
+    ]
+  },
+  {
+    "verse": "8.7",
+    "question": "¿Cuándo pide Krishna a Arjuna que lo recuerde?",
+    "options": [
+      "En todo momento",
+      "Solo por la mañana",
+      "Solo en las dificultades"
+    ]
+  },
+  {
+    "verse": "8.6",
+    "question": "¿Qué pasa con el estado de ser que se recuerda al final de la vida?",
+    "options": [
+      "Se llega a ese mismo estado",
+      "Se desvanece",
+      "Pasa a otras personas"
+    ]
+  },
+  {
+    "verse": "9.22",
+    "question": "¿Quién provee a quienes están siempre unidos al Señor?",
+    "options": [
+      "El Señor mismo",
+      "Su familia",
+      "Nadie"
+    ]
+  },
+  {
+    "verse": "9.26",
+    "question": "¿Qué se acepta cuando se ofrece con devoción?",
+    "options": [
+      "Una hoja, una flor, un fruto o agua",
+      "Solo oro",
+      "Solo un gran sacrificio"
+    ]
+  },
+  {
+    "verse": "9.29",
+    "question": "¿Cómo es el Señor con todos los seres?",
+    "options": [
+      "Igual con todos",
+      "Amigo solo de los reyes",
+      "Distante con todos"
+    ]
+  },
+  {
+    "verse": "10.20",
+    "question": "¿Qué dice ser el Señor en el corazón de todos los seres?",
+    "options": [
+      "El atman",
+      "El miedo",
+      "Solo un recuerdo"
+    ]
+  },
+  {
+    "verse": "10.35",
+    "question": "Entre las estaciones, ¿cuál dice ser el Señor?",
+    "options": [
+      "La primavera",
+      "El invierno",
+      "La estación de lluvias"
+    ]
+  },
+  {
+    "verse": "10.25",
+    "question": "Entre los sacrificios, ¿cuál dice ser el Señor?",
+    "options": [
+      "La repetición silenciosa de un nombre sagrado",
+      "El sacrificio del caballo",
+      "La consagración de un rey"
+    ]
+  },
+  {
+    "verse": "11.8",
+    "question": "¿Qué le da Krishna a Arjuna para que vea la forma cósmica?",
+    "options": [
+      "Una vista divina",
+      "Un carro nuevo",
+      "Una caracola"
+    ]
+  },
+  {
+    "verse": "11.12",
+    "question": "¿Con qué se compara el resplandor de la forma cósmica?",
+    "options": [
+      "Con mil soles que salen a la vez",
+      "Con la luna llena",
+      "Con lámparas encendidas"
+    ]
+  },
+  {
+    "verse": "11.33",
+    "question": "¿Qué le pide Krishna a Arjuna que sea?",
+    "options": [
+      "Tan solo el instrumento",
+      "Un maestro de reyes",
+      "Un renunciante"
+    ]
+  },
+  {
+    "verse": "12.13",
+    "question": "¿Cuál es la primera cualidad del devoto querido?",
+    "options": [
+      "No odiar a ningún ser",
+      "Hacer grandes donaciones",
+      "Guardar largos ayunos"
+    ]
+  },
+  {
+    "verse": "12.15",
+    "question": "¿Quién le es querido al Señor?",
+    "options": [
+      "Quien no perturba a nadie ni se deja perturbar",
+      "Quien más habla",
+      "Quien vive en soledad"
+    ]
+  },
+  {
+    "verse": "12.9",
+    "question": "¿Qué camino queda si la mente no logra mantenerse fija en el Señor?",
+    "options": [
+      "La práctica constante",
+      "Abandonar el esfuerzo",
+      "Mudarse a otra tierra"
+    ]
+  },
+  {
+    "verse": "13.2",
+    "question": "¿Cómo se llama al cuerpo en este capítulo?",
+    "options": [
+      "El campo",
+      "Un carro",
+      "Una casa"
+    ]
+  },
+  {
+    "verse": "13.29",
+    "question": "¿Qué no hace quien ve al Señor por igual en todos?",
+    "options": [
+      "Dañarse a sí mismo",
+      "Trabajar",
+      "Hacer preguntas"
+    ]
+  },
+  {
+    "verse": "13.34",
+    "question": "¿Cómo ilumina el ser al cuerpo?",
+    "options": [
+      "Como el sol ilumina el mundo entero",
+      "Como el rayo ilumina el cielo",
+      "Como la luna ilumina el mar"
+    ]
+  },
+  {
+    "verse": "14.5",
+    "question": "¿Qué tres cualidades nacen de la naturaleza?",
+    "options": [
+      "Sattva, rajas y tamas",
+      "Deseo, ira y codicia",
+      "Agua, fuego y aire"
+    ]
+  },
+  {
+    "verse": "14.17",
+    "question": "¿Qué surge de sattva?",
+    "options": [
+      "El conocimiento",
+      "La codicia",
+      "La pereza"
+    ]
+  },
+  {
+    "verse": "14.24",
+    "question": "¿Cómo recibe el reproche y la alabanza quien ha trascendido las cualidades?",
+    "options": [
+      "Por igual",
+      "Con ira ante el reproche",
+      "Con deseo de alabanza"
+    ]
+  },
+  {
+    "verse": "15.1",
+    "question": "¿Con qué árbol se compara el mundo?",
+    "options": [
+      "Con un ashvattha (higuera sagrada) invertido",
+      "Con un mango cargado de fruta",
+      "Con un bambú seco"
+    ]
+  },
+  {
+    "verse": "15.7",
+    "question": "Según Krishna, ¿qué es cada ser viviente?",
+    "options": [
+      "Una porción eterna del Señor",
+      "Solo un sirviente",
+      "Solo un reflejo"
+    ]
+  },
+  {
+    "verse": "15.15",
+    "question": "¿Dónde está asentado el Señor?",
+    "options": [
+      "En el corazón de todos",
+      "Solo en las montañas",
+      "Solo en los templos"
+    ]
+  },
+  {
+    "verse": "16.1",
+    "question": "¿Qué cualidad abre la lista de las cualidades divinas?",
+    "options": [
+      "La ausencia de miedo",
+      "La riqueza",
+      "La elocuencia"
+    ]
+  },
+  {
+    "verse": "16.21",
+    "question": "¿Cuáles son las tres puertas del infierno?",
+    "options": [
+      "El deseo, la ira y la codicia",
+      "El hambre, la sed y el sueño",
+      "El nacimiento, la enfermedad y la muerte"
+    ]
+  },
+  {
+    "verse": "16.24",
+    "question": "¿Qué se señala como guía de lo que se debe y no se debe hacer?",
+    "options": [
+      "Las escrituras",
+      "La opinión de la gente",
+      "La orden del rey"
+    ]
+  },
+  {
+    "verse": "17.2",
+    "question": "¿Cuántas clases de fe se describen?",
+    "options": [
+      "Tres",
+      "Cinco",
+      "Siete"
+    ]
+  },
+  {
+    "verse": "17.15",
+    "question": "¿A qué se llama austeridad del habla?",
+    "options": [
+      "A decir lo veraz, agradable y beneficioso",
+      "A hablar en voz alta",
+      "A no hablar nunca"
+    ]
+  },
+  {
+    "verse": "17.20",
+    "question": "¿Cuándo es sáttvico un regalo?",
+    "options": [
+      "Cuando se da por deber, sin esperar nada a cambio",
+      "Cuando se da para lucirse",
+      "Cuando se da de mala gana"
+    ]
+  },
+  {
+    "verse": "18.37",
+    "question": "¿Cómo es la felicidad sáttvica al principio y al final?",
+    "options": [
+      "Como veneno al principio y como néctar al final",
+      "Como néctar al principio y como veneno al final",
+      "Siempre igual"
+    ]
+  },
+  {
+    "verse": "18.63",
+    "question": "Después de enseñárselo todo, ¿qué le dice Krishna a Arjuna?",
+    "options": [
+      "Reflexiona y luego haz lo que elijas",
+      "Obedece sin pensar",
+      "Vuelve ya a tu casa"
+    ]
+  },
+  {
+    "verse": "18.66",
+    "question": "¿Qué le asegura Krishna a Arjuna?",
+    "options": [
+      "Te libraré de todos los pecados",
+      "Nunca sentirás dolor",
+      "Obtendrás grandes riquezas"
+    ]
+  }
+]

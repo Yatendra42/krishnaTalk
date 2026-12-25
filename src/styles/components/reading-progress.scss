@@ -1,0 +1,196 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.lamp {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-xs;
+  font-size: $font-size-sm;
+  color: $color-soft-text;
+
+  svg {
+    color: $color-muted-foreground;
+  }
+
+  &--lit svg {
+    color: $color-primary-dark;
+  }
+
+  &--today {
+    font-weight: $font-weight-bold;
+    color: $color-primary-text;
+  }
+}
+
+.reading-progress {
+  margin-top: $spacing-md;
+
+  &__bar {
+    display: block;
+    height: 4px;
+    border-radius: $radius-full;
+    background: $color-primary-lighter;
+    overflow: hidden;
+
+    > span {
+      display: block;
+      height: 100%;
+      background: $color-primary;
+      transform-origin: left;
+      @include smooth-transition(transform, $transition-slow);
+    }
+  }
+
+  &__text {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+    margin-top: $spacing-sm;
+    font-size: $font-size-sm;
+    color: $color-soft-text;
+  }
+}
+
+.continue-reading {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: $spacing-xs $spacing-lg;
+  margin-bottom: $spacing-xl;
+  padding: $spacing-md $spacing-lg;
+  border: 1px solid #fed7aa;
+  border-radius: $radius-lg;
+  background: $color-primary-light;
+  @include smooth-transition(background);
+
+  &:hover {
+    background: $color-primary-lighter;
+  }
+
+  @include focus-visible;
+
+  &__label {
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    color: $color-primary-text;
+  }
+
+  &__meta {
+    font-size: $font-size-sm;
+    color: $color-soft-text;
+  }
+
+  &__meta + &__meta {
+    display: none;
+  }
+
+  svg {
+    color: $color-primary-text;
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr auto;
+
+    > :not(svg) {
+      grid-column: 1;
+    }
+
+    svg {
+      grid-area: 1 / 2 / span 3;
+    }
+  }
+}
+
+// Shares the look of a verse card
+.chapter-quiz {
+  > p {
+    line-height: $line-height-relaxed;
+  }
+
+  > .btn {
+    margin-top: $spacing-lg;
+  }
+
+  &__title {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+  }
+
+  &__question {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__options {
+    display: grid;
+    margin: $spacing-lg 0;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    overflow: hidden;
+  }
+
+  &__option {
+    @include flex-between;
+    gap: $spacing-md;
+    min-height: 56px;
+    padding: $spacing-md;
+    text-align: left;
+    color: $color-foreground;
+    @include smooth-transition(background);
+
+    & + & {
+      border-top: 1px solid $color-border;
+    }
+
+    &:hover:not(:disabled) {
+      background: $color-primary-light;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-primary;
+      outline-offset: -2px;
+    }
+
+    &:disabled {
+      cursor: default;
+      color: $color-soft-text;
+    }
+
+    &--right:disabled {
+      background: #f0fdf4;
+      color: #14532d;
+      font-weight: $font-weight-semibold;
+    }
+
+    &--wrong:disabled {
+      background: $color-secondary;
+      text-decoration: line-through;
+    }
+  }
+
+  &__foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $spacing-sm $spacing-lg;
+    min-height: 48px;
+
+    a:not(.btn) {
+      color: $color-primary-text;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    button:last-child:not(:first-child) {
+      margin-left: auto;
+    }
+
+    @include mobile {
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  }
+}

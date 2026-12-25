@@ -1,6 +1,8 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
+import { useProgress } from '@/services/progressService';
 
 interface VerseNavigatorProps {
     currentVerse?: number;
@@ -9,6 +11,8 @@ interface VerseNavigatorProps {
 }
 
 export function VerseNavigator({ currentVerse = 1, totalVerses, chapterNumber }: VerseNavigatorProps) {
+    const { t } = useTranslation();
+    const { read } = useProgress();
     const [activeVerse, setActiveVerse] = useState(currentVerse);
 
     const handleVerseClick = (verseNum: number) => {
@@ -28,7 +32,7 @@ export function VerseNavigator({ currentVerse = 1, totalVerses, chapterNumber }:
         <aside className="verse-navigator">
             <div className="verse-navigator__sticky">
                 <div className="verse-navigator__header">
-                    <h2 className="verse-navigator__title">Chapter {chapterNumber}</h2>
+                    <h2 className="verse-navigator__title">{t('chapter.label', { number: chapterNumber })}</h2>
                     <span className="verse-navigator__counter">{activeVerse}/{totalVerses}</span>
                 </div>
 
@@ -38,8 +42,8 @@ export function VerseNavigator({ currentVerse = 1, totalVerses, chapterNumber }:
                             key={verseNum}
                             onClick={() => handleVerseClick(verseNum)}
                             className={`verse-navigator__button ${verseNum === activeVerse ? 'verse-navigator__button--active' : ''
-                                }`}
-                            aria-label={`Go to verse ${verseNum}`}
+                                } ${read[`${chapterNumber}.${verseNum}`] ? 'verse-navigator__button--read' : ''}`}
+                            aria-label={t('verse.goTo', { verse: verseNum })}
                         >
                             {verseNum}
                         </button>

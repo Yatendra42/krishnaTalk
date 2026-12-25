@@ -1,0 +1,366 @@
+[
+  {
+    "id": "karma-01",
+    "path": "karma",
+    "number": 1,
+    "verse": "2.47",
+    "sanskrit": "कर्मण्येवाधिकारस्ते"
+  },
+  {
+    "id": "karma-02",
+    "path": "karma",
+    "number": 2,
+    "verse": "2.48",
+    "sanskrit": "समत्वं योग उच्यते"
+  },
+  {
+    "id": "karma-03",
+    "path": "karma",
+    "number": 3,
+    "verse": "2.50",
+    "sanskrit": "योगः कर्मसु कौशलम्"
+  },
+  {
+    "id": "karma-04",
+    "path": "karma",
+    "number": 4,
+    "verse": "2.40",
+    "sanskrit": "नेहाभिक्रमनाशोऽस्ति"
+  },
+  {
+    "id": "karma-05",
+    "path": "karma",
+    "number": 5,
+    "verse": "3.8",
+    "sanskrit": "कर्म ज्यायो ह्यकर्मणः"
+  },
+  {
+    "id": "karma-06",
+    "path": "karma",
+    "number": 6,
+    "verse": "3.19",
+    "sanskrit": "असक्तो ह्याचरन्कर्म"
+  },
+  {
+    "id": "karma-07",
+    "path": "karma",
+    "number": 7,
+    "verse": "3.21",
+    "sanskrit": "यद्यदाचरति श्रेष्ठः"
+  },
+  {
+    "id": "karma-08",
+    "path": "karma",
+    "number": 8,
+    "verse": "3.35",
+    "sanskrit": "श्रेयान्स्वधर्मो विगुणः"
+  },
+  {
+    "id": "karma-09",
+    "path": "karma",
+    "number": 9,
+    "verse": "4.18",
+    "sanskrit": "कर्मण्यकर्म यः पश्येत्"
+  },
+  {
+    "id": "karma-10",
+    "path": "karma",
+    "number": 10,
+    "verse": "5.10",
+    "sanskrit": "पद्मपत्रमिवाम्भसा"
+  },
+  {
+    "id": "karma-11",
+    "path": "karma",
+    "number": 11,
+    "verse": "6.1",
+    "sanskrit": "कार्यं कर्म करोति यः"
+  },
+  {
+    "id": "karma-12",
+    "path": "karma",
+    "number": 12,
+    "verse": "6.40",
+    "sanskrit": "नहि कल्याणकृत्कश्चित्"
+  },
+  {
+    "id": "karma-13",
+    "path": "karma",
+    "number": 13,
+    "verse": "18.46",
+    "sanskrit": "स्वकर्मणा तमभ्यर्च्य"
+  },
+  {
+    "id": "bhakti-01",
+    "path": "bhakti",
+    "number": 1,
+    "verse": "4.11",
+    "sanskrit": "ये यथा मां प्रपद्यन्ते"
+  },
+  {
+    "id": "bhakti-02",
+    "path": "bhakti",
+    "number": 2,
+    "verse": "7.7",
+    "sanskrit": "सूत्रे मणिगणा इव"
+  },
+  {
+    "id": "bhakti-03",
+    "path": "bhakti",
+    "number": 3,
+    "verse": "7.21",
+    "sanskrit": "तामेव विदधाम्यहम्"
+  },
+  {
+    "id": "bhakti-04",
+    "path": "bhakti",
+    "number": 4,
+    "verse": "9.22",
+    "sanskrit": "योगक्षेमं वहाम्यहम्"
+  },
+  {
+    "id": "bhakti-05",
+    "path": "bhakti",
+    "number": 5,
+    "verse": "9.26",
+    "sanskrit": "पत्रं पुष्पं फलं तोयं"
+  },
+  {
+    "id": "bhakti-06",
+    "path": "bhakti",
+    "number": 6,
+    "verse": "9.27",
+    "sanskrit": "तत्कुरुष्व मदर्पणम्"
+  },
+  {
+    "id": "bhakti-07",
+    "path": "bhakti",
+    "number": 7,
+    "verse": "9.29",
+    "sanskrit": "समोऽहं सर्वभूतेषु"
+  },
+  {
+    "id": "bhakti-08",
+    "path": "bhakti",
+    "number": 8,
+    "verse": "9.31",
+    "sanskrit": "न मे भक्तः प्रणश्यति"
+  },
+  {
+    "id": "bhakti-09",
+    "path": "bhakti",
+    "number": 9,
+    "verse": "12.13",
+    "sanskrit": "मैत्रः करुण एव च"
+  },
+  {
+    "id": "bhakti-10",
+    "path": "bhakti",
+    "number": 10,
+    "verse": "12.15",
+    "sanskrit": "यस्मान्नोद्विजते लोकः"
+  },
+  {
+    "id": "bhakti-11",
+    "path": "bhakti",
+    "number": 11,
+    "verse": "18.58",
+    "sanskrit": "मत्प्रसादात्तरिष्यसि"
+  },
+  {
+    "id": "bhakti-12",
+    "path": "bhakti",
+    "number": 12,
+    "verse": "18.65",
+    "sanskrit": "मामेवैष्यसि सत्यं ते"
+  },
+  {
+    "id": "bhakti-13",
+    "path": "bhakti",
+    "number": 13,
+    "verse": "18.66",
+    "sanskrit": "मामेकं शरणं व्रज"
+  },
+  {
+    "id": "jnana-01",
+    "path": "jnana",
+    "number": 1,
+    "verse": "2.13",
+    "sanskrit": "धीरस्तत्र न मुह्यति"
+  },
+  {
+    "id": "jnana-02",
+    "path": "jnana",
+    "number": 2,
+    "verse": "2.20",
+    "sanskrit": "न हन्यते हन्यमाने शरीरे"
+  },
+  {
+    "id": "jnana-03",
+    "path": "jnana",
+    "number": 3,
+    "verse": "2.23",
+    "sanskrit": "नैनं छिन्दन्ति शस्त्राणि"
+  },
+  {
+    "id": "jnana-04",
+    "path": "jnana",
+    "number": 4,
+    "verse": "4.34",
+    "sanskrit": "परिप्रश्नेन सेवया"
+  },
+  {
+    "id": "jnana-05",
+    "path": "jnana",
+    "number": 5,
+    "verse": "4.38",
+    "sanskrit": "न हि ज्ञानेन सदृशं पवित्रम्"
+  },
+  {
+    "id": "jnana-06",
+    "path": "jnana",
+    "number": 6,
+    "verse": "4.39",
+    "sanskrit": "श्रद्धावाँल्लभते ज्ञानम्"
+  },
+  {
+    "id": "jnana-07",
+    "path": "jnana",
+    "number": 7,
+    "verse": "15.7",
+    "sanskrit": "ममैवांशो जीवलोके"
+  },
+  {
+    "id": "jnana-08",
+    "path": "jnana",
+    "number": 8,
+    "verse": "10.20",
+    "sanskrit": "अहमात्मा गुडाकेश"
+  },
+  {
+    "id": "jnana-09",
+    "path": "jnana",
+    "number": 9,
+    "verse": "13.29",
+    "sanskrit": "न हिनस्त्यात्मनाऽऽत्मानम्"
+  },
+  {
+    "id": "jnana-10",
+    "path": "jnana",
+    "number": 10,
+    "verse": "15.15",
+    "sanskrit": "सर्वस्य चाहं हृदि सन्निविष्टः"
+  },
+  {
+    "id": "jnana-11",
+    "path": "jnana",
+    "number": 11,
+    "verse": "16.21",
+    "sanskrit": "कामः क्रोधस्तथा लोभः"
+  },
+  {
+    "id": "jnana-12",
+    "path": "jnana",
+    "number": 12,
+    "verse": "18.37",
+    "sanskrit": "परिणामेऽमृतोपमम्"
+  },
+  {
+    "id": "jnana-13",
+    "path": "jnana",
+    "number": 13,
+    "verse": "18.63",
+    "sanskrit": "यथेच्छसि तथा कुरु"
+  },
+  {
+    "id": "dhyana-01",
+    "path": "dhyana",
+    "number": 1,
+    "verse": "2.14",
+    "sanskrit": "आगमापायिनोऽनित्याः"
+  },
+  {
+    "id": "dhyana-02",
+    "path": "dhyana",
+    "number": 2,
+    "verse": "2.56",
+    "sanskrit": "दुःखेष्वनुद्विग्नमनाः"
+  },
+  {
+    "id": "dhyana-03",
+    "path": "dhyana",
+    "number": 3,
+    "verse": "2.58",
+    "sanskrit": "कूर्मोऽङ्गानीव सर्वशः"
+  },
+  {
+    "id": "dhyana-04",
+    "path": "dhyana",
+    "number": 4,
+    "verse": "2.64",
+    "sanskrit": "प्रसादमधिगच्छति"
+  },
+  {
+    "id": "dhyana-05",
+    "path": "dhyana",
+    "number": 5,
+    "verse": "2.70",
+    "sanskrit": "स शान्तिमाप्नोति"
+  },
+  {
+    "id": "dhyana-06",
+    "path": "dhyana",
+    "number": 6,
+    "verse": "5.29",
+    "sanskrit": "सुहृदं सर्वभूतानाम्"
+  },
+  {
+    "id": "dhyana-07",
+    "path": "dhyana",
+    "number": 7,
+    "verse": "6.5",
+    "sanskrit": "उद्धरेदात्मनाऽऽत्मानम्"
+  },
+  {
+    "id": "dhyana-08",
+    "path": "dhyana",
+    "number": 8,
+    "verse": "6.17",
+    "sanskrit": "युक्ताहारविहारस्य"
+  },
+  {
+    "id": "dhyana-09",
+    "path": "dhyana",
+    "number": 9,
+    "verse": "6.19",
+    "sanskrit": "यथा दीपो निवातस्थः"
+  },
+  {
+    "id": "dhyana-10",
+    "path": "dhyana",
+    "number": 10,
+    "verse": "6.26",
+    "sanskrit": "यतो यतो निश्चरति"
+  },
+  {
+    "id": "dhyana-11",
+    "path": "dhyana",
+    "number": 11,
+    "verse": "6.32",
+    "sanskrit": "आत्मौपम्येन सर्वत्र"
+  },
+  {
+    "id": "dhyana-12",
+    "path": "dhyana",
+    "number": 12,
+    "verse": "6.35",
+    "sanskrit": "अभ्यासेन तु कौन्तेय"
+  },
+  {
+    "id": "dhyana-13",
+    "path": "dhyana",
+    "number": 13,
+    "verse": "17.16",
+    "sanskrit": "मनःप्रसादः सौम्यत्वम्"
+  }
+]
