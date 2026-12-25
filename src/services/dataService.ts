@@ -48,7 +48,7 @@ class DataService {
         }
 
         // Prevent multiple simultaneous fetches
-        if (this.dataPromises[locale]) {
+        if (locale in this.dataPromises) {
             return this.dataPromises[locale];
         }
 
