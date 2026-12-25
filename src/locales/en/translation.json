@@ -1,7 +1,7 @@
 {
   "language": "English",
   "welcome": "Welcome to GitaTalks",
-  "select_language": "Select Language",
+  "select_language": "Select language",
   "nav": {
     "home": "Home",
     "chapters": "Chapters",
@@ -9,7 +9,10 @@
     "cards": "Krishna Sandesh",
     "ask": "Ask Krishna",
     "journey": "My Journey",
-    "search": "Search verses..."
+    "search": "Search verses...",
+    "main": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
   "verse": {
     "share": "Share Verse",
@@ -19,7 +22,18 @@
     "copied": "Copied!",
     "mark": "Mark as read",
     "read": "Read",
-    "ref": "Chapter {{chapter}}, Verse {{verse}}"
+    "ref": "Chapter {{chapter}}, Verse {{verse}}",
+    "label": "Verse {{id}}",
+    "goTo": "Go to verse {{verse}}",
+    "translation": "TRANSLATION",
+    "explanation": "Commentary",
+    "more": "Read full commentary",
+    "less": "Show less",
+    "playSanskrit": "Play Sanskrit",
+    "playTranslation": "Play translation",
+    "playing": "Playing",
+    "shareTitle": "Bhagavad Gita Verse {{id}}",
+    "shareMore": "Read more at: {{url}}"
   },
   "progress": {
     "of": "{{read}} of {{total}} verses read",
@@ -98,13 +112,30 @@
   "care": {
     "crisis1": "I am concerned about you after reading that. No verse right now; you come first.",
     "crisis2": "Are you safe right now? If you are thinking of hurting yourself, please talk to a person now. Move away from anything you could use, and ask someone you trust to be with you.",
-    "manas": "Call Tele-MANAS on 14416",
-    "manasNote": "Free in India, day and night, in many languages",
-    "emergency": "In immediate danger: 112",
     "elsewhere": "Outside India, find your country's number at findahelpline.com.",
     "danger1": "What you wrote is serious, and it is not your fault.",
     "danger2": "If you are in danger now, call 112. Go somewhere safe and tell someone you trust.",
-    "women": "Women's helpline: 181"
+    "crisisCalls": [
+      {
+        "number": "14416",
+        "label": "Call Tele-MANAS on 14416",
+        "note": "Free in India, day and night, in many languages"
+      },
+      {
+        "number": "112",
+        "label": "In immediate danger: 112"
+      }
+    ],
+    "dangerCalls": [
+      {
+        "number": "112",
+        "label": "112"
+      },
+      {
+        "number": "181",
+        "label": "Women's helpline: 181"
+      }
+    ]
   },
   "practice": {
     "title": "Today’s Practice",
@@ -189,5 +220,110 @@
       "name": "The whole Gita",
       "how": "Finish all 18 chapters"
     }
+  },
+  "meta": {
+    "home": "Bhagavad Gita | Discover Eternal Wisdom",
+    "homeAbout": "Read all 18 chapters with Sanskrit verses, audio, and commentary.",
+    "site": "Bhagavad Gita",
+    "explore": "Explore All Chapters",
+    "about": "About",
+    "notFound": "Chapter Not Found"
+  },
+  "home": {
+    "title": "Complete Bhagavad Gita Teachings & Spiritual Wisdom",
+    "kicker": "Whole Geeta Is Here",
+    "lead": "Discover timeless Krishna wisdom, Bhagavad Gita shlokas, spiritual teachings, and life-changing insights in one modern platform.",
+    "read": "Read Gita",
+    "explore": "Explore",
+    "soundOn": "Turn sound on",
+    "soundOff": "Turn sound off",
+    "companion": "Your Complete Study Companion",
+    "companionLead": "Everything you need to understand the Bhagavad Gita",
+    "text": "Complete Sacred Text",
+    "textLead": "Access all 700 verses across 18 chapters with original Sanskrit, accurate transliteration, and clear English translations",
+    "tagSanskrit": "Sanskrit",
+    "tagLanguage": "English",
+    "tagAudio": "Audio",
+    "krishna": "A copy of the Bhagavad Gita with prayer beads",
+    "statChapters": "Chapters",
+    "statVerses": "Verses",
+    "statHours": "Hrs",
+    "statReaders": "Readers",
+    "journey": "A Journey Through Divine Wisdom",
+    "journeyLead": "Explore the sacred chapters that have guided millions through life",
+    "foundation": "Foundation",
+    "philosophy": "Philosophy",
+    "practice": "Practice",
+    "start": "Start Reading",
+    "all": "Explore All 18 Chapters",
+    "viewAll": "View All Chapters",
+    "cta": "Begin Your Spiritual Journey Today",
+    "ctaLead": "Start reading the eternal wisdom of the Bhagavad Gita",
+    "song": "The Song of the Divine",
+    "songLead": "The Bhagavad Gita is a 700-verse Hindu scripture that is part of the ancient Sanskrit epic Mahabharata. It presents a conversation between Prince Arjuna and Lord Krishna on the battlefield of Kurukshetra."
+  },
+  "explore": {
+    "title": "Explore All Chapters",
+    "lead": "The Bhagavad Gita consists of 18 chapters, each exploring different aspects of life, duty, and spirituality."
+  },
+  "chapter": {
+    "label": "Chapter {{number}}",
+    "image": "Chapter {{number}} illustration",
+    "verses": "{{total}} verses",
+    "versesHere": "({{total}} verses in this chapter)",
+    "about": "About this chapter",
+    "all": "All Chapters",
+    "list": "Chapters",
+    "open": "Open chapters menu",
+    "nav": "Chapter navigation",
+    "showing": "Showing {{shown}} of {{total}} verses",
+    "more": "Load More Verses"
+  },
+  "audio": {
+    "title": "Bhagavad Gita Audio",
+    "label": "Sanskrit Audio",
+    "generating": "Generating Audio...",
+    "now": "Playing: {{section}}",
+    "sanskrit": "Sanskrit Verse",
+    "transliteration": "Transliteration",
+    "translation": "Translation",
+    "commentary": "Commentary",
+    "play": "Play",
+    "pause": "Pause",
+    "seek": "Seek",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "volume": "Volume",
+    "failed": "Failed to generate speech audio. Please try again."
+  },
+  "footer": {
+    "about": "About",
+    "aboutText": "The Bhagavad Gita is a 700-verse Hindu scripture that is part of the epic Mahabharata, containing a conversation between Prince Arjuna and Lord Krishna.",
+    "links": "Quick Links",
+    "resources": "Resources",
+    "glossary": "Glossary",
+    "commentary": "Commentary",
+    "downloads": "Downloads",
+    "rights": "All rights reserved.",
+    "made": "Website designed and developed by"
+  },
+  "about": {
+    "title": "About the Bhagavad Gita",
+    "what": "What is the Bhagavad Gita?",
+    "what1": "The Bhagavad Gita, often referred to as the Gita, is a 700-verse Hindu scripture that is part of the epic Mahabharata. It is a sacred text of the Hindu religion and is considered one of the most important spiritual classics.",
+    "what2": "The Gita is set in a narrative framework of a dialogue between Pandava prince Arjuna and his guide and charioteer Krishna. At the start of the Dharma Yuddha (righteous war) between Pandavas and Kauravas, Arjuna is filled with moral dilemma and despair about the violence and death the war will cause.",
+    "key": "Key Teachings",
+    "karma": "Karma Yoga:",
+    "karmaText": "The path of selfless action without attachment to results",
+    "bhakti": "Bhakti Yoga:",
+    "bhaktiText": "The path of devotion and love for the divine",
+    "jnana": "Jnana Yoga:",
+    "jnanaText": "The path of knowledge and wisdom",
+    "dharma": "Dharma:",
+    "dharmaText": "Understanding one's duty and righteous path in life",
+    "structure": "Structure",
+    "structureText": "The Bhagavad Gita is composed of 18 chapters, each focusing on different aspects of life, duty, and spirituality. The chapters progress from Arjuna's initial confusion and despair to his eventual understanding and acceptance of his dharma.",
+    "relevance": "Universal Relevance",
+    "relevanceText": "While rooted in Hindu philosophy, the Bhagavad Gita's teachings on duty, righteousness, and the nature of reality have universal appeal. It has been studied and revered by people of all backgrounds seeking wisdom on how to live a meaningful and purposeful life."
   }
 }

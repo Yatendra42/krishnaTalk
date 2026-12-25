@@ -7,11 +7,12 @@ import {
   CHAPTER_TOTALS, chapterRead, chaptersDone, currentRun, dayKey, milestones, onMilestone, resetProgress, savingWorks, useLastDays, useProgress,
   type MilestoneId,
 } from '@/services/progressService';
+import type { Card } from '@/services/gitaContent';
 import { useGitaLocale } from '@/hooks/useGitaLocale';
 import { Diya } from './GitaIcons';
 import { CardAlbum } from './SandeshCard';
 
-export function MyJourney({ titles }: { titles: string[] }) {
+export function MyJourney({ titles, cards }: { titles: string[]; cards: Card[] }) {
   const { t, path } = useGitaLocale();
   const progress = useProgress();
   const days = useLastDays(28);
@@ -89,7 +90,7 @@ export function MyJourney({ titles }: { titles: string[] }) {
           <h2>{t('cards.found')}</h2>
           <span>{t('cards.count', { count: Object.keys(progress.cards).length })}</span>
         </div>
-        <CardAlbum />
+        <CardAlbum cards={cards} />
       </section>
 
       <section className="sandesh-section journey-reset">

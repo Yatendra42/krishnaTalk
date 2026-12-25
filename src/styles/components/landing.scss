@@ -99,6 +99,7 @@
     display: flex;
     gap: $spacing-md;
     flex-wrap: wrap;
+    align-items: center;
   }
 }
 
@@ -114,6 +115,7 @@
 
   &--white {
     background: white;
+    border: 2px solid white; // same height as the outlined button beside it
     color: $color-primary;
     &:hover {
       transform: translateY(-2px);

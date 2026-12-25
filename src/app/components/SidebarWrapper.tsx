@@ -2,8 +2,10 @@
 
 import { useState, useEffect } from 'react';
 import { Menu, X, BookOpen } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 export function SidebarWrapper({ children }: { children: React.ReactNode }) {
+  const { t } = useTranslation();
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
@@ -32,10 +34,10 @@ export function SidebarWrapper({ children }: { children: React.ReactNode }) {
       <button 
         className="sidebar-mobile-toggle" 
         onClick={() => setIsOpen(true)}
-        aria-label="Open chapters menu"
+        aria-label={t('chapter.open')}
       >
         <BookOpen width={20} height={20} />
-        <span>Chapters</span>
+        <span>{t('chapter.list')}</span>
       </button>
 
       <div 
@@ -46,11 +48,11 @@ export function SidebarWrapper({ children }: { children: React.ReactNode }) {
       
       <div className={`sidebar-wrapper ${isOpen ? 'sidebar-wrapper--open' : ''}`}>
         <div className="sidebar-wrapper__header">
-          <h3>Chapters</h3>
+          <h3>{t('chapter.list')}</h3>
           <button 
             className="sidebar-wrapper__close" 
             onClick={() => setIsOpen(false)}
-            aria-label="Close menu"
+            aria-label={t('nav.closeMenu')}
           >
             <X width={24} height={24} />
           </button>

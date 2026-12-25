@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Bookmark, Check, Share2, X } from 'lucide-react';
-import { cards, chapterImage, chapterOf, loadVerses, PATHS, type Card } from '@/services/gitaContent';
+import { chapterImage, chapterOf, loadVerses, PATHS, type Card } from '@/services/gitaContent';
 import { toggleSaved, useProgress } from '@/services/progressService';
 import { useGitaLocale } from '@/hooks/useGitaLocale';
 import { PathIcon } from './GitaIcons';
@@ -20,7 +20,7 @@ export function CardBack() {
 
 /** Front of a card: the painting of its own chapter above Krishna's message. */
 export function CardFace({ card }: { card: Card }) {
-  const { t, lang, verseLabel } = useGitaLocale();
+  const { t, verseLabel } = useGitaLocale();
   return (
     <div className="sandesh-card">
       <div className="sandesh-card__image">
@@ -31,7 +31,7 @@ export function CardFace({ card }: { card: Card }) {
       </div>
       <div className="sandesh-card__body">
         <p className="sandesh-card__sanskrit" lang="sa">{card.sanskrit}</p>
-        <p className="sandesh-card__message">{card.message[lang]}</p>
+        <p className="sandesh-card__message">{card.message}</p>
         <p className="sandesh-card__ref">{verseLabel(card.verse)}</p>
       </div>
     </div>
@@ -78,7 +78,7 @@ export function CardMeaning({ card }: { card: Card }) {
       <p className="sandesh-meaning__verse">{verse ?? '\u00a0'}</p>
       <p className="sandesh-meaning__today">
         <strong>{t('cards.today')}</strong>
-        {card.practice[lang]}
+        {card.practice}
       </p>
     </div>
   );
@@ -86,13 +86,13 @@ export function CardMeaning({ card }: { card: Card }) {
 
 /** Save and share, as round buttons. */
 export function CardTools({ card }: { card: Card }) {
-  const { t, lang, verseLabel } = useGitaLocale();
+  const { t, verseLabel } = useGitaLocale();
   const { saved } = useProgress();
   const [note, setNote] = useState('');
   const isSaved = saved.includes(card.id);
 
   const handleShare = async () => {
-    const result = await shareMessage(`${card.sanskrit}\n${card.message[lang]}\n${verseLabel(card.verse)} · GitaTalks`);
+    const result = await shareMessage(`${card.sanskrit}\n${card.message}\n${verseLabel(card.verse)} · GitaTalks`);
     if (result === 'shared') return;
     setNote(t(result === 'copied' ? 'cards.copied' : 'cards.copyFailed'));
     setTimeout(() => setNote(''), 2500);
@@ -113,8 +113,8 @@ export function CardTools({ card }: { card: Card }) {
 }
 
 /** All 52 cards in four rows of 13. Received ones show their painting and open again. */
-export function CardAlbum() {
-  const { t, lang } = useGitaLocale();
+export function CardAlbum({ cards }: { cards: Card[] }) {
+  const { t } = useGitaLocale();
   const progress = useProgress();
   const [open, setOpen] = useState<Card | null>(null);
 
@@ -138,8 +138,8 @@ export function CardAlbum() {
                     key={card.id}
                     className="sandesh-album__card sandesh-album__card--open"
                     onClick={() => setOpen(card)}
-                    aria-label={card.message[lang]}
-                    title={card.message[lang]}
+                    aria-label={card.message}
+                    title={card.message}
                   >
                     <Image src={chapterImage(chapterOf(card.verse))} alt="" fill sizes="240px" unoptimized />
                     <span>{card.verse}</span>

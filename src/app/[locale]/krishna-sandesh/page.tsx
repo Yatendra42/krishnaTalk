@@ -1,18 +1,19 @@
-import type { Metadata } from 'next';
 import { Header } from '@/app/components/Header';
 import { Footer } from '@/app/components/Footer';
 import { KrishnaSandesh } from '@/app/components/KrishnaSandesh';
+import { loadCards, toLang } from '@/services/gitaContent';
+import { pageMetadata } from '@/lib/pageMetadata';
 
-export const metadata: Metadata = {
-  title: 'Krishna Sandesh | 52 Messages from the Bhagavad Gita',
-  description: 'Shuffle 52 cards and receive one message from Krishna in the Bhagavad Gita, with its verse and a small practice for the day.',
-};
+type Props = { params: Promise<{ locale: string }> };
 
-export default function KrishnaSandeshPage() {
+export const generateMetadata = ({ params }: Props) => pageMetadata(params, 'cards.title', 'cards.lead');
+
+export default async function KrishnaSandeshPage({ params }: Props) {
+  const { locale } = await params;
   return (
     <div className="page-wrapper">
       <Header />
-      <KrishnaSandesh />
+      <KrishnaSandesh cards={await loadCards(toLang(locale))} />
       <Footer />
     </div>
   );

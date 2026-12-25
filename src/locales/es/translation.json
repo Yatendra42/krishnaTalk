@@ -1,5 +1,337 @@
 {
-  "language": "Spanish (Español)",
-  "welcome": "Welcome to GitaTalks (Placeholder)",
-  "select_language": "Select Language (Placeholder)"
+  "language": "Español",
+  "welcome": "Te damos la bienvenida a GitaTalks",
+  "select_language": "Elegir idioma",
+  "nav": {
+    "home": "Inicio",
+    "chapters": "Capítulos",
+    "about": "Acerca de",
+    "cards": "Mensajes de Krishna",
+    "ask": "Pregunta a Krishna",
+    "journey": "Mi camino",
+    "search": "Buscar versos...",
+    "main": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "verse": {
+    "share": "Compartir",
+    "bookmark": "Guardar",
+    "saved": "Guardado",
+    "copy": "Copiar texto",
+    "copied": "Copiado",
+    "mark": "Marcar como leído",
+    "read": "Leído",
+    "ref": "Capítulo {{chapter}}, verso {{verse}}",
+    "label": "Verso {{id}}",
+    "goTo": "Ir al verso {{verse}}",
+    "translation": "Traducción",
+    "explanation": "Comentario",
+    "more": "Leer el comentario completo",
+    "less": "Mostrar menos",
+    "playSanskrit": "Escuchar en sánscrito",
+    "playTranslation": "Escuchar la traducción",
+    "playing": "Reproduciendo",
+    "shareTitle": "Bhagavad Gita, verso {{id}}",
+    "shareMore": "Sigue leyendo en: {{url}}"
+  },
+  "progress": {
+    "of": "{{read}} de {{total}} versos leídos",
+    "continue": "Seguir leyendo"
+  },
+  "cards": {
+    "title": "Mensajes de Krishna",
+    "lead": "52 cartas, cada una con un mensaje de Krishna en la Gita. Aquieta la mente, baraja y deja que el mensaje que recibas te acompañe durante el día.",
+    "shuffle": "Barajar las cartas",
+    "again": "Barajar de nuevo",
+    "shuffling": "Barajando las cartas",
+    "today": "Para hoy",
+    "readVerse": "Leer el verso completo",
+    "save": "Guardar este mensaje",
+    "unsave": "Quitar de guardados",
+    "share": "Compartir este mensaje",
+    "copied": "Mensaje copiado",
+    "copyFailed": "No se pudo copiar",
+    "yours": "Tu mensaje",
+    "found": "Mensajes que has recibido",
+    "foundLead": "Cada vez que barajas se abre un mensaje nuevo. Abre cualquiera de los que ya recibiste para volver a leerlo.",
+    "count": "{{count}} de 52",
+    "notYet": "Aún sin recibir",
+    "close": "Cerrar la carta",
+    "noText": "No se pudo cargar la traducción. Abre el verso completo para leerla."
+  },
+  "paths": {
+    "karma": {
+      "name": "Karma",
+      "about": "El camino de la acción"
+    },
+    "bhakti": {
+      "name": "Bhakti",
+      "about": "El camino de la devoción"
+    },
+    "jnana": {
+      "name": "Jnana",
+      "about": "El camino del conocimiento"
+    },
+    "dhyana": {
+      "name": "Dhyana",
+      "about": "El camino de la mente en calma"
+    }
+  },
+  "ask": {
+    "title": "Pregunta a Krishna",
+    "lead": "Escribe lo que tienes en mente. La respuesta viene de los versos de la Gita.",
+    "demo": "Demo",
+    "note": "Esto es una demo. Quien responde no es Krishna, sino una guía al estilo de una IA que elige versos relacionados con tu pregunta.",
+    "hello": "Namasté. ¿Qué tienes hoy en mente?",
+    "privacy": "Tu pregunta se queda en este navegador y no se envía a ningún sitio.",
+    "placeholder": "Escribe tu pregunta",
+    "send": "Enviar",
+    "close": "Cerrar",
+    "you": "Preguntaste",
+    "thinking": "Buscando entre los versos",
+    "tryNow": "Prueba esto ahora",
+    "nearest": "Los versos más cercanos a tus palabras:",
+    "thisVerse": "Aquí tienes ese verso:",
+    "about": "No soy Krishna. Soy una guía al estilo de una IA, basada en la Gita y todavía en fase de demo. Busco versos que se relacionen con tu pregunta y te los muestro.",
+    "greet": "Namasté. Escribe con tus propias palabras lo que tienes en mente.",
+    "thanks": "Que tengas un buen día. Vuelve cuando quieras.",
+    "none": "No encontré un verso que encaje con esta pregunta. Prueba con otras palabras o elige una de estas:",
+    "failed": "No se pudieron cargar los versos. Revisa tu conexión e inténtalo de nuevo.",
+    "stay": "Solo soy una demo, y para esto necesitas a una persona a tu lado. Por favor, llama ahora al número de arriba o a alguien en quien confíes.",
+    "back": "Estoy a salvo, volver al chat de la Gita",
+    "topics": "Otras personas también preguntan",
+    "new": "Nueva conversación",
+    "says": {
+      "krishna": "Krishna dice",
+      "arjuna": "Arjuna dice",
+      "sanjaya": "Sanjaya dice",
+      "dhritarashtra": "Dhritarashtra dice"
+    }
+  },
+  "care": {
+    "crisis1": "Lo que has escrito me hace preocuparme por ti. Ahora no es momento de versos: primero estás tú.",
+    "crisis2": "¿Estás a salvo en este momento? Si estás pensando en hacerte daño, por favor, habla ahora mismo con una persona. Aléjate de cualquier cosa que pudieras usar y pide a alguien de confianza que se quede contigo.",
+    "elsewhere": "Si estás en otro país, busca su número en findahelpline.com.",
+    "danger1": "Lo que has escrito es grave, y no es culpa tuya.",
+    "danger2": "Si estás en peligro ahora, llama al número de emergencias de tu país. Ve a un lugar seguro y cuéntaselo a alguien de confianza.",
+    "crisisCalls": [
+      {
+        "number": "024",
+        "label": "España: llama al 024",
+        "note": "Gratis y confidencial, las 24 horas"
+      },
+      {
+        "number": "112",
+        "label": "Peligro inmediato en España: 112"
+      },
+      {
+        "number": "911",
+        "label": "Peligro inmediato en México: 911"
+      }
+    ],
+    "dangerCalls": [
+      {
+        "number": "112",
+        "label": "España: 112"
+      },
+      {
+        "number": "911",
+        "label": "México: 911"
+      },
+      {
+        "number": "016",
+        "label": "España, violencia de género: 016"
+      }
+    ]
+  },
+  "practice": {
+    "title": "Práctica de hoy",
+    "lead": "Tres pequeños pasos, unos minutos. Enciende la lámpara del día.",
+    "read": "Lee un verso",
+    "readGo": "Abrir el verso",
+    "card": "Recibe un mensaje",
+    "cardSub": "Una de las 52 cartas, para ti",
+    "cardGo": "Barajar las cartas",
+    "ask": "Pregunta lo que tienes en mente",
+    "askSub": "Una respuesta desde los versos",
+    "askGo": "Preguntar a Krishna",
+    "done": "Hecho por hoy",
+    "run_one": "{{count}} lámpara encendida",
+    "run_other": "{{count}} lámparas seguidas",
+    "none": "Enciende hoy tu primera lámpara",
+    "rule": "Si te saltas un día, la hilera no se rompe."
+  },
+  "quiz": {
+    "title": "Reflexiona sobre este capítulo",
+    "lead": "Tres preguntas, sin límite de tiempo. Cada respuesta muestra su verso.",
+    "start": "Empezar",
+    "right": "Correcto",
+    "wrong": "La respuesta correcta está marcada arriba en verde",
+    "next": "Siguiente pregunta",
+    "finish": "Terminar",
+    "again": "Intentar de nuevo",
+    "nextChapter": "Siguiente capítulo",
+    "of": "Pregunta {{at}} de {{total}}",
+    "all": "Las tres correctas. El capítulo va calando en ti.",
+    "some": "Aciertos: {{score}} de {{total}}. Vuelve a leer los versos e inténtalo otra vez."
+  },
+  "journey": {
+    "title": "Mi camino",
+    "lead": "Lo que has leído, los mensajes que recibiste y las lámparas que encendiste, en un solo lugar.",
+    "lamps": "Lámparas seguidas",
+    "verses": "Versos leídos",
+    "cards": "Mensajes recibidos",
+    "chapters": "Capítulos terminados",
+    "lampsTitle": "Hilera de lámparas",
+    "lampsLead": "Cada día que lees un verso o sacas una carta se enciende una lámpara.",
+    "path": "El camino de los 18 capítulos",
+    "milestones": "Logros",
+    "stored": "Todo esto se guarda en este navegador. Si borras los datos del navegador, también se borrará.",
+    "storedOff": "Este navegador no permite guardar tu progreso, así que se perderá cuando cierres la página.",
+    "reset": "Borrar mi progreso",
+    "resetAsk": "Se borrará todo tu progreso y no podrás recuperarlo.",
+    "resetYes": "Sí, borrar",
+    "cancel": "Conservarlo",
+    "reached": "Nuevo logro"
+  },
+  "milestones": {
+    "diya1": {
+      "name": "Primera lámpara",
+      "how": "Lee tu primer verso o saca tu primera carta"
+    },
+    "diya7": {
+      "name": "Siete lámparas",
+      "how": "Vuelve en siete días distintos"
+    },
+    "diya21": {
+      "name": "Veintiuna lámparas",
+      "how": "Vuelve en veintiún días distintos"
+    },
+    "chapter1": {
+      "name": "Primer capítulo",
+      "how": "Lee todos los versos de un capítulo"
+    },
+    "mala": {
+      "name": "Un japa mala",
+      "how": "Lee 108 versos"
+    },
+    "path": {
+      "name": "Un camino completo",
+      "how": "Recibe los 13 mensajes de un mismo camino"
+    },
+    "deck": {
+      "name": "Todos los mensajes",
+      "how": "Recibe los 52 mensajes"
+    },
+    "gita": {
+      "name": "La Gita completa",
+      "how": "Termina los 18 capítulos"
+    }
+  },
+  "meta": {
+    "home": "Bhagavad Gita | Descubre la sabiduría eterna",
+    "homeAbout": "Lee los 18 capítulos con versos en sánscrito, audio y comentarios.",
+    "site": "Bhagavad Gita",
+    "explore": "Todos los capítulos",
+    "about": "Acerca de la Gita",
+    "notFound": "Capítulo no encontrado"
+  },
+  "home": {
+    "title": "La Bhagavad Gita completa: enseñanzas y sabiduría espiritual",
+    "kicker": "Toda la Gita está aquí",
+    "lead": "La sabiduría intemporal de Krishna, los versos de la Bhagavad Gita, enseñanzas espirituales y reflexiones que cambian la vida, en un solo lugar.",
+    "read": "Leer la Gita",
+    "explore": "Explorar",
+    "soundOn": "Activar el sonido",
+    "soundOff": "Desactivar el sonido",
+    "companion": "Tu compañía para estudiar la Gita",
+    "companionLead": "Todo lo que necesitas para comprender la Bhagavad Gita",
+    "text": "El texto sagrado completo",
+    "textLead": "Lee los 700 versos de los 18 capítulos con el sánscrito original, una transliteración fiel y una traducción clara al español",
+    "tagSanskrit": "Sánscrito",
+    "tagLanguage": "Español",
+    "tagAudio": "Audio",
+    "krishna": "Un ejemplar de la Bhagavad Gita con un rosario de cuentas",
+    "statChapters": "Capítulos",
+    "statVerses": "Versos",
+    "statHours": "Horas",
+    "statReaders": "Lectores",
+    "journey": "Un viaje por la sabiduría divina",
+    "journeyLead": "Explora los capítulos sagrados que han guiado la vida de millones de personas",
+    "foundation": "Fundamentos",
+    "philosophy": "Filosofía",
+    "practice": "Práctica",
+    "start": "Empezar a leer",
+    "all": "Explorar los 18 capítulos",
+    "viewAll": "Ver todos los capítulos",
+    "cta": "Comienza hoy tu camino espiritual",
+    "ctaLead": "Empieza a leer la sabiduría eterna de la Bhagavad Gita",
+    "song": "El canto divino",
+    "songLead": "La Bhagavad Gita es una escritura hindú de 700 versos que forma parte del Mahabharata, la antigua epopeya en sánscrito. Presenta una conversación entre el príncipe Arjuna y el Señor Krishna en el campo de batalla de Kurukshetra."
+  },
+  "explore": {
+    "title": "Todos los capítulos",
+    "lead": "La Bhagavad Gita tiene 18 capítulos, y cada uno explora un aspecto distinto de la vida, el deber y la espiritualidad."
+  },
+  "chapter": {
+    "label": "Capítulo {{number}}",
+    "image": "Ilustración del capítulo {{number}}",
+    "verses": "{{total}} versos",
+    "versesHere": "({{total}} versos en este capítulo)",
+    "about": "Sobre este capítulo",
+    "all": "Todos los capítulos",
+    "list": "Capítulos",
+    "open": "Abrir el menú de capítulos",
+    "nav": "Navegación por capítulos",
+    "showing": "Mostrando {{shown}} de {{total}} versos",
+    "more": "Cargar más versos"
+  },
+  "audio": {
+    "title": "Audio de la Bhagavad Gita",
+    "label": "Audio en sánscrito",
+    "generating": "Generando el audio...",
+    "now": "Reproduciendo: {{section}}",
+    "sanskrit": "Verso en sánscrito",
+    "transliteration": "Transliteración",
+    "translation": "Traducción",
+    "commentary": "Comentario",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "seek": "Avanzar o retroceder",
+    "mute": "Silenciar",
+    "unmute": "Activar el sonido",
+    "volume": "Volumen",
+    "failed": "No se pudo generar el audio. Inténtalo de nuevo."
+  },
+  "footer": {
+    "about": "Acerca de",
+    "aboutText": "La Bhagavad Gita es una escritura hindú de 700 versos que forma parte de la epopeya Mahabharata y contiene una conversación entre el príncipe Arjuna y el Señor Krishna.",
+    "links": "Enlaces rápidos",
+    "resources": "Recursos",
+    "glossary": "Glosario",
+    "commentary": "Comentarios",
+    "downloads": "Descargas",
+    "rights": "Todos los derechos reservados.",
+    "made": "Sitio web diseñado y desarrollado por"
+  },
+  "about": {
+    "title": "Acerca de la Bhagavad Gita",
+    "what": "¿Qué es la Bhagavad Gita?",
+    "what1": "La Bhagavad Gita, a menudo llamada simplemente la Gita, es una escritura hindú de 700 versos que forma parte de la epopeya Mahabharata. Es un texto sagrado del hinduismo y se considera uno de los clásicos espirituales más importantes.",
+    "what2": "La Gita se presenta como un diálogo entre el príncipe pandava Arjuna y Krishna, su guía y auriga. Al comienzo del Dharma Yuddha (guerra justa) entre los Pandavas y los Kauravas, a Arjuna lo invaden el dilema moral y la desesperación ante la violencia y la muerte que traerá la guerra.",
+    "key": "Enseñanzas principales",
+    "karma": "Karma yoga:",
+    "karmaText": "El camino de la acción desinteresada, sin apego a los resultados",
+    "bhakti": "Bhakti yoga:",
+    "bhaktiText": "El camino de la devoción y el amor a lo divino",
+    "jnana": "Jnana yoga:",
+    "jnanaText": "El camino del conocimiento y la sabiduría",
+    "dharma": "Dharma:",
+    "dharmaText": "Comprender el propio deber y el camino recto en la vida",
+    "structure": "Estructura",
+    "structureText": "La Bhagavad Gita se compone de 18 capítulos, cada uno centrado en un aspecto distinto de la vida, el deber y la espiritualidad. Los capítulos avanzan desde la confusión y la desesperación iniciales de Arjuna hasta que comprende y acepta su dharma.",
+    "relevance": "Un mensaje universal",
+    "relevanceText": "Aunque tiene sus raíces en la filosofía hindú, lo que la Bhagavad Gita enseña sobre el deber, la rectitud y la naturaleza de la realidad llega a todo el mundo. La han estudiado y venerado personas de todos los orígenes que buscan cómo vivir una vida con sentido y propósito."
+  }
 }

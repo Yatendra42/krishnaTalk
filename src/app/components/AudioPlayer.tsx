@@ -1,6 +1,7 @@
 'use client';
 
 import { Play, Pause, Volume2, VolumeX, Loader2 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useAudio } from '@/hooks/useAudio';
 import { audioService } from '@/services/audioService';
 import { useAudio as useAudioContext } from '@/contexts/AudioContext';
@@ -13,6 +14,7 @@ interface AudioPlayerProps {
 }
 
 export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
+  const { t } = useTranslation();
   const { currentText, isPlaying: contextIsPlaying, pause: contextPause, resume: contextResume, currentSection, currentVerse } = useAudioContext();
   const [activeUrl, setActiveUrl] = useState<string | undefined>(undefined);
   const [isGenerating, setIsGenerating] = useState(false);
@@ -133,15 +135,9 @@ export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
   };
 
   const getLabel = () => {
-    if (isGenerating) return 'Generating Audio...';
+    if (isGenerating) return t('audio.generating');
     if (currentSection) {
-      const labels = {
-        sanskrit: 'Sanskrit Verse',
-        transliteration: 'Transliteration',
-        translation: 'Translation',
-        commentary: 'Commentary'
-      };
-      return `Playing: ${labels[currentSection]}`;
+      return t('audio.now', { section: t(`audio.${currentSection}`) });
     }
     return '';
   };
@@ -163,7 +159,7 @@ export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
           <button
             onClick={handleTogglePlay}
             className="audio-player__play-button"
-            aria-label={isPlaying ? 'Pause' : 'Play'}
+            aria-label={t(isPlaying ? 'audio.pause' : 'audio.play')}
             disabled={isLoading || isGenerating || !activeUrl}
           >
             {isGenerating || (isLoading && activeUrl) ? (
@@ -177,10 +173,10 @@ export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
 
           <div className="audio-player__info">
             <div className="audio-player__info-title">
-              {currentVerse ? `Verse ${currentVerse}` : 'Bhagavad Gita Audio'}
+              {currentVerse ? t('verse.label', { id: currentVerse }) : t('audio.title')}
             </div>
             <div className="audio-player__info-label">
-              {getLabel() || label || 'Select a section to hear audio'}
+              {getLabel() || label}
             </div>
           </div>
 
@@ -197,7 +193,7 @@ export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
                 value={currentTime}
                 onChange={handleSeek}
                 className="audio-player__progress-bar-input"
-                aria-label="Seek"
+                aria-label={t('audio.seek')}
                 disabled={!activeUrl}
               />
               <div
@@ -217,7 +213,7 @@ export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
             <button
               onClick={toggleMute}
               className="audio-player__volume-button"
-              aria-label={isMuted ? 'Unmute' : 'Mute'}
+              aria-label={t(isMuted ? 'audio.unmute' : 'audio.mute')}
             >
               {isMuted || volume === 0 ? (
                 <VolumeX aria-hidden="true" />
@@ -235,7 +231,7 @@ export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
                 value={isMuted ? 0 : volume}
                 onChange={handleVolumeChange}
                 className="audio-player__volume-bar-input"
-                aria-label="Volume"
+                aria-label={t('audio.volume')}
               />
               <div
                 className="audio-player__volume-bar-fill"
@@ -250,7 +246,7 @@ export function AudioPlayer({ verseNumber, label }: AudioPlayerProps) {
         </div>
         {showError && isTts && (
           <div className="audio-player__error">
-            Failed to generate speech audio. Please try again.
+            {t('audio.failed')}
           </div>
         )}
       </div>

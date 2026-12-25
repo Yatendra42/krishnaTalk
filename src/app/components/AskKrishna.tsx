@@ -4,8 +4,8 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ChevronRight, Phone, SendHorizontal, X } from 'lucide-react';
-import { answerQuestion, starters, topicById, type Answer } from '@/services/askKrishnaService';
-import { speakerOf, topics, type Lang } from '@/services/gitaContent';
+import { answerQuestion, questionLang, type Answer } from '@/services/askKrishnaService';
+import { loadTopics, speakerOf, type Lang } from '@/services/gitaContent';
 import { recordAsk } from '@/services/progressService';
 import { useGitaLocale } from '@/hooks/useGitaLocale';
 import { PeacockFeather } from './GitaIcons';
@@ -35,8 +35,8 @@ const isWaiting = (t: Turn) => !t.answer && !t.failed;
 async function ask(text: string, pageLang: Lang) {
   const question = text.trim();
   if (!question || talk.turns.some(isWaiting)) return;
-  // A question in Devanagari gets a Hindi answer, whatever the page language is.
-  const lang: Lang = /[\u0900-\u097f]/.test(question) ? 'hi' : pageLang;
+  // A question written in another script gets its answer in that language.
+  const lang = questionLang(question, pageLang);
   const id = nextId++;
   setTalk({ turns: [...talk.turns, { id, question, lang }], draft: '' });
   const finish = (part: Partial<Turn>) =>
@@ -66,11 +66,43 @@ function CallLink({ number, label, note, plain }: { number: string; label: strin
   );
 }
 
+type CallInfo = { number: string; label: string; note?: string };
+
+/** Texts of any language: a page carries only its own, the others load when a question needs them. */
+function useWords(lang: Lang) {
+  const { t, i18n, lang: pageLang } = useGitaLocale();
+  const [, setReady] = useState(false);
+  const has = lang === pageLang || i18n.hasResourceBundle(lang, 'translation');
+
+  useEffect(() => {
+    if (has) return;
+    let active = true;
+    import(`../../locales/${lang}/translation.json`).then(
+      (words) => {
+        i18n.addResourceBundle(lang, 'translation', words.default);
+        if (active) setReady(true);
+      },
+      () => {}, // offline: the words of the page stay
+    );
+    return () => {
+      active = false;
+    };
+  }, [has, i18n, lang]);
+
+  return (key: string, values?: Record<string, unknown>) => t(key, { ...values, lng: has ? lang : pageLang });
+}
+
+/** Phone numbers differ by language, because the reader's country does. */
+function Calls({ items }: { items: CallInfo[] }) {
+  return items.map((call, i) => <CallLink key={call.number} {...call} plain={i > 0} />);
+}
+
 function Reply({ turn, isLast }: { turn: Turn; isLast: boolean }) {
-  const { t: translate, locale, verseHref } = useGitaLocale();
+  const { verseHref } = useGitaLocale();
   const { answer, lang } = turn;
   // The answer keeps the language of its own question.
-  const t = (key: string, values?: Record<string, unknown>) => translate(key, { ...values, lng: lang === 'hi' ? 'hi' : locale === 'hi' ? 'en' : locale });
+  const t = useWords(lang);
+  const calls = (key: string) => t(key, { returnObjects: true }) as unknown as CallInfo[];
   const verseName = (id: string) => t('verse.ref', { chapter: id.split('.')[0], verse: id.split('.')[1] });
 
   if (turn.failed) return <p>{t('ask.failed')}</p>;
@@ -82,18 +114,8 @@ function Reply({ turn, isLast }: { turn: Turn; isLast: boolean }) {
       <div className="ask-care">
         <p><strong>{t(crisis ? 'care.crisis1' : 'care.danger1')}</strong></p>
         <p>{t(crisis ? 'care.crisis2' : 'care.danger2')}</p>
-        {crisis ? (
-          <>
-            <CallLink number="14416" label={t('care.manas')} note={t('care.manasNote')} />
-            <CallLink number="112" label={t('care.emergency')} plain />
-            <p>{t('care.elsewhere')}</p>
-          </>
-        ) : (
-          <>
-            <CallLink number="112" label="112" />
-            <CallLink number="181" label={t('care.women')} plain />
-          </>
-        )}
+        <Calls items={calls(crisis ? 'care.crisisCalls' : 'care.dangerCalls')} />
+        {crisis && <p>{t('care.elsewhere')}</p>}
       </div>
     );
   }
@@ -102,7 +124,8 @@ function Reply({ turn, isLast }: { turn: Turn; isLast: boolean }) {
     return (
       <div className="ask-care">
         <p>{t('ask.stay')}</p>
-        <CallLink number="14416" label={t('care.manas')} note={t('care.manasNote')} />
+        <Calls items={calls('care.crisisCalls')} />
+        <p>{t('care.elsewhere')}</p>
         {isLast && (
           <button className="ask-talk__text-button" onClick={() => setTalk({ care: false, turns: [] })}>{t('ask.back')}</button>
         )}
@@ -128,7 +151,7 @@ function Reply({ turn, isLast }: { turn: Turn; isLast: boolean }) {
         {answer.step && (
           <p className="ask-talk__step"><strong>{t('ask.tryNow')}</strong> {answer.step}</p>
         )}
-        {isLast && <Suggestions lang={lang} items={answer.next.map((id) => topicById.get(id)!.label[lang])} />}
+        {isLast && <Suggestions lang={lang} items={answer.next} />}
       </>
     );
   }
@@ -136,7 +159,7 @@ function Reply({ turn, isLast }: { turn: Turn; isLast: boolean }) {
   return (
     <>
       <p>{t({ about: 'ask.about', hello: 'ask.greet', thanks: 'ask.thanks', none: 'ask.none' }[answer.kind])}</p>
-      {isLast && answer.kind !== 'thanks' && <Suggestions lang={lang} items={starters.map((s) => s.starter![lang])} />}
+      {isLast && <Suggestions lang={lang} items={answer.next} />}
     </>
   );
 }
@@ -159,6 +182,18 @@ function AskKrishnaTalk({ autoFocus = false }: { autoFocus?: boolean }) {
   const log = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
   const waiting = turns.some(isWaiting);
+  const [starters, setStarters] = useState<string[]>([]);
+
+  useEffect(() => {
+    let active = true;
+    loadTopics(lang).then(
+      (topics) => active && setStarters(topics.flatMap((x) => x.starter ?? [])),
+      () => {},
+    );
+    return () => {
+      active = false;
+    };
+  }, [lang]);
 
   useEffect(() => {
     // Keep what was typed while the page was still loading.
@@ -184,7 +219,7 @@ function AskKrishnaTalk({ autoFocus = false }: { autoFocus?: boolean }) {
       <div className="ask-talk__log" ref={log} role="log" aria-live="polite" data-lenis-prevent>
         <div className="ask-talk__intro">
           <p className="ask-talk__hello">{t('ask.hello')}</p>
-          {!turns.length && <Suggestions lang={lang} items={starters.map((s) => s.starter![lang])} />}
+          {!turns.length && <Suggestions lang={lang} items={starters} />}
           <p className="ask-talk__note">{t('ask.note')}</p>
         </div>
         {turns.map((turn, i) => (
@@ -235,7 +270,7 @@ export function AskKrishnaLauncher() {
   const wasOpen = useRef(false);
   const [scrolled, setScrolled] = useState(false);
 
-  // On phones only the feather stays while reading, so the button covers less.
+  // On phones only the feather stays while reading, and beside the chapters button.
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 160);
     handleScroll();
@@ -258,7 +293,7 @@ export function AskKrishnaLauncher() {
     // The cards fill this page to the edges, so its button sits below them instead.
     if (pathname.endsWith('/krishna-sandesh')) return null;
     return (
-      <button ref={button} className={`ask-toggle ${scrolled ? 'ask-toggle--compact' : ''}`} onClick={openAskKrishna}>
+      <button ref={button} className={`ask-toggle ${scrolled || pathname.includes('/chapter/') ? 'ask-toggle--compact' : ''}`} onClick={openAskKrishna}>
         <PeacockFeather size={20} />
         <span>{t('ask.title')}</span>
       </button>
@@ -280,7 +315,7 @@ export function AskKrishnaLauncher() {
 }
 
 /** Full page: the talk beside a list of what others ask. */
-export function AskKrishnaPage() {
+export function AskKrishnaPage({ topics }: { topics: { id: string; label: string }[] }) {
   const { t, lang } = useGitaLocale();
   return (
     <div className="content-layout ask-page">
@@ -294,11 +329,11 @@ export function AskKrishnaPage() {
             <li key={topic.id}>
               <button
                 onClick={() => {
-                  ask(topic.label[lang], lang);
+                  ask(topic.label, lang);
                   document.querySelector('.ask-page .ask-talk')?.scrollIntoView({ block: 'nearest' });
                 }}
               >
-                {topic.label[lang]}
+                {topic.label}
               </button>
             </li>
           ))}

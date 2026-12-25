@@ -127,7 +127,7 @@ export default async function RootLayout({
             style={{ display: 'none', visibility: 'hidden' }}
           />
         </noscript>
-        <TranslationsProvider locale={locale} resources={resources} namespaces={['translation']}>
+        <TranslationsProvider locale={locale} resources={{ [locale]: resources[locale] }} namespaces={['translation']}>
           <SmoothScrolling>
             {children}
           </SmoothScrolling>

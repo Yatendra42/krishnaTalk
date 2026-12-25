@@ -1,0 +1,718 @@
+{
+  "result-anxiety": {
+    "label": "Worry about results",
+    "reply": "Worry usually clings to what is not in our hands yet. Krishna shows Arjuna the difference between the work and its result: the effort is yours, while the outcome rests on many things.",
+    "step": "Make two lists now: what is in my hands and what is not. Then do one thing from the first list.",
+    "starter": "How do I stop worrying about results?",
+    "keywords": [
+      "worry",
+      "worried",
+      "anxious",
+      "anxiety",
+      "stress",
+      "stressed",
+      "tension",
+      "outcome",
+      "overthinking",
+      "overthink",
+      "chinta",
+      "pareshan",
+      "ghabrahat",
+      "natija"
+    ],
+    "weak": [
+      "result",
+      "results"
+    ],
+    "phrases": [
+      "zyada sochta"
+    ]
+  },
+  "exam": {
+    "label": "Exams and study",
+    "reply": "For study the Gita is very direct: give your full attention to the learning, not to the fear of marks. Keep food, sleep and effort in balance, and when the mind wanders, bring it back again.",
+    "step": "Put the phone away, study one subject for 25 minutes, then rest for 5.",
+    "keywords": [
+      "exam",
+      "exams",
+      "study",
+      "studies",
+      "studying",
+      "marks",
+      "padhai",
+      "padhna",
+      "pariksha"
+    ],
+    "weak": [
+      "student",
+      "test"
+    ],
+    "phrases": []
+  },
+  "job": {
+    "label": "Work and career",
+    "reply": "The Gita calls no work small. Krishna says that your own work can become worship, and that doing it with skill and without attachment is yoga.",
+    "step": "Pick one piece of today's work and do it as if it were a gift for someone dear.",
+    "keywords": [
+      "job",
+      "career",
+      "boss",
+      "office",
+      "promotion",
+      "interview",
+      "unemployed",
+      "business",
+      "startup",
+      "workplace",
+      "naukri"
+    ],
+    "weak": [
+      "work",
+      "kaam"
+    ],
+    "phrases": []
+  },
+  "fear": {
+    "label": "Fear",
+    "reply": "Krishna does not leave Arjuna alone with fear. He says that even a little of this practice protects from great fear, and that in his refuge there is no need to grieve.",
+    "step": "Write down the smallest step toward the thing you fear, and do only that today.",
+    "keywords": [
+      "fear",
+      "afraid",
+      "scared",
+      "fearful",
+      "courage",
+      "brave",
+      "dar",
+      "bhay",
+      "himmat"
+    ],
+    "weak": [],
+    "phrases": []
+  },
+  "anger": {
+    "label": "Anger",
+    "reply": "Krishna traces the whole ladder of anger: anger clouds the mind, then memory slips, and at last good sense is lost. So it is easiest to stop it on the first step.",
+    "step": "Next time anger rises, count ten slow breaths before you reply.",
+    "starter": "I get angry very easily",
+    "keywords": [
+      "anger",
+      "angry",
+      "rage",
+      "furious",
+      "irritated",
+      "temper",
+      "gussa",
+      "krodh",
+      "naraz"
+    ],
+    "weak": [],
+    "phrases": []
+  },
+  "grief": {
+    "label": "Losing someone",
+    "reply": "The pain of losing someone runs deep, and tears are not weakness. Arjuna too broke down in grief. Krishna reminds him that the body comes to an end, but the self does not.",
+    "step": "Share one good memory of them with someone today, and give yourself time to grieve.",
+    "starter": "I have lost someone close to me",
+    "keywords": [
+      "death",
+      "died",
+      "dead",
+      "passed",
+      "away",
+      "grief",
+      "grieving",
+      "funeral",
+      "mrityu",
+      "maut",
+      "guzar",
+      "losing someone"
+    ],
+    "weak": [
+      "loss",
+      "lost"
+    ],
+    "phrases": [
+      "passed away",
+      "nahi rahe",
+      "guzar gaye"
+    ]
+  },
+  "sadness": {
+    "label": "Sadness",
+    "reply": "It is good that you said your heart is heavy. Krishna says that sorrow comes and also goes, and that you yourself are the first friend who can lift you up.",
+    "step": "Tell someone close today that you feel low. If it has lasted for many days, talking to a doctor or a counsellor is also a right step.",
+    "keywords": [
+      "sad",
+      "sadness",
+      "unhappy",
+      "depressed",
+      "depression",
+      "hopeless",
+      "crying",
+      "sorrow",
+      "udaas",
+      "dukhi",
+      "nirash"
+    ],
+    "weak": [],
+    "phrases": []
+  },
+  "confusion": {
+    "label": "A hard decision",
+    "reply": "The Gita itself begins with a dilemma. Arjuna admits that he does not know what is right, and that is his bravest moment. In the end Krishna leaves the choice to Arjuna.",
+    "step": "Write down the case for each path, ask one wise person, then wait a day before you decide.",
+    "starter": "How do I make a hard decision?",
+    "keywords": [
+      "confused",
+      "confusion",
+      "decide",
+      "decision",
+      "choose",
+      "dilemma",
+      "stuck",
+      "uljhan",
+      "duvidha",
+      "faisla",
+      "nirnay"
+    ],
+    "weak": [
+      "choice",
+      "kya karu",
+      "what should i do"
+    ],
+    "phrases": [
+      "samajh nahi",
+      "can't decide",
+      "cannot decide"
+    ]
+  },
+  "failure": {
+    "label": "Failure",
+    "reply": "Krishna gives an assurance: no effort on the right path is ever wasted. What you have learned stays with you even after a failure.",
+    "step": "Write what you learned this time, and choose one small change for the next try.",
+    "keywords": [
+      "fail",
+      "failed",
+      "failure",
+      "lose",
+      "setback",
+      "asafal",
+      "haar"
+    ],
+    "weak": [
+      "galti",
+      "mistake",
+      "losing"
+    ],
+    "phrases": []
+  },
+  "restless-mind": {
+    "label": "A restless mind",
+    "reply": "Arjuna had the same complaint: the mind is like the wind, hard to hold. Krishna agrees, and also gives the way: practice and detachment.",
+    "step": "Sit for five minutes at the same time each day. When the mind drifts, return to the breath without scolding it.",
+    "starter": "My mind won't stay in one place",
+    "keywords": [
+      "distracted",
+      "distraction",
+      "focus",
+      "concentrate",
+      "concentration",
+      "restless",
+      "wandering",
+      "dhyan",
+      "bhatakta",
+      "ekagra"
+    ],
+    "weak": [
+      "mind",
+      "man"
+    ],
+    "phrases": [
+      "man shant",
+      "monkey mind"
+    ]
+  },
+  "meditation": {
+    "label": "Meditation",
+    "reply": "For meditation Krishna keeps it simple: solitude, a steady seat, and settling the mind little by little. Patience, not hurry.",
+    "step": "Begin with two minutes this evening. Making it longer can come later.",
+    "keywords": [
+      "meditation",
+      "meditate",
+      "sadhana",
+      "dhyana"
+    ],
+    "weak": [
+      "yoga"
+    ],
+    "phrases": [
+      "how to meditate",
+      "dhyan kaise"
+    ]
+  },
+  "loneliness": {
+    "label": "Loneliness",
+    "reply": "In loneliness there is comfort in Krishna's words that he lives in the heart of everyone and is never lost to one who sees him everywhere.",
+    "step": "Call one person today, even if only to ask how they are.",
+    "keywords": [
+      "lonely",
+      "alone",
+      "loneliness",
+      "nobody",
+      "isolated",
+      "akela",
+      "akeli",
+      "akelapan"
+    ],
+    "weak": [],
+    "phrases": [
+      "no one cares",
+      "no friends",
+      "koi nahi hai"
+    ]
+  },
+  "comparison": {
+    "label": "Comparing with others",
+    "reply": "Comparison pulls us off our own path. Krishna says that your own duty, even with its flaws, is better than another's done well.",
+    "step": "Instead of watching others today, compare yourself with who you were a year ago.",
+    "keywords": [
+      "compare",
+      "comparison",
+      "jealous",
+      "jealousy",
+      "envy",
+      "tulna",
+      "jalan",
+      "irshya",
+      "comparing"
+    ],
+    "weak": [],
+    "phrases": [
+      "better than me",
+      "mujhse aage"
+    ]
+  },
+  "conflict": {
+    "label": "Conflict at home",
+    "reply": "Arjuna's pain too was about his own people. For relationships the Gita offers two things: speech that is both true and kind, and feeling another's joy and sorrow as your own.",
+    "step": "In your next talk, first repeat the other person's point in your own words, then say yours.",
+    "keywords": [
+      "fight",
+      "quarrel",
+      "relationship",
+      "family",
+      "husband",
+      "wife",
+      "conflict",
+      "argument",
+      "jhagda",
+      "rishta",
+      "parivar"
+    ],
+    "weak": [
+      "parents",
+      "friend",
+      "mother",
+      "father"
+    ],
+    "phrases": []
+  },
+  "forgiveness": {
+    "label": "Guilt and forgiveness",
+    "reply": "Krishna does not tie anyone to a past mistake. He says that one who has made the right resolve can change and find peace.",
+    "step": "If you owe someone an apology, begin today by writing one honest sentence.",
+    "keywords": [
+      "forgive",
+      "forgiveness",
+      "guilt",
+      "guilty",
+      "regret",
+      "sin",
+      "ashamed",
+      "shame",
+      "maaf",
+      "kshama",
+      "paap",
+      "pachtawa"
+    ],
+    "weak": [
+      "galti",
+      "mistake"
+    ],
+    "phrases": []
+  },
+  "habit": {
+    "label": "Habits and cravings",
+    "reply": "Krishna shows that craving starts with a thought: dwelling on it, then attachment, then desire. So change starts there too, and holds through daily practice.",
+    "step": "When the urge comes, change your place or walk for ten minutes. If it is an addiction to a substance, asking a doctor for help is not weakness.",
+    "keywords": [
+      "habit",
+      "habits",
+      "addiction",
+      "addicted",
+      "alcohol",
+      "smoking",
+      "craving",
+      "cravings",
+      "desire",
+      "temptation",
+      "lust",
+      "aadat",
+      "lat",
+      "nasha"
+    ],
+    "weak": [
+      "phone",
+      "ichha"
+    ],
+    "phrases": []
+  },
+  "laziness": {
+    "label": "Laziness",
+    "reply": "The Gita does not treat doing nothing as rest. Krishna says that action is better than inaction, since even the body cannot go on without it.",
+    "step": "Start the task you are putting off, for just two minutes.",
+    "keywords": [
+      "lazy",
+      "laziness",
+      "procrastinate",
+      "procrastination",
+      "motivation",
+      "motivated",
+      "unmotivated",
+      "aalas",
+      "alas",
+      "procrastinat"
+    ],
+    "weak": [
+      "man nahi karta",
+      "man nahi lagta"
+    ],
+    "phrases": [
+      "no motivation"
+    ]
+  },
+  "purpose": {
+    "label": "Life's purpose",
+    "reply": "The Gita does not place life's purpose somewhere far away. It begins with your own nature and today's duty, and grows whole when you offer that work.",
+    "step": "Write down: which work makes me lose track of time, and whom could it help?",
+    "starter": "What is the purpose of life?",
+    "keywords": [
+      "purpose",
+      "meaning",
+      "duty",
+      "calling",
+      "passion",
+      "uddeshya",
+      "maksad",
+      "lakshya"
+    ],
+    "weak": [
+      "life",
+      "goal",
+      "goals",
+      "dharma",
+      "jeevan",
+      "zindagi"
+    ],
+    "phrases": [
+      "meaning of life",
+      "purpose of life",
+      "zindagi ka maksad"
+    ]
+  },
+  "ego": {
+    "label": "Ego",
+    "reply": "Krishna says that a mind clouded by ego believes it did everything itself, while many hands and conditions stand behind every deed.",
+    "step": "Name three people behind one of your successes, and thank one of them today.",
+    "keywords": [
+      "ego",
+      "proud",
+      "arrogant",
+      "arrogance",
+      "ahankar",
+      "ghamand"
+    ],
+    "weak": [
+      "pride"
+    ],
+    "phrases": []
+  },
+  "money": {
+    "label": "Money and greed",
+    "reply": "The Gita does not call wealth bad; it warns of greed. Krishna teaches that desires may flow in like rivers into the sea while the mind stays where it is.",
+    "step": "Before you buy something today, wait a day and ask: is it a need or a want?",
+    "keywords": [
+      "money",
+      "wealth",
+      "greed",
+      "greedy",
+      "debt",
+      "rich",
+      "poor",
+      "paisa",
+      "lalach",
+      "karz"
+    ],
+    "weak": [],
+    "phrases": []
+  },
+  "faith": {
+    "label": "Faith and devotion",
+    "reply": "For devotion Krishna sets no grand condition. A leaf or a flower given with love is enough, and he himself carries the needs of those who stay joined to him.",
+    "step": "Pray for one minute today in your own words. They need not be perfect.",
+    "keywords": [
+      "faith",
+      "believe",
+      "belief",
+      "worship",
+      "prayer",
+      "pray",
+      "devotion",
+      "bhakti",
+      "vishwas",
+      "shraddha"
+    ],
+    "weak": [
+      "god",
+      "doubt",
+      "bhagwan",
+      "ishwar"
+    ],
+    "phrases": [
+      "does god exist"
+    ]
+  },
+  "other-paths": {
+    "label": "Other faiths",
+    "reply": "Krishna says that however people come to him, he meets them in that same way, and that he makes firm the faith with which any form is worshipped.",
+    "step": "Ask someone of another tradition today what brings them peace.",
+    "keywords": [
+      "religion",
+      "religions",
+      "religious",
+      "gods",
+      "hindu",
+      "muslim",
+      "christian",
+      "faiths"
+    ],
+    "weak": [
+      "temple"
+    ],
+    "phrases": [
+      "other religion",
+      "dusre dharm"
+    ]
+  },
+  "soul": {
+    "label": "The self",
+    "reply": "Krishna describes the self as unborn and indestructible. A change of body, he says, is like changing worn-out clothes.",
+    "step": "Sit quietly for a minute and ask: what in me has been the same since childhood?",
+    "keywords": [
+      "soul",
+      "atman",
+      "reincarnation",
+      "rebirth",
+      "afterlife",
+      "moksha",
+      "liberation",
+      "atma",
+      "punarjanm"
+    ],
+    "weak": [
+      "self"
+    ],
+    "phrases": [
+      "after death",
+      "after we die",
+      "marne ke baad"
+    ]
+  },
+  "karma": {
+    "label": "Karma yoga",
+    "reply": "In the Gita karma is not only a ledger of fate. Karma yoga means doing your work wholeheartedly and holding its fruit loosely.",
+    "step": "Do one thing today without expecting credit.",
+    "keywords": [
+      "karma",
+      "karmayoga",
+      "fate",
+      "destiny",
+      "luck",
+      "kismat",
+      "bhagya"
+    ],
+    "weak": [],
+    "phrases": [
+      "karma yoga",
+      "what is karma"
+    ]
+  },
+  "peace": {
+    "label": "Peace",
+    "reply": "Krishna does not tie peace to having every wish fulfilled. One who is full within, like the ocean, is not shaken by what flows in.",
+    "step": "Before you sleep tonight, write three things you already have.",
+    "keywords": [
+      "peace",
+      "peaceful",
+      "calm",
+      "happiness",
+      "happy",
+      "joy",
+      "content",
+      "contentment",
+      "shanti",
+      "sukoon",
+      "khushi"
+    ],
+    "weak": [
+      "sukh"
+    ],
+    "phrases": [
+      "peace of mind",
+      "man ki shanti"
+    ]
+  },
+  "gratitude": {
+    "label": "Gratitude",
+    "reply": "In the Gita gratitude is something you do: whatever you do, eat or give, make it an offering.",
+    "step": "Before you eat today, pause and think of the hands that brought the food to you.",
+    "keywords": [
+      "grateful",
+      "gratitude",
+      "thankful",
+      "aabhar"
+    ],
+    "weak": [],
+    "phrases": []
+  },
+  "love": {
+    "label": "Love",
+    "reply": "Love in the Gita does not grip; it wishes well to all. And even the pain of a broken heart, in Krishna's words, comes and goes.",
+    "step": "Do one thing for someone's good, not to get something back.",
+    "keywords": [
+      "breakup",
+      "heartbreak",
+      "heartbroken",
+      "marriage",
+      "pyar",
+      "pyaar",
+      "shaadi"
+    ],
+    "weak": [
+      "love",
+      "partner",
+      "prem",
+      "dil"
+    ],
+    "phrases": [
+      "dil toot",
+      "broke up",
+      "broken heart"
+    ]
+  },
+  "leadership": {
+    "label": "Leadership",
+    "reply": "Krishna says that people learn less from words than from conduct. What you do becomes the measure others use.",
+    "step": "Choose one thing you want from others and show it yourself first this week.",
+    "keywords": [
+      "leader",
+      "leadership",
+      "manager",
+      "parenting",
+      "neta"
+    ],
+    "weak": [
+      "team",
+      "manage",
+      "children",
+      "kids",
+      "bachche"
+    ],
+    "phrases": []
+  },
+  "balance": {
+    "label": "A balanced routine",
+    "reply": "Krishna points to the middle way: neither too much food nor none, neither too much sleep nor constant waking. Balance is the yoga that ends sorrow.",
+    "step": "Fix a time to sleep and wake today. For an illness, go by your doctor's advice.",
+    "keywords": [
+      "food",
+      "eat",
+      "eating",
+      "sleep",
+      "health",
+      "healthy",
+      "routine",
+      "balance",
+      "diet",
+      "khana",
+      "neend",
+      "sehat"
+    ],
+    "weak": [],
+    "phrases": []
+  },
+  "equality": {
+    "label": "Equality",
+    "reply": "The Gita has been read in different ways on this. These verses are clear that the Lord is the same in all, and that the wise look on everyone with an equal eye.",
+    "step": "Speak today, as an equal and with respect, to someone who is often overlooked.",
+    "keywords": [
+      "caste",
+      "varna",
+      "equality",
+      "equal",
+      "discrimination",
+      "untouchable",
+      "gender",
+      "jaati",
+      "bhedbhav"
+    ],
+    "weak": [
+      "women"
+    ],
+    "phrases": []
+  },
+  "violence": {
+    "label": "Violence and revenge",
+    "reply": "The war at Kurukshetra is the setting of Arjuna's own duty, not a licence for revenge. Among the divine qualities Krishna names non-violence, forgiveness and compassion.",
+    "step": "If thoughts of revenge come, talk to someone you trust. If you have been wronged, turn to the law.",
+    "keywords": [
+      "war",
+      "violence",
+      "violent",
+      "kill",
+      "enemy",
+      "enemies",
+      "revenge",
+      "yuddh",
+      "badla",
+      "dushman"
+    ],
+    "weak": [
+      "hurt"
+    ],
+    "phrases": [
+      "badla lena",
+      "take revenge"
+    ]
+  },
+  "strength": {
+    "label": "Inner strength",
+    "reply": "When Arjuna falls apart, Krishna reminds him of his own strength: lift yourself up by yourself, for you are your own friend.",
+    "step": "Recall a hard time you have come through, and write down what helped you then.",
+    "keywords": [
+      "strength",
+      "strong",
+      "confidence",
+      "confident",
+      "weak",
+      "self-doubt",
+      "himmat",
+      "taakat",
+      "shakti",
+      "aatmavishwas"
+    ],
+    "weak": [],
+    "phrases": []
+  }
+}

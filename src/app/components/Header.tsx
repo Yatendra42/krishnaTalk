@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
-import { useTranslation } from 'react-i18next';
+import { useGitaLocale } from '@/hooks/useGitaLocale';
 import i18nConfig from '../../../i18nConfig';
 import { Search, BookOpen, Menu, X } from 'lucide-react';
 import { LampCount } from './ReadingProgress';
@@ -13,8 +13,7 @@ import Logo from "../../../public/logo.png";
 export function Header() {
   const pathname = usePathname();
   const router = useRouter();
-  const { t, i18n } = useTranslation();
-  const currentLocale = i18n.language;
+  const { t, locale: currentLocale, path } = useGitaLocale();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   useEffect(() => {
     setIsMobileMenuOpen(false);
@@ -22,9 +21,9 @@ export function Header() {
 
   // The address carries the language ("/hi/explore"), so leave it out before comparing.
   const currentPath = pathname.replace(new RegExp(`^/${currentLocale}(?=/|$)`), '') || '/';
-  const isActive = (path: string) => {
-    if (path === '/') return currentPath === '/';
-    return currentPath.startsWith(path);
+  const isActive = (to: string) => {
+    if (to === '/') return currentPath === '/';
+    return currentPath.startsWith(to);
   };
 
   const closeMobileMenu = () => {
@@ -52,38 +51,38 @@ export function Header() {
   return (
     <header className="header">
       <div className="header__container">
-        <Link href="/" className="header__logo">
+        <Link href={path('/')} className="header__logo">
           <Image src={Logo} alt="GitaTalks" width={147} height={28} priority />
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="header__nav" aria-label="Main navigation">
+        <nav className="header__nav" aria-label={t('nav.main')}>
           <Link
-            href="/"
+            href={path('/')}
             className={`header__link ${isActive('/') && !pathname.includes('chapter') ? 'header__link--active' : ''}`}
           >
             {t('nav.home')}
           </Link>
           <Link
-            href="/explore"
+            href={path('/explore')}
             className={`header__link ${isActive('/explore') ? 'header__link--active' : ''}`}
           >
             {t('nav.chapters')}
           </Link>
           <Link
-            href="/krishna-sandesh"
+            href={path('/krishna-sandesh')}
             className={`header__link ${isActive('/krishna-sandesh') ? 'header__link--active' : ''}`}
           >
             {t('nav.cards')}
           </Link>
           <Link
-            href="/ask-krishna"
+            href={path('/ask-krishna')}
             className={`header__link header__link--wide ${isActive('/ask-krishna') ? 'header__link--active' : ''}`}
           >
             {t('nav.ask')}
           </Link>
           <Link
-            href="/about"
+            href={path('/about')}
             className={`header__link ${isActive('/about') ? 'header__link--active' : ''}`}
           >
             {t('nav.about')}
@@ -105,22 +104,22 @@ export function Header() {
 
           <select
             className="header__language"
-            aria-label="Select language"
+            aria-label={t('select_language')}
             value={currentLocale}
             onChange={handleLanguageChange}
           >
             <option value="en">English</option>
-            <option value="hi">Hindi</option>
-            <option value="es">Spanish</option>
-            <option value="ru">Russian</option>
-            <option value="bn">Bengali</option>
+            <option value="hi">हिन्दी</option>
+            <option value="es">Español</option>
+            <option value="ru">Русский</option>
+            <option value="bn">বাংলা</option>
           </select>
 
           {/* Mobile Hamburger Button */}
           <button 
             className="header__hamburger" 
             onClick={() => setIsMobileMenuOpen(true)}
-            aria-label="Open menu"
+            aria-label={t('nav.openMenu')}
             aria-expanded={isMobileMenuOpen}
           >
             <Menu width={24} height={24} />
@@ -134,52 +133,52 @@ export function Header() {
       {/* Mobile Nav Drawer */}
       <div className={`header__mobile-drawer ${isMobileMenuOpen ? 'header__mobile-drawer--open' : ''}`}>
         <div className="header__mobile-header">
-          <Link href="/" className="header__logo" onClick={closeMobileMenu}>
+          <Link href={path('/')} className="header__logo" onClick={closeMobileMenu}>
             <Image src={Logo} alt="GitaTalks" width={126} height={24} />
           </Link>
           <button 
             className="header__close" 
             onClick={closeMobileMenu}
-            aria-label="Close menu"
+            aria-label={t('nav.closeMenu')}
           >
             <X width={24} height={24} />
           </button>
         </div>
         
         <div className="header__mobile-content">
-          <nav className="header__mobile-nav" aria-label="Mobile navigation">
+          <nav className="header__mobile-nav" aria-label={t('nav.main')}>
             <Link
-              href="/"
+              href={path('/')}
               className={`header__mobile-link ${isActive('/') && !pathname.includes('chapter') ? 'header__mobile-link--active' : ''}`}
             >
               {t('nav.home')}
             </Link>
             <Link
-              href="/explore"
+              href={path('/explore')}
               className={`header__mobile-link ${isActive('/explore') ? 'header__mobile-link--active' : ''}`}
             >
               {t('nav.chapters')}
             </Link>
             <Link
-              href="/krishna-sandesh"
+              href={path('/krishna-sandesh')}
               className={`header__mobile-link ${isActive('/krishna-sandesh') ? 'header__mobile-link--active' : ''}`}
             >
               {t('nav.cards')}
             </Link>
             <Link
-              href="/ask-krishna"
+              href={path('/ask-krishna')}
               className={`header__mobile-link ${isActive('/ask-krishna') ? 'header__mobile-link--active' : ''}`}
             >
               {t('nav.ask')}
             </Link>
             <Link
-              href="/my-journey"
+              href={path('/my-journey')}
               className={`header__mobile-link ${isActive('/my-journey') ? 'header__mobile-link--active' : ''}`}
             >
               {t('nav.journey')}
             </Link>
             <Link
-              href="/about"
+              href={path('/about')}
               className={`header__mobile-link ${isActive('/about') ? 'header__mobile-link--active' : ''}`}
             >
               {t('nav.about')}

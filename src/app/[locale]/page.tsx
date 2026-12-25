@@ -1,17 +1,17 @@
-import type { Metadata } from 'next';
 import { Header } from '@/app/components/Header';
 import { Footer } from '@/app/components/Footer';
 import { LandingClient } from '@/app/components/LandingClient';
+import { pageMetadata } from '@/lib/pageMetadata';
 import { dataService } from '@/services/dataService';
 
-export const metadata: Metadata = {
-  title: 'Bhagavad Gita | Discover Eternal Wisdom',
-  description: 'Read all 18 chapters with Sanskrit verses, audio, and commentary.',
-};
+type Props = { params: Promise<{ locale: string }> };
 
-export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
+export const generateMetadata = ({ params }: Props) => pageMetadata(params, 'meta.home', 'meta.homeAbout');
+
+export default async function HomePage({ params }: Props) {
   const { locale } = await params;
-  const chapters = await dataService.getChapters(locale);
+  // The page lists chapters only, so the verses stay on the server.
+  const chapters = (await dataService.getChapters(locale)).map(({ verses, summary, ...chapter }) => chapter);
 
   return (
     <>

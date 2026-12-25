@@ -1,0 +1,488 @@
+[
+  {
+    "verse": "1.1",
+    "question": "Whose question opens the Gita?",
+    "options": [
+      "Dhritarashtra",
+      "Arjuna",
+      "Duryodhana"
+    ]
+  },
+  {
+    "verse": "1.21",
+    "question": "Where does Arjuna ask Krishna to place the chariot?",
+    "options": [
+      "Between the two armies",
+      "Alone, facing Bhishma",
+      "By the river"
+    ]
+  },
+  {
+    "verse": "1.47",
+    "question": "What does Arjuna do at the end of the first chapter?",
+    "options": [
+      "Puts down his bow and arrows and sits in the chariot",
+      "Begins the battle",
+      "Leaves for the forest"
+    ]
+  },
+  {
+    "verse": "2.47",
+    "question": "What are we said to have a right to?",
+    "options": [
+      "Our work",
+      "The results of work",
+      "Other people's decisions"
+    ]
+  },
+  {
+    "verse": "2.22",
+    "question": "What is the self's change of body compared to?",
+    "options": [
+      "Changing worn-out clothes",
+      "A river running dry",
+      "A lamp going out"
+    ]
+  },
+  {
+    "verse": "2.62",
+    "question": "What arises first when one keeps dwelling on sense objects?",
+    "options": [
+      "Attachment",
+      "Knowledge",
+      "Peace"
+    ]
+  },
+  {
+    "verse": "3.8",
+    "question": "What is said to be better than inaction?",
+    "options": [
+      "Action",
+      "Waiting",
+      "Arguing"
+    ]
+  },
+  {
+    "verse": "3.21",
+    "question": "What effect does a leading person's conduct have?",
+    "options": [
+      "Others follow it",
+      "It affects no one",
+      "People move away"
+    ]
+  },
+  {
+    "verse": "3.37",
+    "question": "What is named as the enemy here?",
+    "options": [
+      "Desire and anger",
+      "A neighbouring king",
+      "Poverty"
+    ]
+  },
+  {
+    "verse": "4.7",
+    "question": "When does the Lord bring himself forth?",
+    "options": [
+      "When dharma weakens and adharma rises",
+      "On every full moon",
+      "Only after a war is won"
+    ]
+  },
+  {
+    "verse": "4.34",
+    "question": "How is one told to gain knowledge?",
+    "options": [
+      "Through humility, questions and service",
+      "Only through debate",
+      "By paying for it"
+    ]
+  },
+  {
+    "verse": "4.38",
+    "question": "What purifies like nothing else in this world?",
+    "options": [
+      "Knowledge",
+      "Fame",
+      "Wealth"
+    ]
+  },
+  {
+    "verse": "5.10",
+    "question": "One who acts without attachment stays untouched like what?",
+    "options": [
+      "A lotus leaf in water",
+      "A cloud in the sky",
+      "A stone in sand"
+    ]
+  },
+  {
+    "verse": "5.18",
+    "question": "How do the wise look on all beings?",
+    "options": [
+      "With an equal eye",
+      "With fear",
+      "As objects of pity"
+    ]
+  },
+  {
+    "verse": "5.29",
+    "question": "What is the Lord called in relation to all beings here?",
+    "options": [
+      "A friend",
+      "A distant king",
+      "A judge"
+    ]
+  },
+  {
+    "verse": "6.5",
+    "question": "Who is a person's friend and also their enemy?",
+    "options": [
+      "Their own self",
+      "Their family",
+      "Their fate"
+    ]
+  },
+  {
+    "verse": "6.19",
+    "question": "What is a controlled mind compared to?",
+    "options": [
+      "A lamp in a windless place",
+      "A flowing river",
+      "A bird in flight"
+    ]
+  },
+  {
+    "verse": "6.35",
+    "question": "What brings the restless mind under control?",
+    "options": [
+      "Practice and detachment",
+      "Force and anger",
+      "Sleeping more"
+    ]
+  },
+  {
+    "verse": "7.7",
+    "question": "How is everything held together in the Lord?",
+    "options": [
+      "Like beads on a string",
+      "Like leaves on a tree",
+      "Like stars in the sky"
+    ]
+  },
+  {
+    "verse": "7.16",
+    "question": "How many kinds of people worship the Lord?",
+    "options": [
+      "Four",
+      "Two",
+      "Ten"
+    ]
+  },
+  {
+    "verse": "7.19",
+    "question": "What does the wise person realise after many births?",
+    "options": [
+      "Vasudeva is everything",
+      "The world has no meaning",
+      "Only action is real"
+    ]
+  },
+  {
+    "verse": "8.5",
+    "question": "What does one who remembers the Lord at death attain?",
+    "options": [
+      "The Lord's own state of being",
+      "A kingdom",
+      "A long life"
+    ]
+  },
+  {
+    "verse": "8.7",
+    "question": "When does Krishna ask Arjuna to remember him?",
+    "options": [
+      "At all times",
+      "Only in the morning",
+      "Only in trouble"
+    ]
+  },
+  {
+    "verse": "8.6",
+    "question": "What happens with the state one remembers at the end of life?",
+    "options": [
+      "One attains that very state",
+      "It fades away",
+      "It passes to others"
+    ]
+  },
+  {
+    "verse": "9.22",
+    "question": "Who carries the needs of those always united with the Lord?",
+    "options": [
+      "The Lord himself",
+      "Their family",
+      "No one"
+    ]
+  },
+  {
+    "verse": "9.26",
+    "question": "What is accepted when offered with devotion?",
+    "options": [
+      "A leaf, a flower, a fruit or water",
+      "Only gold",
+      "Only a grand sacrifice"
+    ]
+  },
+  {
+    "verse": "9.29",
+    "question": "How is the Lord toward all beings?",
+    "options": [
+      "The same toward all",
+      "Fond only of kings",
+      "Distant from all"
+    ]
+  },
+  {
+    "verse": "10.20",
+    "question": "What does the Lord say he is in the heart of all beings?",
+    "options": [
+      "The self",
+      "Fear",
+      "Only a memory"
+    ]
+  },
+  {
+    "verse": "10.35",
+    "question": "Among the seasons, which does the Lord say he is?",
+    "options": [
+      "Spring",
+      "Winter",
+      "The rains"
+    ]
+  },
+  {
+    "verse": "10.25",
+    "question": "Among sacrifices, which does the Lord say he is?",
+    "options": [
+      "The quiet repetition of a sacred name",
+      "The horse sacrifice",
+      "The royal consecration"
+    ]
+  },
+  {
+    "verse": "11.8",
+    "question": "What does Krishna give Arjuna to see the universal form?",
+    "options": [
+      "Divine sight",
+      "A new chariot",
+      "A conch"
+    ]
+  },
+  {
+    "verse": "11.12",
+    "question": "What is the splendour of the universal form compared to?",
+    "options": [
+      "A thousand suns rising together",
+      "The full moon",
+      "Burning lamps"
+    ]
+  },
+  {
+    "verse": "11.33",
+    "question": "What does Krishna ask Arjuna to be?",
+    "options": [
+      "Merely the instrument",
+      "A teacher of kings",
+      "A renunciate"
+    ]
+  },
+  {
+    "verse": "12.13",
+    "question": "What is the first quality of the dear devotee?",
+    "options": [
+      "Hating no being",
+      "Giving large gifts",
+      "Keeping long fasts"
+    ]
+  },
+  {
+    "verse": "12.15",
+    "question": "Who is dear to the Lord?",
+    "options": [
+      "One who troubles no one and is troubled by no one",
+      "One who speaks the most",
+      "One who lives alone"
+    ]
+  },
+  {
+    "verse": "12.9",
+    "question": "What if the mind cannot rest steadily in the Lord?",
+    "options": [
+      "The yoga of practice",
+      "Giving up the effort",
+      "Moving to another land"
+    ]
+  },
+  {
+    "verse": "13.2",
+    "question": "What is the body called in this chapter?",
+    "options": [
+      "The field",
+      "A chariot",
+      "A house"
+    ]
+  },
+  {
+    "verse": "13.29",
+    "question": "What does one who sees the Lord equally in all not do?",
+    "options": [
+      "Harm the self",
+      "Work",
+      "Ask questions"
+    ]
+  },
+  {
+    "verse": "13.34",
+    "question": "How does the self light up the body?",
+    "options": [
+      "As the sun lights the whole world",
+      "As lightning lights the sky",
+      "As the moon lights the sea"
+    ]
+  },
+  {
+    "verse": "14.5",
+    "question": "Which three qualities arise from nature?",
+    "options": [
+      "Sattva, rajas and tamas",
+      "Desire, anger and greed",
+      "Water, fire and air"
+    ]
+  },
+  {
+    "verse": "14.17",
+    "question": "What arises from sattva?",
+    "options": [
+      "Knowledge",
+      "Greed",
+      "Laziness"
+    ]
+  },
+  {
+    "verse": "14.24",
+    "question": "How does one beyond the qualities take blame and praise?",
+    "options": [
+      "Alike",
+      "With anger at blame",
+      "With a wish for praise"
+    ]
+  },
+  {
+    "verse": "15.1",
+    "question": "Which tree is the world compared to?",
+    "options": [
+      "An upside-down ashvattha (peepal)",
+      "A fruiting mango",
+      "Dry bamboo"
+    ]
+  },
+  {
+    "verse": "15.7",
+    "question": "What is each living being said to be?",
+    "options": [
+      "An eternal portion of the Lord",
+      "Only a servant",
+      "Only a reflection"
+    ]
+  },
+  {
+    "verse": "15.15",
+    "question": "Where is the Lord seated?",
+    "options": [
+      "In the heart of everyone",
+      "Only in the mountains",
+      "Only in temples"
+    ]
+  },
+  {
+    "verse": "16.1",
+    "question": "Which quality opens the list of divine qualities?",
+    "options": [
+      "Fearlessness",
+      "Wealth",
+      "Eloquence"
+    ]
+  },
+  {
+    "verse": "16.21",
+    "question": "Which three are called the gateways to hell?",
+    "options": [
+      "Desire, anger and greed",
+      "Hunger, thirst and sleep",
+      "Birth, illness and death"
+    ]
+  },
+  {
+    "verse": "16.24",
+    "question": "What is named as the guide to what should and should not be done?",
+    "options": [
+      "Scripture",
+      "Public opinion",
+      "The king's order"
+    ]
+  },
+  {
+    "verse": "17.2",
+    "question": "How many kinds of faith are described?",
+    "options": [
+      "Three",
+      "Five",
+      "Seven"
+    ]
+  },
+  {
+    "verse": "17.15",
+    "question": "What is called austerity of speech?",
+    "options": [
+      "Speaking what is true, pleasant and helpful",
+      "Speaking loudly",
+      "Never speaking"
+    ]
+  },
+  {
+    "verse": "17.20",
+    "question": "What makes a gift sattvic?",
+    "options": [
+      "Given as a duty, expecting nothing back",
+      "Given for show",
+      "Given with a grudging heart"
+    ]
+  },
+  {
+    "verse": "18.37",
+    "question": "How does sattvic happiness feel at first and in the end?",
+    "options": [
+      "Like poison at first, like nectar in the end",
+      "Like nectar at first, like poison in the end",
+      "Always the same"
+    ]
+  },
+  {
+    "verse": "18.63",
+    "question": "After teaching everything, what does Krishna tell Arjuna?",
+    "options": [
+      "Reflect, then do as you choose",
+      "Obey without thinking",
+      "Go home now"
+    ]
+  },
+  {
+    "verse": "18.66",
+    "question": "What assurance does Krishna give Arjuna?",
+    "options": [
+      "I will free you from all sins",
+      "You will never feel sorrow",
+      "You will gain great wealth"
+    ]
+  }
+]

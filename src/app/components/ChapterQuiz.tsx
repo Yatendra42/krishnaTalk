@@ -3,13 +3,13 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Check } from 'lucide-react';
-import { questions } from '@/services/gitaContent';
+import type { QuizQuestion } from '@/services/gitaContent';
 import { recordQuiz, useProgress } from '@/services/progressService';
 import { useGitaLocale } from '@/hooks/useGitaLocale';
 
 /** Three questions after the last verse of a chapter. */
-export function ChapterQuiz({ chapter, nextTitle }: { chapter: number; nextTitle?: string }) {
-  const { t, lang, path, verseHref, verseLabel } = useGitaLocale();
+export function ChapterQuiz({ chapter, questions, nextTitle }: { chapter: number; questions: QuizQuestion[]; nextTitle?: string }) {
+  const { t, path, verseHref, verseLabel } = useGitaLocale();
   const best = useProgress().quiz[chapter];
   const [round, setRound] = useState(0);
   const [at, setAt] = useState(-1); // -1 before the start, then the question, then the result
@@ -18,13 +18,11 @@ export function ChapterQuiz({ chapter, nextTitle }: { chapter: number; nextTitle
 
   const list = useMemo(
     () =>
-      questions
-        .filter((q) => q.chapter === chapter)
-        .map((q) => ({
-          ...q,
-          order: q.options.map((_, i) => ({ i, sort: Math.random() })).sort((a, b) => a.sort - b.sort).map((o) => o.i),
-        })),
-    [chapter, round],
+      questions.map((q) => ({
+        ...q,
+        order: q.options.map((_, i) => ({ i, sort: Math.random() })).sort((a, b) => a.sort - b.sort).map((o) => o.i),
+      })),
+    [questions, round],
   );
   const total = list.length;
   const question = list[at];
@@ -61,13 +59,13 @@ export function ChapterQuiz({ chapter, nextTitle }: { chapter: number; nextTitle
 
       {question && (
         <>
-          <p className="chapter-quiz__question" id={`quiz-${chapter}`}>{question.question[lang]}</p>
+          <p className="chapter-quiz__question" id={`quiz-${chapter}`}>{question.question}</p>
           <div className="chapter-quiz__options" role="group" aria-labelledby={`quiz-${chapter}`}>
             {question.order.map((option) => {
               const state = picked === null ? '' : option === 0 ? 'chapter-quiz__option--right' : option === picked ? 'chapter-quiz__option--wrong' : '';
               return (
                 <button key={option} className={`chapter-quiz__option ${state}`} disabled={picked !== null} onClick={() => pick(option)}>
-                  {question.options[option][lang]}
+                  {question.options[option]}
                   {picked !== null && option === 0 && <Check size={20} aria-hidden="true" />}
                 </button>
               );

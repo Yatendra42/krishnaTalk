@@ -10,6 +10,9 @@ import { ChapterSidebar } from '@/app/components/ChapterSidebar';
 import { SidebarWrapper } from '@/app/components/SidebarWrapper';
 import { VerseNavigator } from '@/app/components/VerseNavigator';
 import { ChapterQuiz } from '@/app/components/ChapterQuiz';
+import { ChapterIntro } from '@/app/components/ChapterIntro';
+import { loadQuestions, toLang } from '@/services/gitaContent';
+import initTranslations from '@/i18n';
 import { AudioProvider } from '@/contexts/AudioContext';
 
 interface PageProps {
@@ -19,17 +22,20 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { id, locale } = await params;
   const chapterId = parseInt(id, 10);
-  const chapter = await dataService.getChapterById(chapterId, locale);
+  const [{ t }, chapter] = await Promise.all([
+    initTranslations(locale, ['translation']),
+    dataService.getChapterById(chapterId, locale),
+  ]);
 
   if (!chapter) {
     return {
-      title: 'Chapter Not Found',
+      title: t('meta.notFound'),
     };
   }
 
   return {
-    title: `Chapter ${chapter.number}: ${chapter.title} | Bhagavad Gita`,
-    description: chapter.subtitle,
+    title: `${t('chapter.label', { number: chapter.number })}: ${chapter.title} | ${t('meta.site')}`,
+    description: chapter.summary.match(/^.*?[.।](?=\s)/)?.[0] ?? chapter.title,
   };
 }
 
@@ -42,7 +48,11 @@ export default async function ChapterPage({ params }: PageProps) {
     notFound();
   }
 
-  const allChapters = await dataService.getChapterSummaries(locale);
+  const [{ t }, allChapters, questions] = await Promise.all([
+    initTranslations(locale, ['translation']),
+    dataService.getChapterSummaries(locale),
+    loadQuestions(chapterId, toLang(locale)),
+  ]);
 
   return (
     <AudioProvider>
@@ -53,12 +63,13 @@ export default async function ChapterPage({ params }: PageProps) {
           chapterNumber={chapter.number}
           title={chapter.title}
           subtitle={chapter.subtitle}
+          subtitleLang="sa"
           imageUrl={chapter.imageUrl}
         />
 
         <AudioPlayer
           verseNumber={`${chapter.number}.1`}
-          label="Sanskrit Audio"
+          label={t('audio.label')}
         />
 
         <main id="main-content" className="main-content">
@@ -67,6 +78,8 @@ export default async function ChapterPage({ params }: PageProps) {
 
             <div className="content-primary">
               <div className="verse-list">
+                <ChapterIntro text={chapter.summary} />
+
                 {chapter.verses.map((verse, index) => (
                   <VerseCard
                     key={verse.id}
@@ -79,15 +92,15 @@ export default async function ChapterPage({ params }: PageProps) {
                 {chapter.verses.length < chapter.verseCount && (
                   <div className="load-more">
                     <p className="load-more__text">
-                      Showing {chapter.verses.length} of {chapter.verseCount} verses
+                      {t('chapter.showing', { shown: chapter.verses.length, total: chapter.verseCount })}
                     </p>
                     <button className="load-more__button">
-                      Load More Verses
+                      {t('chapter.more')}
                     </button>
                   </div>
                 )}
 
-                <ChapterQuiz chapter={chapter.number} nextTitle={allChapters[chapter.number]?.title} />
+                <ChapterQuiz chapter={chapter.number} questions={questions} nextTitle={allChapters[chapter.number]?.title} />
               </div>
             </div>
 
@@ -95,6 +108,7 @@ export default async function ChapterPage({ params }: PageProps) {
               <ChapterSidebar
                 currentChapter={chapter.number}
                 chapters={allChapters}
+                locale={locale}
               />
               <VerseNavigator
                 totalVerses={chapter.verseCount}

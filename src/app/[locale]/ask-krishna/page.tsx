@@ -1,16 +1,16 @@
-import type { Metadata } from 'next';
 import { Header } from '@/app/components/Header';
 import { Footer } from '@/app/components/Footer';
 import { HeroWithImage } from '@/app/components/HeroWithImage';
 import { AskKrishnaPage } from '@/app/components/AskKrishna';
+import { loadTopics, toLang } from '@/services/gitaContent';
+import { pageMetadata } from '@/lib/pageMetadata';
 import initTranslations from '@/i18n';
 
-export const metadata: Metadata = {
-  title: 'Ask Krishna | Answers from the Bhagavad Gita',
-  description: 'Write what is on your mind and read the verses of the Bhagavad Gita that speak to it.',
-};
+type Props = { params: Promise<{ locale: string }> };
 
-export default async function AskPage({ params }: { params: Promise<{ locale: string }> }) {
+export const generateMetadata = ({ params }: Props) => pageMetadata(params, 'ask.title', 'ask.lead');
+
+export default async function AskPage({ params }: Props) {
   const { locale } = await params;
   const { t } = await initTranslations(locale, ['translation']);
 
@@ -19,7 +19,7 @@ export default async function AskPage({ params }: { params: Promise<{ locale: st
       <Header />
       <HeroWithImage chapterNumber={2} badge={t('ask.demo')} title={t('ask.title')} compact subtitle={t('ask.lead')} />
       <main id="main-content" className="main-content">
-        <AskKrishnaPage />
+        <AskKrishnaPage topics={(await loadTopics(toLang(locale))).map(({ id, label }) => ({ id, label }))} />
       </main>
       <Footer />
     </div>

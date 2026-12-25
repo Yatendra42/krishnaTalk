@@ -6,6 +6,8 @@
  * Future: Can be easily swapped to API endpoints
  */
 
+import i18nConfig from '../../i18nConfig';
+
 export interface Verse {
     id: string;
     number: string;
@@ -19,6 +21,8 @@ export interface Chapter {
     number: number;
     title: string;
     subtitle: string;
+    /** What the chapter is about, in a few sentences. */
+    summary: string;
     imageUrl: string;
     verseCount: number;
     verses: Verse[];
@@ -56,8 +60,9 @@ class DataService {
         this.dataPromises[locale] = import('fs/promises')
             .then(async (fs) => {
                 const path = await import('path');
-                const fileName = locale === 'hi' ? 'hi_gita.json' : 'en_gita.json';
-                const filePath = path.join(process.cwd(), 'public', 'data', fileName);
+                // One file per language. The earlier en_gita.json and hi_gita.json are still in public/data.
+                const lang = i18nConfig.locales.includes(locale) ? locale : i18nConfig.defaultLocale;
+                const filePath = path.join(process.cwd(), 'public', 'data', 'gita', `${lang}.json`);
                 const fileContents = await fs.readFile(filePath, 'utf8');
                 return JSON.parse(fileContents);
             })

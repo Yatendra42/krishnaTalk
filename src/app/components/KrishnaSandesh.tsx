@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Shuffle } from 'lucide-react';
-import { cardById, chapterImage, chapterOf, type Card } from '@/services/gitaContent';
+import { chapterImage, chapterOf, type Card } from '@/services/gitaContent';
 import { drawCard, useProgress } from '@/services/progressService';
 import { useGitaLocale } from '@/hooks/useGitaLocale';
 import { openAskKrishna } from './AskKrishna';
@@ -14,8 +14,8 @@ import { CardAlbum, CardBack, CardFace, CardMeaning, CardTools } from './Sandesh
 const FAN = 9; // cards seen on screen; the deck itself has 52
 const SHUFFLE_MS = 1500;
 
-export function KrishnaSandesh() {
-  const { t, lang, verseHref } = useGitaLocale();
+export function KrishnaSandesh({ cards }: { cards: Card[] }) {
+  const { t, verseHref } = useGitaLocale();
   const progress = useProgress();
   const [phase, setPhase] = useState<'idle' | 'shuffling' | 'open'>('idle');
   const [card, setCard] = useState<Card | null>(null);
@@ -30,7 +30,8 @@ export function KrishnaSandesh() {
     setPhase('shuffling');
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     timer.current = setTimeout(() => {
-      setCard(cardById.get(drawCard())!);
+      const id = drawCard();
+      setCard(cards.find((c) => c.id === id)!);
       setDraws((n) => n + 1);
       setPhase('open');
     }, calm ? 150 : SHUFFLE_MS);
@@ -71,7 +72,7 @@ export function KrishnaSandesh() {
               )}
             </div>
             <span className="visually-hidden" role="status">
-              {phase === 'shuffling' ? t('cards.shuffling') : isOpen ? `${t('cards.yours')}: ${card.message[lang]}` : ''}
+              {phase === 'shuffling' ? t('cards.shuffling') : isOpen ? `${t('cards.yours')}: ${card.message}` : ''}
             </span>
           </div>
 
@@ -116,7 +117,7 @@ export function KrishnaSandesh() {
           <span>{t('cards.count', { count: received })}</span>
         </div>
         <p className="sandesh-section__lead">{t('cards.foundLead')}</p>
-        <CardAlbum />
+        <CardAlbum cards={cards} />
         <button className="btn btn--muted btn--icon sandesh-section__ask" onClick={openAskKrishna}>
           <PeacockFeather size={20} />
           {t('ask.title')}

@@ -9,7 +9,7 @@ import { Diya } from './GitaIcons';
 
 /** Home page: three small steps for the day and the last seven lamps. */
 export function TodayPractice() {
-  const { t, lang, path, verseHref, verseLabel } = useGitaLocale();
+  const { t, locale, path, verseHref, verseLabel } = useGitaLocale();
   const progress = useProgress();
   const week = useLastDays(7);
   const today = dayKey();
@@ -57,7 +57,7 @@ export function TodayPractice() {
               return (
                 <span key={dayKey(day)} className={lit ? 'lamp lamp--lit' : 'lamp'}>
                   <Diya size={28} lit={lit} />
-                  {day.toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { weekday: 'short' })}
+                  {day.toLocaleDateString(locale, { weekday: 'short' })}
                 </span>
               );
             })}
