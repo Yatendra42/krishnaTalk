@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
 import { useGitaLocale } from '@/hooks/useGitaLocale';
-import i18nConfig from '../../../i18nConfig';
+import { localePath } from '@/lib/locale';
 import { Search, BookOpen, Menu, X } from 'lucide-react';
 import { LampCount } from './ReadingProgress';
 import Logo from "../../../public/logo.png";
@@ -39,13 +39,7 @@ export function Header() {
     const expires = date.toUTCString();
     document.cookie = `NEXT_LOCALE=${newLocale};expires=${expires};path=/`;
 
-    if (currentLocale === i18nConfig.defaultLocale && !pathname.startsWith(`/${currentLocale}`)) {
-      router.push('/' + newLocale + pathname);
-    } else {
-      router.push(pathname.replace(`/${currentLocale}`, `/${newLocale}`));
-    }
-    
-    router.refresh();
+    router.push(localePath(newLocale, currentPath) + window.location.hash);
   };
 
   return (
