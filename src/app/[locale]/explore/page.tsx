@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { dataService } from '@/services/dataService';
 import { Header } from '@/app/components/Header';
 import { Footer } from '@/app/components/Footer';
+import { ChapterProgress, ContinueReading } from '@/app/components/ReadingProgress';
 
 export const metadata: Metadata = {
   title: 'Explore All Chapters | Bhagavad Gita',
@@ -27,6 +28,8 @@ export default async function ExplorePage({ params }: { params: Promise<{ locale
             The Bhagavad Gita consists of 18 chapters, each exploring different aspects of life, duty, and spirituality.
           </p>
         </div>
+
+        <ContinueReading titles={chapters.map((chapter) => chapter.title)} />
 
         <div className="explore-grid">
           {chapters.map((chapter) => (
@@ -58,6 +61,7 @@ export default async function ExplorePage({ params }: { params: Promise<{ locale
                 <div className="explore-card__meta">
                   {chapter.verseCount} verses
                 </div>
+                <ChapterProgress chapter={chapter.number} />
               </div>
             </Link>
           ))}

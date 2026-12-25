@@ -128,6 +128,10 @@ h3 {
   }
 }
 
+.visually-hidden {
+  @include visually-hidden;
+}
+
 /* Smooth animations */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -160,3 +164,7 @@ h3 {
 @import "./components/landing";
 @import "./components/explore";
 @import "./components/about";
+@import "./components/reading-progress";
+@import "./components/krishna-sandesh";
+@import "./components/ask-krishna";
+@import "./components/journey";

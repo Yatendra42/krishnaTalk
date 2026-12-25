@@ -2,7 +2,7 @@
     "chapters": [
         {
             "number": 1,
-            "title": "Arjuna Vishad Yog",
+            "title": "अर्जुन विषाद योग",
             "subtitle": "The Yoga of Arjuna's Dejection",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 47,
@@ -387,7 +387,7 @@
         },
         {
             "number": 2,
-            "title": "Sankhya Yoga",
+            "title": "सांख्य योग",
             "subtitle": "The Yoga of Knowledge",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 72,
@@ -972,7 +972,7 @@
         },
         {
             "number": 3,
-            "title": "Karma Yoga",
+            "title": "कर्म योग",
             "subtitle": "The Yoga of Action",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 43,
@@ -1325,7 +1325,7 @@
         },
         {
             "number": 4,
-            "title": "Jnana Karma Sanyasa Yoga",
+            "title": "ज्ञान कर्म संन्यास योग",
             "subtitle": "The Yoga of Knowledge and Renunciation",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 42,
@@ -1670,7 +1670,7 @@
         },
         {
             "number": 5,
-            "title": "Karma Sanyasa Yoga",
+            "title": "कर्म संन्यास योग",
             "subtitle": "The Yoga of Renunciation",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 29,
@@ -1911,7 +1911,7 @@
         },
         {
             "number": 6,
-            "title": "Dhyana Yoga",
+            "title": "ध्यान योग",
             "subtitle": "The Yoga of Meditation",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 47,
@@ -2296,7 +2296,7 @@
         },
         {
             "number": 7,
-            "title": "Gyan Vigyana Yoga",
+            "title": "ज्ञान विज्ञान योग",
             "subtitle": "The Yoga of Wisdom and Realization",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 30,
@@ -2545,7 +2545,7 @@
         },
         {
             "number": 8,
-            "title": "Akshara Brahma Yoga",
+            "title": "अक्षर ब्रह्म योग",
             "subtitle": "The Yoga of the Imperishable Brahman",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 28,
@@ -2778,7 +2778,7 @@
         },
         {
             "number": 9,
-            "title": "Raja Vidya Yoga",
+            "title": "राजविद्या योग",
             "subtitle": "The Yoga of Sovereign Science and Secret",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 34,
@@ -3059,7 +3059,7 @@
         },
         {
             "number": 10,
-            "title": "Vibhuti Yoga",
+            "title": "विभूति योग",
             "subtitle": "The Yoga of Divine Glories",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 42,
@@ -3404,7 +3404,7 @@
         },
         {
             "number": 11,
-            "title": "Vishwaroop Darshan Yoga",
+            "title": "विश्वरूप दर्शन योग",
             "subtitle": "The Yoga of the Vision of the Universal Form",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 55,
@@ -3853,7 +3853,7 @@
         },
         {
             "number": 12,
-            "title": "Bhakti Yoga",
+            "title": "भक्ति योग",
             "subtitle": "The Yoga of Devotion",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 20,
@@ -4022,7 +4022,7 @@
         },
         {
             "number": 13,
-            "title": "Kshetra Kshetragna Vibhaga Yoga",
+            "title": "क्षेत्र क्षेत्रज्ञ विभाग योग",
             "subtitle": "The Yoga of Distinction Between Field and Knower",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 35,
@@ -4311,7 +4311,7 @@
         },
         {
             "number": 14,
-            "title": "Gunatraya Vibhaga Yoga",
+            "title": "गुणत्रय विभाग योग",
             "subtitle": "The Yoga of the Division of Three Gunas",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 27,
@@ -4536,7 +4536,7 @@
         },
         {
             "number": 15,
-            "title": "Purushottam Yoga",
+            "title": "पुरुषोत्तम योग",
             "subtitle": "The Yoga of the Supreme Divine Person",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 20,
@@ -4705,7 +4705,7 @@
         },
         {
             "number": 16,
-            "title": "Daivasura Sampad Vibhaga Yoga",
+            "title": "दैवासुर संपद् विभाग योग",
             "subtitle": "The Yoga of Divine and Demoniac Natures",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 24,
@@ -4906,7 +4906,7 @@
         },
         {
             "number": 17,
-            "title": "Shraddhatraya Vibhaga Yoga",
+            "title": "श्रद्धात्रय विभाग योग",
             "subtitle": "The Yoga of the Threefold Faith",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 28,
@@ -5139,7 +5139,7 @@
         },
         {
             "number": 18,
-            "title": "Moksha Sanyasa Yoga",
+            "title": "मोक्ष संन्यास योग",
             "subtitle": "The Yoga of Liberation and Renunciation",
             "imageUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1080",
             "verseCount": 78,

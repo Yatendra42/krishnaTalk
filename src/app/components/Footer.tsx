@@ -18,6 +18,9 @@ export function Footer() {
             <nav className="footer__links">
               <Link href="/" className="footer__link">Home</Link>
               <Link href="/explore" className="footer__link">All Chapters</Link>
+              <Link href="/krishna-sandesh" className="footer__link">Krishna Sandesh</Link>
+              <Link href="/ask-krishna" className="footer__link">Ask Krishna</Link>
+              <Link href="/my-journey" className="footer__link">My Journey</Link>
               <Link href="/about" className="footer__link">About</Link>
             </nav>
           </div>

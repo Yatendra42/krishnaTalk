@@ -87,6 +87,32 @@
     }
   }
 
+  // Leaves the row on tablets; the round button and the footer still lead there
+  &__link--wide {
+    @media (max-width: #{$breakpoint-desktop + 75px}) {
+      display: none;
+    }
+  }
+
+  &__lamp {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-xs;
+    min-height: 44px;
+    padding: 0 $spacing-sm;
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    color: $color-primary-text;
+    border-radius: $radius-md;
+    @include smooth-transition(background);
+
+    &:hover {
+      background: $color-primary-light;
+    }
+
+    @include focus-visible;
+  }
+
   &__actions {
     display: flex;
     align-items: center;

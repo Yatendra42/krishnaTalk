@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { useProgress } from '@/services/progressService';
 
 interface VerseNavigatorProps {
     currentVerse?: number;
@@ -9,6 +10,7 @@ interface VerseNavigatorProps {
 }
 
 export function VerseNavigator({ currentVerse = 1, totalVerses, chapterNumber }: VerseNavigatorProps) {
+    const { read } = useProgress();
     const [activeVerse, setActiveVerse] = useState(currentVerse);
 
     const handleVerseClick = (verseNum: number) => {
@@ -38,7 +40,7 @@ export function VerseNavigator({ currentVerse = 1, totalVerses, chapterNumber }:
                             key={verseNum}
                             onClick={() => handleVerseClick(verseNum)}
                             className={`verse-navigator__button ${verseNum === activeVerse ? 'verse-navigator__button--active' : ''
-                                }`}
+                                } ${read[`${chapterNumber}.${verseNum}`] ? 'verse-navigator__button--read' : ''}`}
                             aria-label={`Go to verse ${verseNum}`}
                         >
                             {verseNum}

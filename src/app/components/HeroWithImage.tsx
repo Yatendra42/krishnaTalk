@@ -8,10 +8,14 @@ interface HeroWithImageProps {
   chapterNumber: number;
   title: string;
   subtitle: string;
-  imageUrl: string;
+  imageUrl?: string;
+  /** Text of the badge. Leave out for "Chapter N"; null shows none. */
+  badge?: string | null;
+  /** Lower band for pages where the content should start sooner. */
+  compact?: boolean;
 }
 
-export function HeroWithImage({ chapterNumber, title, subtitle, imageUrl }: HeroWithImageProps) {
+export function HeroWithImage({ chapterNumber, title, subtitle, imageUrl, badge = `Chapter ${chapterNumber}`, compact = false }: HeroWithImageProps) {
   const [imgSrc, setImgSrc] = useState(`/assets/images/chapter_bg_${chapterNumber}.jpg`);
   const [v, setV] = useState(0);
 
@@ -24,7 +28,7 @@ export function HeroWithImage({ chapterNumber, title, subtitle, imageUrl }: Hero
   }, [chapterNumber]);
 
   return (
-    <div className="hero hero--with-image">
+    <div className={`hero hero--with-image ${compact ? 'hero--compact' : ''}`}>
       <Image
         src={`${imgSrc}${v ? `?v=${v}` : ''}`}
         alt={`Chapter ${chapterNumber} illustration`}
@@ -39,9 +43,11 @@ export function HeroWithImage({ chapterNumber, title, subtitle, imageUrl }: Hero
       <div className="hero__overlay" />
 
       <div className="hero__container">
-        <div className="hero__badge">
-          Chapter {chapterNumber}
-        </div>
+        {badge && (
+          <div className="hero__badge">
+            {badge}
+          </div>
+        )}
         <h1 className="hero__title">
           {title}
         </h1>

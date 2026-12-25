@@ -18,6 +18,20 @@
     }
   }
 
+  &--compact {
+    min-height: 0;
+
+    .hero__container {
+      padding-top: $spacing-2xl;
+      padding-bottom: $spacing-2xl;
+
+      @include mobile {
+        padding-top: $spacing-xl;
+        padding-bottom: $spacing-xl;
+      }
+    }
+  }
+
   &__image {
     position: absolute;
     inset: 0;

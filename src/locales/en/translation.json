@@ -1,5 +1,193 @@
 {
   "language": "English",
   "welcome": "Welcome to GitaTalks",
-  "select_language": "Select Language"
+  "select_language": "Select Language",
+  "nav": {
+    "home": "Home",
+    "chapters": "Chapters",
+    "about": "About",
+    "cards": "Krishna Sandesh",
+    "ask": "Ask Krishna",
+    "journey": "My Journey",
+    "search": "Search verses..."
+  },
+  "verse": {
+    "share": "Share Verse",
+    "bookmark": "Bookmark",
+    "saved": "Saved",
+    "copy": "Copy Text",
+    "copied": "Copied!",
+    "mark": "Mark as read",
+    "read": "Read",
+    "ref": "Chapter {{chapter}}, Verse {{verse}}"
+  },
+  "progress": {
+    "of": "{{read}} of {{total}} verses read",
+    "continue": "Continue reading"
+  },
+  "cards": {
+    "title": "Krishna Sandesh",
+    "lead": "52 cards, each with a message from Krishna in the Gita. Settle your mind, shuffle, and carry the message you receive through the day.",
+    "shuffle": "Shuffle the cards",
+    "again": "Shuffle again",
+    "shuffling": "Shuffling the cards",
+    "today": "For today",
+    "readVerse": "Read the full verse",
+    "save": "Save this message",
+    "unsave": "Remove from saved",
+    "share": "Share this message",
+    "copied": "Message copied",
+    "copyFailed": "Could not copy",
+    "yours": "Your message",
+    "found": "Messages you have received",
+    "foundLead": "Each shuffle opens a new message. Open any message you have received to read it again.",
+    "count": "{{count}} of 52",
+    "notYet": "Not received yet",
+    "close": "Close card",
+    "noText": "The translation could not load. Open the full verse to read it."
+  },
+  "paths": {
+    "karma": {
+      "name": "Karma",
+      "about": "The path of action"
+    },
+    "bhakti": {
+      "name": "Bhakti",
+      "about": "The path of devotion"
+    },
+    "jnana": {
+      "name": "Jnana",
+      "about": "The path of knowledge"
+    },
+    "dhyana": {
+      "name": "Dhyana",
+      "about": "The path of a still mind"
+    }
+  },
+  "ask": {
+    "title": "Ask Krishna",
+    "lead": "Write what is on your mind. The answer comes from the verses of the Gita.",
+    "demo": "Demo",
+    "note": "This is a demo. The replies come not from Krishna but from an AI-style guide that picks verses matching your question.",
+    "hello": "Namaste. What is on your mind today?",
+    "privacy": "Your question stays in this browser and is not sent anywhere.",
+    "placeholder": "Write your question",
+    "send": "Send",
+    "close": "Close",
+    "you": "You asked",
+    "thinking": "Looking through the verses",
+    "tryNow": "Try this now",
+    "nearest": "The verses closest to your words:",
+    "thisVerse": "Here is that verse:",
+    "about": "I am not Krishna. I am an AI-style guide based on the Gita, still a demo. I look for verses that fit your question and show them to you.",
+    "greet": "Namaste. Write what is on your mind in your own words.",
+    "thanks": "May your day go well. Come back whenever you wish.",
+    "none": "I did not find a verse that fits this question. Try other words, or pick one of these:",
+    "failed": "The verses could not load. Check your connection and try again.",
+    "stay": "I am only a demo, and this needs a person beside you. Please call the number above now, or phone someone you trust.",
+    "back": "I am safe, return to the Gita chat",
+    "topics": "Others also ask",
+    "new": "New conversation",
+    "says": {
+      "krishna": "Krishna says",
+      "arjuna": "Arjuna says",
+      "sanjaya": "Sanjaya says",
+      "dhritarashtra": "Dhritarashtra says"
+    }
+  },
+  "care": {
+    "crisis1": "I am concerned about you after reading that. No verse right now; you come first.",
+    "crisis2": "Are you safe right now? If you are thinking of hurting yourself, please talk to a person now. Move away from anything you could use, and ask someone you trust to be with you.",
+    "manas": "Call Tele-MANAS on 14416",
+    "manasNote": "Free in India, day and night, in many languages",
+    "emergency": "In immediate danger: 112",
+    "elsewhere": "Outside India, find your country's number at findahelpline.com.",
+    "danger1": "What you wrote is serious, and it is not your fault.",
+    "danger2": "If you are in danger now, call 112. Go somewhere safe and tell someone you trust.",
+    "women": "Women's helpline: 181"
+  },
+  "practice": {
+    "title": "Today’s Practice",
+    "lead": "Three small steps, a few minutes. Light one lamp for the day.",
+    "read": "Read one verse",
+    "readGo": "Open the verse",
+    "card": "Receive one message",
+    "cardSub": "One of 52 cards, for you",
+    "cardGo": "Shuffle the cards",
+    "ask": "Ask what is on your mind",
+    "askSub": "An answer from the verses",
+    "askGo": "Ask Krishna",
+    "done": "Done today",
+    "run_one": "{{count}} lamp lit",
+    "run_other": "{{count}} lamps in a row",
+    "none": "Light your first lamp today",
+    "rule": "Missing one day does not break the row."
+  },
+  "quiz": {
+    "title": "Reflect on this chapter",
+    "lead": "Three questions, no time limit. Each answer shows its verse.",
+    "start": "Begin",
+    "right": "Right",
+    "wrong": "The right answer is marked above in green",
+    "next": "Next question",
+    "finish": "Finish",
+    "again": "Try again",
+    "nextChapter": "Next chapter",
+    "of": "Question {{at}} of {{total}}",
+    "all": "All three right. The chapter is settling in.",
+    "some": "{{score}} of {{total}} right. Read the verses again and return."
+  },
+  "journey": {
+    "title": "My Journey",
+    "lead": "What you have read, the messages you received and the lamps you lit, in one place.",
+    "lamps": "Lamps in a row",
+    "verses": "Verses read",
+    "cards": "Messages received",
+    "chapters": "Chapters finished",
+    "lampsTitle": "Row of lamps",
+    "lampsLead": "A lamp is lit on each day you read a verse or draw a card.",
+    "path": "The path of 18 chapters",
+    "milestones": "Milestones",
+    "stored": "All this is kept in this browser. Clearing the browser's data clears it too.",
+    "storedOff": "This browser is not letting progress be saved, so it will be lost when you close the page.",
+    "reset": "Clear my progress",
+    "resetAsk": "All progress will be erased and cannot be brought back.",
+    "resetYes": "Yes, clear it",
+    "cancel": "Keep it",
+    "reached": "New milestone"
+  },
+  "milestones": {
+    "diya1": {
+      "name": "First lamp",
+      "how": "Read a first verse or draw a first card"
+    },
+    "diya7": {
+      "name": "Seven lamps",
+      "how": "Come back on seven days"
+    },
+    "diya21": {
+      "name": "Twenty-one lamps",
+      "how": "Come back on twenty-one days"
+    },
+    "chapter1": {
+      "name": "First chapter",
+      "how": "Read every verse of one chapter"
+    },
+    "mala": {
+      "name": "One mala",
+      "how": "Read 108 verses"
+    },
+    "path": {
+      "name": "One path complete",
+      "how": "Receive all 13 messages of one path"
+    },
+    "deck": {
+      "name": "Every message",
+      "how": "Receive all 52 messages"
+    },
+    "gita": {
+      "name": "The whole Gita",
+      "how": "Finish all 18 chapters"
+    }
+  }
 }

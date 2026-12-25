@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "result-anxiety",
+    "label": {
+      "hi": "फल की चिंता",
+      "en": "Worry about results"
+    },
+    "keywords": [
+      "चिंता",
+      "चिन्ता",
+      "टेंशन",
+      "तनाव",
+      "परिणाम",
+      "नतीजा",
+      "नतीजे",
+      "रिजल्ट",
+      "घबराहट",
+      "बेचैन",
+      "बेचैनी",
+      "परेशान",
+      "worry",
+      "worried",
+      "anxious",
+      "anxiety",
+      "stress",
+      "stressed",
+      "tension",
+      "outcome",
+      "overthinking",
+      "overthink",
+      "chinta",
+      "pareshan",
+      "ghabrahat",
+      "natija"
+    ],
+    "weak": [
+      "result",
+      "results"
+    ],
+    "phrases": [
+      "ज़्यादा सोचता",
+      "ज्यादा सोचती",
+      "ज़्यादा सोचती",
+      "ज्यादा सोचता",
+      "zyada sochta"
+    ],
+    "verses": [
+      "2.47",
+      "2.48",
+      "18.58"
+    ],
+    "reply": {
+      "hi": "चिंता अक्सर उस बात की होती है जो अभी हमारे हाथ में नहीं है। श्रीकृष्ण अर्जुन को काम और उसके फल का अंतर दिखाते हैं: प्रयास तुम्हारा है, परिणाम कई बातों पर टिका है।",
+      "en": "Worry usually clings to what is not in our hands yet. Krishna shows Arjuna the difference between the work and its result: the effort is yours, while the outcome rests on many things."
+    },
+    "step": {
+      "hi": "अभी एक काग़ज़ पर दो सूची बनाएँ: क्या मेरे हाथ में है, और क्या नहीं। फिर पहली सूची का एक काम करें।",
+      "en": "Make two lists now: what is in my hands and what is not. Then do one thing from the first list."
+    },
+    "next": [
+      "fear",
+      "restless-mind"
+    ],
+    "starter": {
+      "hi": "परिणाम की चिंता कैसे छोड़ूँ?",
+      "en": "How do I stop worrying about results?"
+    }
+  },
+  {
+    "id": "exam",
+    "label": {
+      "hi": "परीक्षा और पढ़ाई",
+      "en": "Exams and study"
+    },
+    "keywords": [
+      "परीक्षा",
+      "एग्जाम",
+      "इम्तिहान",
+      "पढ़ाई",
+      "पढ़ना",
+      "पढ़ने",
+      "अंक",
+      "नंबर",
+      "विद्यार्थी",
+      "exam",
+      "exams",
+      "study",
+      "studies",
+      "studying",
+      "marks",
+      "padhai",
+      "padhna",
+      "pariksha"
+    ],
+    "weak": [
+      "student",
+      "test"
+    ],
+    "phrases": [],
+    "verses": [
+      "2.47",
+      "6.17",
+      "6.26"
+    ],
+    "reply": {
+      "hi": "पढ़ाई में गीता की सीख बहुत सीधी है: पूरा ध्यान पढ़ने पर, अंकों की घबराहट पर नहीं। साथ ही खाने, सोने और मेहनत में संतुलन, और मन भटके तो उसे बार-बार लौटाना।",
+      "en": "For study the Gita is very direct: give your full attention to the learning, not to the fear of marks. Keep food, sleep and effort in balance, and when the mind wanders, bring it back again."
+    },
+    "step": {
+      "hi": "फ़ोन दूर रखकर 25 मिनट एक ही विषय पढ़ें, फिर 5 मिनट आराम करें।",
+      "en": "Put the phone away, study one subject for 25 minutes, then rest for 5."
+    },
+    "next": [
+      "restless-mind",
+      "failure"
+    ]
+  },
+  {
+    "id": "job",
+    "label": {
+      "hi": "काम और नौकरी",
+      "en": "Work and career"
+    },
+    "keywords": [
+      "नौकरी",
+      "करियर",
+      "कैरियर",
+      "बॉस",
+      "ऑफिस",
+      "प्रमोशन",
+      "इंटरव्यू",
+      "बेरोजगार",
+      "बिज़नेस",
+      "व्यापार",
+      "job",
+      "career",
+      "boss",
+      "office",
+      "promotion",
+      "interview",
+      "unemployed",
+      "business",
+      "startup",
+      "workplace",
+      "naukri"
+    ],
+    "weak": [
+      "work",
+      "kaam"
+    ],
+    "phrases": [],
+    "verses": [
+      "18.46",
+      "2.50",
+      "3.19"
+    ],
+    "reply": {
+      "hi": "गीता किसी काम को छोटा नहीं कहती। श्रीकृष्ण कहते हैं कि अपना काम ही पूजा बन सकता है, और उसे कुशलता से, बिना आसक्ति के करना ही योग है।",
+      "en": "The Gita calls no work small. Krishna says that your own work can become worship, and that doing it with skill and without attachment is yoga."
+    },
+    "step": {
+      "hi": "आज के काम में से एक चुनें और उसे ऐसे करें जैसे किसी प्रिय को भेंट देनी हो।",
+      "en": "Pick one piece of today's work and do it as if it were a gift for someone dear."
+    },
+    "next": [
+      "result-anxiety",
+      "purpose"
+    ]
+  },
+  {
+    "id": "fear",
+    "label": {
+      "hi": "डर",
+      "en": "Fear"
+    },
+    "keywords": [
+      "डर",
+      "भय",
+      "डरता",
+      "डरती",
+      "डरपोक",
+      "साहस",
+      "हिम्मत",
+      "fear",
+      "afraid",
+      "scared",
+      "fearful",
+      "courage",
+      "brave",
+      "dar",
+      "bhay",
+      "himmat"
+    ],
+    "weak": [],
+    "phrases": [],
+    "verses": [
+      "2.40",
+      "18.66",
+      "4.10"
+    ],
+    "reply": {
+      "hi": "डर के सामने श्रीकृष्ण अर्जुन को अकेला नहीं छोड़ते। वे कहते हैं कि सही राह पर थोड़ा-सा चलना भी बड़े भय से बचाता है, और उनकी शरण में शोक की ज़रूरत नहीं।",
+      "en": "Krishna does not leave Arjuna alone with fear. He says that even a little of this practice protects from great fear, and that in his refuge there is no need to grieve."
+    },
+    "step": {
+      "hi": "जिस बात से डर है, उसका सबसे छोटा कदम लिखें और आज बस वही करें।",
+      "en": "Write down the smallest step toward the thing you fear, and do only that today."
+    },
+    "next": [
+      "result-anxiety",
+      "strength"
+    ]
+  },
+  {
+    "id": "anger",
+    "label": {
+      "hi": "गुस्सा",
+      "en": "Anger"
+    },
+    "keywords": [
+      "गुस्सा",
+      "गुस्से",
+      "क्रोध",
+      "क्रोधित",
+      "चिढ़",
+      "नाराज़",
+      "नाराज",
+      "anger",
+      "angry",
+      "rage",
+      "furious",
+      "irritated",
+      "temper",
+      "gussa",
+      "krodh",
+      "naraz"
+    ],
+    "weak": [],
+    "phrases": [],
+    "verses": [
+      "2.63",
+      "16.21",
+      "5.23"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण गुस्से की पूरी सीढ़ी दिखाते हैं: गुस्से से मूढ़ता, फिर याददाश्त का धुंधलाना, और अंत में समझ का खो जाना। इसलिए उसे पहले ही पायदान पर रोकना सबसे आसान है।",
+      "en": "Krishna traces the whole ladder of anger: anger clouds the mind, then memory slips, and at last good sense is lost. So it is easiest to stop it on the first step."
+    },
+    "step": {
+      "hi": "अगली बार गुस्सा आए तो जवाब देने से पहले दस धीमी साँसें गिनें।",
+      "en": "Next time anger rises, count ten slow breaths before you reply."
+    },
+    "next": [
+      "conflict",
+      "forgiveness"
+    ],
+    "starter": {
+      "hi": "मुझे बहुत गुस्सा आता है",
+      "en": "I get angry very easily"
+    }
+  },
+  {
+    "id": "grief",
+    "label": {
+      "hi": "किसी को खोने का दुख",
+      "en": "Losing someone"
+    },
+    "keywords": [
+      "मृत्यु",
+      "मौत",
+      "निधन",
+      "गुजर",
+      "देहांत",
+      "शोक",
+      "death",
+      "died",
+      "dead",
+      "passed",
+      "away",
+      "grief",
+      "grieving",
+      "funeral",
+      "mrityu",
+      "maut",
+      "guzar",
+      "losing someone"
+    ],
+    "weak": [
+      "loss",
+      "lost"
+    ],
+    "phrases": [
+      "खो दिया",
+      "चल बसे",
+      "चल बसी",
+      "नहीं रहे",
+      "नहीं रही",
+      "passed away",
+      "nahi rahe",
+      "guzar gaye",
+      "गुज़र गए",
+      "गुजर गए",
+      "गुज़र गई",
+      "गुजर गई"
+    ],
+    "verses": [
+      "2.20",
+      "2.13",
+      "2.22"
+    ],
+    "reply": {
+      "hi": "किसी अपने को खोने का दुख गहरा होता है, और रोना कमज़ोरी नहीं है। अर्जुन भी शोक में टूट गए थे। श्रीकृष्ण उन्हें याद दिलाते हैं कि शरीर का अंत होता है, आत्मा का नहीं।",
+      "en": "The pain of losing someone runs deep, and tears are not weakness. Arjuna too broke down in grief. Krishna reminds him that the body comes to an end, but the self does not."
+    },
+    "step": {
+      "hi": "आज उनकी एक अच्छी याद किसी अपने से बाँटें, और खुद को शोक के लिए समय दें।",
+      "en": "Share one good memory of them with someone today, and give yourself time to grieve."
+    },
+    "next": [
+      "soul",
+      "loneliness"
+    ],
+    "starter": {
+      "hi": "किसी अपने को खो दिया है",
+      "en": "I have lost someone close to me"
+    }
+  },
+  {
+    "id": "sadness",
+    "label": {
+      "hi": "उदासी",
+      "en": "Sadness"
+    },
+    "keywords": [
+      "उदास",
+      "उदासी",
+      "दुखी",
+      "निराश",
+      "निराशा",
+      "हताश",
+      "अवसाद",
+      "डिप्रेशन",
+      "sad",
+      "sadness",
+      "unhappy",
+      "depressed",
+      "depression",
+      "hopeless",
+      "crying",
+      "sorrow",
+      "udaas",
+      "dukhi",
+      "nirash"
+    ],
+    "weak": [
+      "दुख",
+      "दुःख",
+      "रोना"
+    ],
+    "phrases": [],
+    "verses": [
+      "2.14",
+      "6.5",
+      "2.56"
+    ],
+    "reply": {
+      "hi": "आपका मन भारी है, यह सुनकर अच्छा किया कि आपने कहा। श्रीकृष्ण कहते हैं कि दुख आता है और जाता भी है, और अपने आप को उठाने वाला पहला मित्र आप खुद हैं।",
+      "en": "It is good that you said your heart is heavy. Krishna says that sorrow comes and also goes, and that you yourself are the first friend who can lift you up."
+    },
+    "step": {
+      "hi": "आज किसी अपने को बताएँ कि मन भारी है। अगर उदासी कई दिनों से है, तो डॉक्टर या काउंसलर से बात करना भी सही कदम है।",
+      "en": "Tell someone close today that you feel low. If it has lasted for many days, talking to a doctor or a counsellor is also a right step."
+    },
+    "next": [
+      "loneliness",
+      "strength"
+    ]
+  },
+  {
+    "id": "confusion",
+    "label": {
+      "hi": "दुविधा",
+      "en": "A hard decision"
+    },
+    "keywords": [
+      "उलझन",
+      "दुविधा",
+      "फैसला",
+      "फ़ैसला",
+      "निर्णय",
+      "कन्फ्यूज़",
+      "कन्फ्यूज",
+      "confused",
+      "confusion",
+      "decide",
+      "decision",
+      "choose",
+      "dilemma",
+      "stuck",
+      "uljhan",
+      "duvidha",
+      "faisla",
+      "nirnay"
+    ],
+    "weak": [
+      "समझ",
+      "choice",
+      "क्या करूँ",
+      "kya karu",
+      "what should i do"
+    ],
+    "phrases": [
+      "समझ नहीं आ",
+      "samajh nahi",
+      "can't decide",
+      "cannot decide"
+    ],
+    "verses": [
+      "2.7",
+      "18.63",
+      "3.35"
+    ],
+    "reply": {
+      "hi": "गीता खुद एक दुविधा से शुरू होती है। अर्जुन मान लेते हैं कि उन्हें समझ नहीं आ रहा, और यही उनकी सबसे साहसी बात है। अंत में श्रीकृष्ण भी फैसला अर्जुन पर ही छोड़ते हैं।",
+      "en": "The Gita itself begins with a dilemma. Arjuna admits that he does not know what is right, and that is his bravest moment. In the end Krishna leaves the choice to Arjuna."
+    },
+    "step": {
+      "hi": "दोनों रास्तों के पक्ष लिखें, एक समझदार व्यक्ति से पूछें, और फिर एक दिन रुककर फैसला लें।",
+      "en": "Write down the case for each path, ask one wise person, then wait a day before you decide."
+    },
+    "next": [
+      "purpose",
+      "fear"
+    ],
+    "starter": {
+      "hi": "फैसला कैसे लूँ?",
+      "en": "How do I make a hard decision?"
+    }
+  },
+  {
+    "id": "failure",
+    "label": {
+      "hi": "असफलता",
+      "en": "Failure"
+    },
+    "keywords": [
+      "असफल",
+      "असफलता",
+      "फेल",
+      "हार",
+      "हारना",
+      "नाकाम",
+      "fail",
+      "failed",
+      "failure",
+      "lose",
+      "setback",
+      "asafal",
+      "haar"
+    ],
+    "weak": [
+      "गलती",
+      "galti",
+      "mistake",
+      "losing"
+    ],
+    "phrases": [],
+    "verses": [
+      "2.40",
+      "6.40",
+      "2.48"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण भरोसा देते हैं कि सही राह का कोई प्रयास व्यर्थ नहीं जाता। जो आप सीख चुके हैं, वह असफलता के बाद भी आपके साथ है।",
+      "en": "Krishna gives an assurance: no effort on the right path is ever wasted. What you have learned stays with you even after a failure."
+    },
+    "step": {
+      "hi": "लिखें कि इस बार क्या सीखा, और अगली कोशिश का एक छोटा बदलाव तय करें।",
+      "en": "Write what you learned this time, and choose one small change for the next try."
+    },
+    "next": [
+      "result-anxiety",
+      "strength"
+    ]
+  },
+  {
+    "id": "restless-mind",
+    "label": {
+      "hi": "भटकता मन",
+      "en": "A restless mind"
+    },
+    "keywords": [
+      "चंचल",
+      "भटक",
+      "भटकता",
+      "एकाग्र",
+      "एकाग्रता",
+      "फोकस",
+      "वश",
+      "काबू",
+      "distracted",
+      "distraction",
+      "focus",
+      "concentrate",
+      "concentration",
+      "restless",
+      "wandering",
+      "dhyan",
+      "bhatakta",
+      "ekagra"
+    ],
+    "weak": [
+      "मन",
+      "mind",
+      "man"
+    ],
+    "phrases": [
+      "ध्यान भटक",
+      "मन भटक",
+      "मन शांत",
+      "man shant",
+      "monkey mind",
+      "मन को वश",
+      "मन चंचल"
+    ],
+    "verses": [
+      "6.35",
+      "6.26",
+      "6.19"
+    ],
+    "reply": {
+      "hi": "अर्जुन की भी यही शिकायत थी कि मन हवा जैसा है, पकड़ में नहीं आता। श्रीकृष्ण इसे मानते हैं, और उपाय भी देते हैं: अभ्यास और वैराग्य।",
+      "en": "Arjuna had the same complaint: the mind is like the wind, hard to hold. Krishna agrees, and also gives the way: practice and detachment."
+    },
+    "step": {
+      "hi": "रोज़ एक ही समय पर पाँच मिनट बैठें। मन भटके तो बिना डाँटे साँस पर लौट आएँ।",
+      "en": "Sit for five minutes at the same time each day. When the mind drifts, return to the breath without scolding it."
+    },
+    "next": [
+      "meditation",
+      "habit"
+    ],
+    "starter": {
+      "hi": "मेरा मन एक जगह नहीं टिकता",
+      "en": "My mind won't stay in one place"
+    }
+  },
+  {
+    "id": "meditation",
+    "label": {
+      "hi": "ध्यान",
+      "en": "Meditation"
+    },
+    "keywords": [
+      "मेडिटेशन",
+      "साधना",
+      "समाधि",
+      "meditation",
+      "meditate",
+      "sadhana",
+      "dhyana"
+    ],
+    "weak": [
+      "योग",
+      "yoga"
+    ],
+    "phrases": [
+      "ध्यान कैसे",
+      "how to meditate",
+      "dhyan kaise"
+    ],
+    "verses": [
+      "6.10",
+      "6.19",
+      "6.25"
+    ],
+    "reply": {
+      "hi": "ध्यान के लिए श्रीकृष्ण सरल बातें कहते हैं: एकांत, स्थिर बैठक, और धीरे-धीरे मन को शांत करना। जल्दी नहीं, धीरज।",
+      "en": "For meditation Krishna keeps it simple: solitude, a steady seat, and settling the mind little by little. Patience, not hurry."
+    },
+    "step": {
+      "hi": "आज शाम दो मिनट से शुरू करें। समय बढ़ाना बाद की बात है।",
+      "en": "Begin with two minutes this evening. Making it longer can come later."
+    },
+    "next": [
+      "restless-mind",
+      "peace"
+    ]
+  },
+  {
+    "id": "loneliness",
+    "label": {
+      "hi": "अकेलापन",
+      "en": "Loneliness"
+    },
+    "keywords": [
+      "अकेला",
+      "अकेली",
+      "अकेलापन",
+      "lonely",
+      "alone",
+      "loneliness",
+      "nobody",
+      "isolated",
+      "akela",
+      "akeli",
+      "akelapan"
+    ],
+    "weak": [],
+    "phrases": [
+      "कोई नहीं है",
+      "कोई साथ नहीं",
+      "no one cares",
+      "no friends",
+      "koi nahi hai"
+    ],
+    "verses": [
+      "6.30",
+      "9.29",
+      "15.15"
+    ],
+    "reply": {
+      "hi": "अकेलेपन में श्रीकृष्ण का यह वचन सहारा देता है कि वे सबके हृदय में बसे हैं और अपने से जुड़ने वाले से कभी दूर नहीं होते।",
+      "en": "In loneliness there is comfort in Krishna's words that he lives in the heart of everyone and is never lost to one who sees him everywhere."
+    },
+    "step": {
+      "hi": "आज किसी एक व्यक्ति को फ़ोन करें, भले ही बात सिर्फ़ हालचाल की हो।",
+      "en": "Call one person today, even if only to ask how they are."
+    },
+    "next": [
+      "sadness",
+      "love"
+    ]
+  },
+  {
+    "id": "comparison",
+    "label": {
+      "hi": "दूसरों से तुलना",
+      "en": "Comparing with others"
+    },
+    "keywords": [
+      "तुलना",
+      "ईर्ष्या",
+      "जलन",
+      "जलता",
+      "compare",
+      "comparison",
+      "jealous",
+      "jealousy",
+      "envy",
+      "tulna",
+      "jalan",
+      "irshya",
+      "comparing"
+    ],
+    "weak": [],
+    "phrases": [
+      "दूसरों से",
+      "better than me",
+      "मुझसे आगे",
+      "mujhse aage"
+    ],
+    "verses": [
+      "3.35",
+      "12.13"
+    ],
+    "reply": {
+      "hi": "तुलना हमें अपनी राह से हटा देती है। श्रीकृष्ण कहते हैं कि अपना काम, कमियों के साथ भी, दूसरे की नकल से बेहतर है।",
+      "en": "Comparison pulls us off our own path. Krishna says that your own duty, even with its flaws, is better than another's done well."
+    },
+    "step": {
+      "hi": "आज दूसरों की प्रगति देखने के बजाय, पिछले साल के खुद से अपनी तुलना करें।",
+      "en": "Instead of watching others today, compare yourself with who you were a year ago."
+    },
+    "next": [
+      "purpose",
+      "ego"
+    ]
+  },
+  {
+    "id": "conflict",
+    "label": {
+      "hi": "रिश्तों में झगड़ा",
+      "en": "Conflict at home"
+    },
+    "keywords": [
+      "झगड़ा",
+      "लड़ाई",
+      "रिश्ता",
+      "रिश्ते",
+      "परिवार",
+      "पति",
+      "पत्नी",
+      "सास",
+      "fight",
+      "quarrel",
+      "relationship",
+      "family",
+      "husband",
+      "wife",
+      "conflict",
+      "argument",
+      "jhagda",
+      "rishta",
+      "parivar"
+    ],
+    "weak": [
+      "माता",
+      "पिता",
+      "दोस्त",
+      "parents",
+      "friend",
+      "mother",
+      "father"
+    ],
+    "phrases": [],
+    "verses": [
+      "12.15",
+      "17.15",
+      "6.32"
+    ],
+    "reply": {
+      "hi": "अर्जुन की पीड़ा भी अपनों को लेकर ही थी। रिश्तों के लिए गीता दो बातें देती है: ऐसी वाणी जो सच्ची भी हो और हितकारी भी, और दूसरे का सुख-दुख अपने जैसा समझना।",
+      "en": "Arjuna's pain too was about his own people. For relationships the Gita offers two things: speech that is both true and kind, and feeling another's joy and sorrow as your own."
+    },
+    "step": {
+      "hi": "अगली बातचीत में पहले सामने वाले की बात अपने शब्दों में दोहराएँ, फिर अपनी बात कहें।",
+      "en": "In your next talk, first repeat the other person's point in your own words, then say yours."
+    },
+    "next": [
+      "anger",
+      "forgiveness"
+    ]
+  },
+  {
+    "id": "forgiveness",
+    "label": {
+      "hi": "क्षमा और पछतावा",
+      "en": "Guilt and forgiveness"
+    },
+    "keywords": [
+      "माफ़",
+      "माफ",
+      "क्षमा",
+      "पछतावा",
+      "अपराधबोध",
+      "पाप",
+      "ग्लानि",
+      "forgive",
+      "forgiveness",
+      "guilt",
+      "guilty",
+      "regret",
+      "sin",
+      "ashamed",
+      "shame",
+      "maaf",
+      "kshama",
+      "paap",
+      "pachtawa"
+    ],
+    "weak": [
+      "गलती",
+      "galti",
+      "mistake"
+    ],
+    "phrases": [],
+    "verses": [
+      "9.30",
+      "9.31",
+      "18.66"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण किसी को उसकी बीती गलती से नहीं बाँधते। वे कहते हैं कि जो सही संकल्प ले लेता है, वह बदल सकता है और शांति पा सकता है।",
+      "en": "Krishna does not tie anyone to a past mistake. He says that one who has made the right resolve can change and find peace."
+    },
+    "step": {
+      "hi": "अगर किसी से माफ़ी माँगनी है, तो आज एक सच्चा वाक्य लिखकर शुरू करें।",
+      "en": "If you owe someone an apology, begin today by writing one honest sentence."
+    },
+    "next": [
+      "conflict",
+      "faith"
+    ]
+  },
+  {
+    "id": "habit",
+    "label": {
+      "hi": "आदत और लालसा",
+      "en": "Habits and cravings"
+    },
+    "keywords": [
+      "आदत",
+      "लत",
+      "बुरी",
+      "नशा",
+      "शराब",
+      "सिगरेट",
+      "वासना",
+      "लालसा",
+      "habit",
+      "habits",
+      "addiction",
+      "addicted",
+      "alcohol",
+      "smoking",
+      "craving",
+      "cravings",
+      "desire",
+      "temptation",
+      "lust",
+      "aadat",
+      "lat",
+      "nasha"
+    ],
+    "weak": [
+      "मोबाइल",
+      "इच्छा",
+      "phone",
+      "ichha"
+    ],
+    "phrases": [],
+    "verses": [
+      "2.62",
+      "3.37",
+      "6.35"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण दिखाते हैं कि लत विचार से शुरू होती है: बार-बार सोचना, फिर लगाव, फिर चाह। इसलिए बदलाव भी वहीं से शुरू होता है, और रोज़ के अभ्यास से टिकता है।",
+      "en": "Krishna shows that craving starts with a thought: dwelling on it, then attachment, then desire. So change starts there too, and holds through daily practice."
+    },
+    "step": {
+      "hi": "जिस समय चाह उठती है, उस समय की जगह बदलें या दस मिनट टहलें। नशे की लत हो तो डॉक्टर की मदद लेना कमज़ोरी नहीं है।",
+      "en": "When the urge comes, change your place or walk for ten minutes. If it is an addiction to a substance, asking a doctor for help is not weakness."
+    },
+    "next": [
+      "restless-mind",
+      "laziness"
+    ]
+  },
+  {
+    "id": "laziness",
+    "label": {
+      "hi": "आलस",
+      "en": "Laziness"
+    },
+    "keywords": [
+      "आलस",
+      "आलस्य",
+      "टालना",
+      "टालता",
+      "सुस्ती",
+      "lazy",
+      "laziness",
+      "procrastinate",
+      "procrastination",
+      "motivation",
+      "motivated",
+      "unmotivated",
+      "aalas",
+      "alas",
+      "procrastinat"
+    ],
+    "weak": [
+      "मन",
+      "मन नहीं करता",
+      "मन नहीं लगता",
+      "man nahi karta",
+      "man nahi lagta"
+    ],
+    "phrases": [
+      "no motivation"
+    ],
+    "verses": [
+      "3.8",
+      "6.16",
+      "18.39"
+    ],
+    "reply": {
+      "hi": "कुछ न करने को गीता आराम नहीं मानती। श्रीकृष्ण कहते हैं कि कर्म न करने से कर्म करना बेहतर है, क्योंकि उसके बिना शरीर भी नहीं चलता।",
+      "en": "The Gita does not treat doing nothing as rest. Krishna says that action is better than inaction, since even the body cannot go on without it."
+    },
+    "step": {
+      "hi": "जो काम टल रहा है, उसे सिर्फ़ दो मिनट के लिए शुरू करें।",
+      "en": "Start the task you are putting off, for just two minutes."
+    },
+    "next": [
+      "habit",
+      "purpose"
+    ]
+  },
+  {
+    "id": "purpose",
+    "label": {
+      "hi": "जीवन का उद्देश्य",
+      "en": "Life's purpose"
+    },
+    "keywords": [
+      "उद्देश्य",
+      "मकसद",
+      "स्वधर्म",
+      "कर्तव्य",
+      "purpose",
+      "meaning",
+      "duty",
+      "calling",
+      "passion",
+      "uddeshya",
+      "maksad",
+      "lakshya"
+    ],
+    "weak": [
+      "लक्ष्य",
+      "जीवन",
+      "धर्म",
+      "life",
+      "goal",
+      "goals",
+      "dharma",
+      "jeevan",
+      "zindagi"
+    ],
+    "phrases": [
+      "जीवन का उद्देश्य",
+      "जीवन का मकसद",
+      "meaning of life",
+      "purpose of life",
+      "zindagi ka maksad"
+    ],
+    "verses": [
+      "3.35",
+      "18.46",
+      "3.19"
+    ],
+    "reply": {
+      "hi": "गीता में जीवन का उद्देश्य कहीं दूर नहीं रखा। वह आपके स्वभाव और आज के कर्तव्य से शुरू होता है, और उसे अर्पण की तरह करने से पूरा होता है।",
+      "en": "The Gita does not place life's purpose somewhere far away. It begins with your own nature and today's duty, and grows whole when you offer that work."
+    },
+    "step": {
+      "hi": "लिखें: मैं किस काम में समय भूल जाता हूँ, और उससे किसका भला हो सकता है?",
+      "en": "Write down: which work makes me lose track of time, and whom could it help?"
+    },
+    "next": [
+      "job",
+      "confusion"
+    ],
+    "starter": {
+      "hi": "जीवन का उद्देश्य क्या है?",
+      "en": "What is the purpose of life?"
+    }
+  },
+  {
+    "id": "ego",
+    "label": {
+      "hi": "अहंकार",
+      "en": "Ego"
+    },
+    "keywords": [
+      "अहंकार",
+      "घमंड",
+      "अभिमान",
+      "गर्व",
+      "ego",
+      "proud",
+      "arrogant",
+      "arrogance",
+      "ahankar",
+      "ghamand"
+    ],
+    "weak": [
+      "pride"
+    ],
+    "phrases": [],
+    "verses": [
+      "3.27",
+      "16.18",
+      "18.58"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण कहते हैं कि अहंकार से घिरा मन मान लेता है कि सब कुछ मैंने किया, जबकि काम में अनेक हाथ और परिस्थितियाँ लगी होती हैं।",
+      "en": "Krishna says that a mind clouded by ego believes it did everything itself, while many hands and conditions stand behind every deed."
+    },
+    "step": {
+      "hi": "आज अपनी एक सफलता में साथ देने वाले तीन लोगों के नाम लिखें और एक को धन्यवाद कहें।",
+      "en": "Name three people behind one of your successes, and thank one of them today."
+    },
+    "next": [
+      "comparison",
+      "gratitude"
+    ]
+  },
+  {
+    "id": "money",
+    "label": {
+      "hi": "धन और लोभ",
+      "en": "Money and greed"
+    },
+    "keywords": [
+      "पैसा",
+      "पैसे",
+      "धन",
+      "लालच",
+      "लोभ",
+      "कर्ज़",
+      "कर्ज",
+      "अमीर",
+      "गरीब",
+      "money",
+      "wealth",
+      "greed",
+      "greedy",
+      "debt",
+      "rich",
+      "poor",
+      "paisa",
+      "lalach",
+      "karz"
+    ],
+    "weak": [],
+    "phrases": [],
+    "verses": [
+      "16.21",
+      "17.20",
+      "2.70"
+    ],
+    "reply": {
+      "hi": "गीता धन को बुरा नहीं कहती, लोभ को कहती है। श्रीकृष्ण सिखाते हैं कि इच्छाएँ समुद्र में नदियों की तरह आएँ, पर मन अपनी जगह स्थिर रहे।",
+      "en": "The Gita does not call wealth bad; it warns of greed. Krishna teaches that desires may flow in like rivers into the sea while the mind stays where it is."
+    },
+    "step": {
+      "hi": "आज कुछ खरीदने से पहले एक दिन रुकें और पूछें: ज़रूरत है या चाह?",
+      "en": "Before you buy something today, wait a day and ask: is it a need or a want?"
+    },
+    "next": [
+      "peace",
+      "gratitude"
+    ]
+  },
+  {
+    "id": "faith",
+    "label": {
+      "hi": "भक्ति और विश्वास",
+      "en": "Faith and devotion"
+    },
+    "keywords": [
+      "विश्वास",
+      "श्रद्धा",
+      "पूजा",
+      "भक्ति",
+      "प्रार्थना",
+      "शंका",
+      "faith",
+      "believe",
+      "belief",
+      "worship",
+      "prayer",
+      "pray",
+      "devotion",
+      "bhakti",
+      "vishwas",
+      "shraddha"
+    ],
+    "weak": [
+      "भगवान",
+      "ईश्वर",
+      "god",
+      "doubt",
+      "bhagwan",
+      "ishwar"
+    ],
+    "phrases": [
+      "भगवान पर",
+      "does god exist",
+      "क्या भगवान"
+    ],
+    "verses": [
+      "9.22",
+      "9.26",
+      "4.39"
+    ],
+    "reply": {
+      "hi": "भक्ति के लिए श्रीकृष्ण कोई बड़ी शर्त नहीं रखते। प्रेम से दिया एक पत्ता या फूल भी काफ़ी है, और जो उनसे जुड़े रहते हैं, उनका भार वे स्वयं उठाते हैं।",
+      "en": "For devotion Krishna sets no grand condition. A leaf or a flower given with love is enough, and he himself carries the needs of those who stay joined to him."
+    },
+    "step": {
+      "hi": "आज अपने शब्दों में एक मिनट की प्रार्थना करें। शब्द सही हों, यह ज़रूरी नहीं।",
+      "en": "Pray for one minute today in your own words. They need not be perfect."
+    },
+    "next": [
+      "other-paths",
+      "peace"
+    ]
+  },
+  {
+    "id": "other-paths",
+    "label": {
+      "hi": "दूसरी आस्थाएँ",
+      "en": "Other faiths"
+    },
+    "keywords": [
+      "देवता",
+      "मस्जिद",
+      "धर्मों",
+      "religion",
+      "religions",
+      "religious",
+      "gods",
+      "hindu",
+      "muslim",
+      "christian",
+      "faiths"
+    ],
+    "weak": [
+      "धर्म",
+      "मंदिर",
+      "temple"
+    ],
+    "phrases": [
+      "दूसरे धर्म",
+      "other religion",
+      "dusre dharm"
+    ],
+    "verses": [
+      "4.11",
+      "7.21"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण कहते हैं कि लोग जिस भाव से उनके पास आते हैं, वे उसी भाव से मिलते हैं, और जिस रूप को श्रद्धा से पूजा जाए, उसमें श्रद्धा को दृढ़ करते हैं।",
+      "en": "Krishna says that however people come to him, he meets them in that same way, and that he makes firm the faith with which any form is worshipped."
+    },
+    "step": {
+      "hi": "किसी दूसरी परंपरा के व्यक्ति से आज पूछें कि उन्हें किस बात से शांति मिलती है।",
+      "en": "Ask someone of another tradition today what brings them peace."
+    },
+    "next": [
+      "faith",
+      "equality"
+    ]
+  },
+  {
+    "id": "soul",
+    "label": {
+      "hi": "आत्मा",
+      "en": "The self"
+    },
+    "keywords": [
+      "आत्मा",
+      "पुनर्जन्म",
+      "मोक्ष",
+      "मरने",
+      "soul",
+      "atman",
+      "reincarnation",
+      "rebirth",
+      "afterlife",
+      "moksha",
+      "liberation",
+      "atma",
+      "punarjanm"
+    ],
+    "weak": [
+      "अगला",
+      "जन्म",
+      "self"
+    ],
+    "phrases": [
+      "मरने के बाद",
+      "after death",
+      "after we die",
+      "marne ke baad"
+    ],
+    "verses": [
+      "2.20",
+      "2.22",
+      "2.23"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण आत्मा को अजन्मा और अविनाशी बताते हैं। शरीर बदलना उनके लिए पुराने कपड़े बदलने जैसा है।",
+      "en": "Krishna describes the self as unborn and indestructible. A change of body, he says, is like changing worn-out clothes."
+    },
+    "step": {
+      "hi": "शांत बैठकर एक मिनट सोचें: मेरे भीतर वह क्या है जो बचपन से अब तक वही है?",
+      "en": "Sit quietly for a minute and ask: what in me has been the same since childhood?"
+    },
+    "next": [
+      "grief",
+      "karma"
+    ]
+  },
+  {
+    "id": "karma",
+    "label": {
+      "hi": "कर्मयोग",
+      "en": "Karma yoga"
+    },
+    "keywords": [
+      "कर्मयोग",
+      "कर्मफल",
+      "भाग्य",
+      "किस्मत",
+      "karma",
+      "karmayoga",
+      "fate",
+      "destiny",
+      "luck",
+      "kismat",
+      "bhagya"
+    ],
+    "weak": [
+      "कर्म"
+    ],
+    "phrases": [
+      "कर्मयोग",
+      "karma yoga",
+      "कर्म क्या",
+      "what is karma"
+    ],
+    "verses": [
+      "2.47",
+      "3.19",
+      "4.18"
+    ],
+    "reply": {
+      "hi": "गीता का कर्म केवल भाग्य का लेखा नहीं है। कर्मयोग का अर्थ है: अपना काम पूरे मन से करना और फल की पकड़ ढीली रखना।",
+      "en": "In the Gita karma is not only a ledger of fate. Karma yoga means doing your work wholeheartedly and holding its fruit loosely."
+    },
+    "step": {
+      "hi": "आज एक काम बिना श्रेय की उम्मीद के करें।",
+      "en": "Do one thing today without expecting credit."
+    },
+    "next": [
+      "purpose",
+      "result-anxiety"
+    ]
+  },
+  {
+    "id": "peace",
+    "label": {
+      "hi": "शांति",
+      "en": "Peace"
+    },
+    "keywords": [
+      "शांति",
+      "शान्ति",
+      "सुकून",
+      "खुशी",
+      "प्रसन्न",
+      "संतोष",
+      "peace",
+      "peaceful",
+      "calm",
+      "happiness",
+      "happy",
+      "joy",
+      "content",
+      "contentment",
+      "shanti",
+      "sukoon",
+      "khushi"
+    ],
+    "weak": [
+      "सुख",
+      "sukh"
+    ],
+    "phrases": [
+      "मन की शांति",
+      "peace of mind",
+      "man ki shanti"
+    ],
+    "verses": [
+      "2.70",
+      "2.66",
+      "5.29"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण शांति को इच्छाओं के पूरा होने से नहीं जोड़ते। समुद्र की तरह जो भीतर से भरा है, उसे लहरें डिगा नहीं पातीं।",
+      "en": "Krishna does not tie peace to having every wish fulfilled. One who is full within, like the ocean, is not shaken by what flows in."
+    },
+    "step": {
+      "hi": "आज सोने से पहले तीन बातें लिखें जो पहले से आपके पास हैं।",
+      "en": "Before you sleep tonight, write three things you already have."
+    },
+    "next": [
+      "meditation",
+      "gratitude"
+    ]
+  },
+  {
+    "id": "gratitude",
+    "label": {
+      "hi": "कृतज्ञता",
+      "en": "Gratitude"
+    },
+    "keywords": [
+      "धन्यवाद",
+      "आभार",
+      "कृतज्ञ",
+      "शुक्रिया",
+      "grateful",
+      "gratitude",
+      "thankful",
+      "aabhar"
+    ],
+    "weak": [],
+    "phrases": [],
+    "verses": [
+      "9.27",
+      "17.16"
+    ],
+    "reply": {
+      "hi": "गीता में कृतज्ञता एक काम है: जो करो, जो खाओ, जो दो, उसे अर्पण की तरह करो।",
+      "en": "In the Gita gratitude is something you do: whatever you do, eat or give, make it an offering."
+    },
+    "step": {
+      "hi": "आज के भोजन से पहले एक पल रुककर उन हाथों को याद करें जिनसे वह आप तक पहुँचा।",
+      "en": "Before you eat today, pause and think of the hands that brought the food to you."
+    },
+    "next": [
+      "peace",
+      "ego"
+    ]
+  },
+  {
+    "id": "love",
+    "label": {
+      "hi": "प्रेम",
+      "en": "Love"
+    },
+    "keywords": [
+      "ब्रेकअप",
+      "शादी",
+      "विवाह",
+      "breakup",
+      "heartbreak",
+      "heartbroken",
+      "marriage",
+      "pyar",
+      "pyaar",
+      "shaadi"
+    ],
+    "weak": [
+      "प्यार",
+      "प्रेम",
+      "love",
+      "partner",
+      "prem",
+      "dil"
+    ],
+    "phrases": [
+      "दिल टूट",
+      "dil toot",
+      "broke up",
+      "broken heart"
+    ],
+    "verses": [
+      "12.13",
+      "9.29",
+      "2.14"
+    ],
+    "reply": {
+      "hi": "गीता का प्रेम पकड़ने वाला नहीं, सबका भला चाहने वाला है। और दिल टूटने का दर्द भी, श्रीकृष्ण के शब्दों में, आने-जाने वाला है।",
+      "en": "Love in the Gita does not grip; it wishes well to all. And even the pain of a broken heart, in Krishna's words, comes and goes."
+    },
+    "step": {
+      "hi": "किसी से कुछ पाने के लिए नहीं, सिर्फ़ उनके भले के लिए एक काम करें।",
+      "en": "Do one thing for someone's good, not to get something back."
+    },
+    "next": [
+      "loneliness",
+      "conflict"
+    ]
+  },
+  {
+    "id": "leadership",
+    "label": {
+      "hi": "नेतृत्व",
+      "en": "Leadership"
+    },
+    "keywords": [
+      "नेता",
+      "नेतृत्व",
+      "आदर्श",
+      "परवरिश",
+      "leader",
+      "leadership",
+      "manager",
+      "parenting",
+      "neta"
+    ],
+    "weak": [
+      "टीम",
+      "बच्चे",
+      "team",
+      "manage",
+      "children",
+      "kids",
+      "bachche"
+    ],
+    "phrases": [],
+    "verses": [
+      "3.21",
+      "18.46"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण कहते हैं कि लोग बातों से कम और आचरण से ज़्यादा सीखते हैं। जो आप करते हैं, वही दूसरों का पैमाना बन जाता है।",
+      "en": "Krishna says that people learn less from words than from conduct. What you do becomes the measure others use."
+    },
+    "step": {
+      "hi": "एक बात चुनें जो आप दूसरों से चाहते हैं, और इस हफ़्ते पहले खुद करके दिखाएँ।",
+      "en": "Choose one thing you want from others and show it yourself first this week."
+    },
+    "next": [
+      "job",
+      "ego"
+    ]
+  },
+  {
+    "id": "balance",
+    "label": {
+      "hi": "संतुलित दिनचर्या",
+      "en": "A balanced routine"
+    },
+    "keywords": [
+      "खाना",
+      "नींद",
+      "सोना",
+      "स्वास्थ्य",
+      "सेहत",
+      "दिनचर्या",
+      "भोजन",
+      "food",
+      "eat",
+      "eating",
+      "sleep",
+      "health",
+      "healthy",
+      "routine",
+      "balance",
+      "diet",
+      "khana",
+      "neend",
+      "sehat"
+    ],
+    "weak": [],
+    "phrases": [],
+    "verses": [
+      "6.16",
+      "6.17",
+      "17.8"
+    ],
+    "reply": {
+      "hi": "श्रीकृष्ण बीच का रास्ता बताते हैं: न बहुत खाना, न भूखे रहना; न बहुत सोना, न लगातार जागना। संतुलन ही दुख मिटाने वाला योग है।",
+      "en": "Krishna points to the middle way: neither too much food nor none, neither too much sleep nor constant waking. Balance is the yoga that ends sorrow."
+    },
+    "step": {
+      "hi": "आज सोने और जागने का समय तय करें। बीमारी की बात हो तो डॉक्टर की सलाह मानें।",
+      "en": "Fix a time to sleep and wake today. For an illness, go by your doctor's advice."
+    },
+    "next": [
+      "meditation",
+      "habit"
+    ]
+  },
+  {
+    "id": "equality",
+    "label": {
+      "hi": "समानता",
+      "en": "Equality"
+    },
+    "keywords": [
+      "जाति",
+      "जात",
+      "वर्ण",
+      "ऊँच",
+      "नीच",
+      "छुआछूत",
+      "भेदभाव",
+      "बराबर",
+      "caste",
+      "varna",
+      "equality",
+      "equal",
+      "discrimination",
+      "untouchable",
+      "gender",
+      "jaati",
+      "bhedbhav"
+    ],
+    "weak": [
+      "स्त्री",
+      "महिला",
+      "women"
+    ],
+    "phrases": [],
+    "verses": [
+      "5.18",
+      "9.29"
+    ],
+    "reply": {
+      "hi": "इस विषय पर गीता की अलग-अलग व्याख्याएँ रही हैं। पर ये श्लोक साफ़ कहते हैं कि भगवान सबमें समान हैं और ज्ञानी सबको समान दृष्टि से देखते हैं।",
+      "en": "The Gita has been read in different ways on this. These verses are clear that the Lord is the same in all, and that the wise look on everyone with an equal eye."
+    },
+    "step": {
+      "hi": "आज किसी ऐसे व्यक्ति से बराबरी और आदर से बात करें जिसे अक्सर अनदेखा किया जाता है।",
+      "en": "Speak today, as an equal and with respect, to someone who is often overlooked."
+    },
+    "next": [
+      "other-paths",
+      "ego"
+    ]
+  },
+  {
+    "id": "violence",
+    "label": {
+      "hi": "हिंसा और बदला",
+      "en": "Violence and revenge"
+    },
+    "keywords": [
+      "युद्ध",
+      "हिंसा",
+      "बदला",
+      "दुश्मन",
+      "शत्रु",
+      "war",
+      "violence",
+      "violent",
+      "kill",
+      "enemy",
+      "enemies",
+      "revenge",
+      "yuddh",
+      "badla",
+      "dushman"
+    ],
+    "weak": [
+      "hurt"
+    ],
+    "phrases": [
+      "बदला लेना",
+      "badla lena",
+      "take revenge"
+    ],
+    "verses": [
+      "16.2",
+      "16.3"
+    ],
+    "reply": {
+      "hi": "कुरुक्षेत्र का युद्ध अर्जुन के अपने कर्तव्य का प्रसंग है, किसी से बदला लेने की छूट नहीं। श्रीकृष्ण दैवी गुणों में अहिंसा, क्षमा और दया को गिनाते हैं।",
+      "en": "The war at Kurukshetra is the setting of Arjuna's own duty, not a licence for revenge. Among the divine qualities Krishna names non-violence, forgiveness and compassion."
+    },
+    "step": {
+      "hi": "बदले का विचार आए तो किसी भरोसेमंद व्यक्ति से बात करें। अन्याय हुआ हो तो कानून की मदद लें।",
+      "en": "If thoughts of revenge come, talk to someone you trust. If you have been wronged, turn to the law."
+    },
+    "next": [
+      "anger",
+      "forgiveness"
+    ]
+  },
+  {
+    "id": "strength",
+    "label": {
+      "hi": "आत्मबल",
+      "en": "Inner strength"
+    },
+    "keywords": [
+      "ताकत",
+      "शक्ति",
+      "आत्मविश्वास",
+      "कमज़ोर",
+      "कमजोर",
+      "हौसला",
+      "मजबूत",
+      "strength",
+      "strong",
+      "confidence",
+      "confident",
+      "weak",
+      "self-doubt",
+      "himmat",
+      "taakat",
+      "shakti",
+      "aatmavishwas"
+    ],
+    "weak": [],
+    "phrases": [],
+    "verses": [
+      "6.5",
+      "2.40"
+    ],
+    "reply": {
+      "hi": "जब अर्जुन टूटते हैं, तो श्रीकृष्ण उन्हें उनकी अपनी शक्ति याद दिलाते हैं: अपने आप को खुद उठाओ, क्योंकि तुम ही अपने मित्र हो।",
+      "en": "When Arjuna falls apart, Krishna reminds him of his own strength: lift yourself up by yourself, for you are your own friend."
+    },
+    "step": {
+      "hi": "एक ऐसा कठिन समय याद करें जिससे आप निकल चुके हैं, और लिखें कि तब किस बात ने मदद की।",
+      "en": "Recall a hard time you have come through, and write down what helped you then."
+    },
+    "next": [
+      "fear",
+      "failure"
+    ]
+  }
+]

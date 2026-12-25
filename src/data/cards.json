@@ -1,0 +1,782 @@
+[
+  {
+    "id": "karma-01",
+    "path": "karma",
+    "number": 1,
+    "verse": "2.47",
+    "sanskrit": "कर्मण्येवाधिकारस्ते",
+    "message": {
+      "hi": "तुम्हारा अधिकार कर्म पर है, फल पर नहीं।",
+      "en": "Your right is to the work, not to its results."
+    },
+    "practice": {
+      "hi": "आज एक काम पूरे मन से करें, नतीजे के बारे में सोचे बिना।",
+      "en": "Do one task today with full attention, without thinking of the outcome."
+    }
+  },
+  {
+    "id": "karma-02",
+    "path": "karma",
+    "number": 2,
+    "verse": "2.48",
+    "sanskrit": "समत्वं योग उच्यते",
+    "message": {
+      "hi": "सफलता हो या असफलता, मन को समान रखना ही योग है।",
+      "en": "Staying even in success and failure is what yoga means."
+    },
+    "practice": {
+      "hi": "आज की एक सफलता और एक चूक, दोनों को शांत मन से देखें।",
+      "en": "Look at one success and one slip of today with the same calm."
+    }
+  },
+  {
+    "id": "karma-03",
+    "path": "karma",
+    "number": 3,
+    "verse": "2.50",
+    "sanskrit": "योगः कर्मसु कौशलम्",
+    "message": {
+      "hi": "कर्म को कुशलता से करना ही योग है।",
+      "en": "Yoga is skill in action."
+    },
+    "practice": {
+      "hi": "कोई छोटा काम चुनें और उसे आज सबसे अच्छे ढंग से करें।",
+      "en": "Pick a small task and do it as well as you possibly can."
+    }
+  },
+  {
+    "id": "karma-04",
+    "path": "karma",
+    "number": 4,
+    "verse": "2.40",
+    "sanskrit": "नेहाभिक्रमनाशोऽस्ति",
+    "message": {
+      "hi": "सही राह पर किया गया कोई प्रयास व्यर्थ नहीं जाता।",
+      "en": "On the right path, no effort is ever wasted."
+    },
+    "practice": {
+      "hi": "जो अच्छी आदत छूट गई थी, उसे आज पाँच मिनट से फिर शुरू करें।",
+      "en": "Restart a good habit you dropped, for just five minutes today."
+    }
+  },
+  {
+    "id": "karma-05",
+    "path": "karma",
+    "number": 5,
+    "verse": "3.8",
+    "sanskrit": "कर्म ज्यायो ह्यकर्मणः",
+    "message": {
+      "hi": "कुछ न करने से कर्म करना बेहतर है।",
+      "en": "Action is better than inaction."
+    },
+    "practice": {
+      "hi": "जिस काम को टाल रहे हैं, उसका पहला कदम अभी उठाएँ।",
+      "en": "Take the first step of the task you have been putting off."
+    }
+  },
+  {
+    "id": "karma-06",
+    "path": "karma",
+    "number": 6,
+    "verse": "3.19",
+    "sanskrit": "असक्तो ह्याचरन्कर्म",
+    "message": {
+      "hi": "आसक्ति छोड़कर अपना कर्तव्य करते रहो।",
+      "en": "Keep doing what needs to be done, without attachment."
+    },
+    "practice": {
+      "hi": "आज किसी की मदद करें और बदले में कुछ न चाहें।",
+      "en": "Help someone today and expect nothing in return."
+    }
+  },
+  {
+    "id": "karma-07",
+    "path": "karma",
+    "number": 7,
+    "verse": "3.21",
+    "sanskrit": "यद्यदाचरति श्रेष्ठः",
+    "message": {
+      "hi": "जैसा आप करते हैं, लोग वही सीखते हैं।",
+      "en": "People learn from what you do."
+    },
+    "practice": {
+      "hi": "जो बात दूसरों से चाहते हैं, वह आज पहले खुद करके दिखाएँ।",
+      "en": "Do first what you wish others would do."
+    }
+  },
+  {
+    "id": "karma-08",
+    "path": "karma",
+    "number": 8,
+    "verse": "3.35",
+    "sanskrit": "श्रेयान्स्वधर्मो विगुणः",
+    "message": {
+      "hi": "अपनी राह अधूरी सही, दूसरे की नकल से बेहतर है।",
+      "en": "Your own path, even imperfect, is better than copying another's."
+    },
+    "practice": {
+      "hi": "आज एक जगह अपनी तुलना दूसरों से करना छोड़ें।",
+      "en": "Let go of one comparison with someone else today."
+    }
+  },
+  {
+    "id": "karma-09",
+    "path": "karma",
+    "number": 9,
+    "verse": "4.18",
+    "sanskrit": "कर्मण्यकर्म यः पश्येत्",
+    "message": {
+      "hi": "कर्म के बीच भी भीतर शांत रहना बुद्धिमानी है।",
+      "en": "It is wise to stay still within, even in the middle of work."
+    },
+    "practice": {
+      "hi": "काम के बीच एक मिनट रुककर अपनी साँस पर ध्यान दें।",
+      "en": "Pause for a minute in your work and notice your breath."
+    }
+  },
+  {
+    "id": "karma-10",
+    "path": "karma",
+    "number": 10,
+    "verse": "5.10",
+    "sanskrit": "पद्मपत्रमिवाम्भसा",
+    "message": {
+      "hi": "संसार में रहो, पर कमल के पत्ते की तरह अछूते रहो।",
+      "en": "Live in the world, yet stay untouched like a lotus leaf in water."
+    },
+    "practice": {
+      "hi": "कोई चुभती बात आज मन में घर न करे, उसे गुज़र जाने दें।",
+      "en": "When a remark stings today, let it roll off you."
+    }
+  },
+  {
+    "id": "karma-11",
+    "path": "karma",
+    "number": 11,
+    "verse": "6.1",
+    "sanskrit": "कार्यं कर्म करोति यः",
+    "message": {
+      "hi": "जो फल के सहारे बिना कर्तव्य करता है, वही योगी है।",
+      "en": "One who does their duty without leaning on its fruit is a yogi."
+    },
+    "practice": {
+      "hi": "आज एक ज़िम्मेदारी बिना शिकायत के निभाएँ।",
+      "en": "Carry out one responsibility today without complaint."
+    }
+  },
+  {
+    "id": "karma-12",
+    "path": "karma",
+    "number": 12,
+    "verse": "6.40",
+    "sanskrit": "नहि कल्याणकृत्कश्चित्",
+    "message": {
+      "hi": "भलाई करने वाले का कभी बुरा अंत नहीं होता।",
+      "en": "No one who does good comes to a bad end."
+    },
+    "practice": {
+      "hi": "आज चुपचाप एक भला काम करें, किसी को बताए बिना।",
+      "en": "Do one good deed quietly today and tell no one."
+    }
+  },
+  {
+    "id": "karma-13",
+    "path": "karma",
+    "number": 13,
+    "verse": "18.46",
+    "sanskrit": "स्वकर्मणा तमभ्यर्च्य",
+    "message": {
+      "hi": "अपना काम ही पूजा बन सकता है।",
+      "en": "Your own work can become your worship."
+    },
+    "practice": {
+      "hi": "अपने दिन का पहला काम ईश्वर को अर्पित करके शुरू करें।",
+      "en": "Offer the first task of your day before you begin it."
+    }
+  },
+  {
+    "id": "bhakti-01",
+    "path": "bhakti",
+    "number": 1,
+    "verse": "4.11",
+    "sanskrit": "ये यथा मां प्रपद्यन्ते",
+    "message": {
+      "hi": "जो मुझे जिस भाव से पुकारता है, मैं उसी भाव से मिलता हूँ।",
+      "en": "However people come to me, in that same way I meet them."
+    },
+    "practice": {
+      "hi": "आज अपने शब्दों में एक छोटी प्रार्थना करें।",
+      "en": "Say a short prayer today in your own words."
+    }
+  },
+  {
+    "id": "bhakti-02",
+    "path": "bhakti",
+    "number": 2,
+    "verse": "7.7",
+    "sanskrit": "सूत्रे मणिगणा इव",
+    "message": {
+      "hi": "सब कुछ मुझमें पिरोया है, जैसे धागे में मोती।",
+      "en": "Everything is strung on me, like beads on a thread."
+    },
+    "practice": {
+      "hi": "आज जिस व्यक्ति से मिलें, उससे एक समान बात खोजें।",
+      "en": "Find one thing you share with a person you meet today."
+    }
+  },
+  {
+    "id": "bhakti-03",
+    "path": "bhakti",
+    "number": 3,
+    "verse": "7.21",
+    "sanskrit": "तामेव विदधाम्यहम्",
+    "message": {
+      "hi": "जिस रूप को श्रद्धा से पूजो, मैं उसी में श्रद्धा दृढ़ करता हूँ।",
+      "en": "Whatever form you worship with faith, I make that faith firm."
+    },
+    "practice": {
+      "hi": "किसी और की आस्था के बारे में आज आदर से सुनें।",
+      "en": "Listen with respect to someone else's faith today."
+    }
+  },
+  {
+    "id": "bhakti-04",
+    "path": "bhakti",
+    "number": 4,
+    "verse": "9.22",
+    "sanskrit": "योगक्षेमं वहाम्यहम्",
+    "message": {
+      "hi": "जो सदा मुझसे जुड़े हैं, उनका भार मैं उठाता हूँ।",
+      "en": "I carry the burden of those who stay joined to me."
+    },
+    "practice": {
+      "hi": "एक चिंता लिखें और आज के लिए उसे ईश्वर पर छोड़ दें।",
+      "en": "Write down one worry and leave it in God's hands for today."
+    }
+  },
+  {
+    "id": "bhakti-05",
+    "path": "bhakti",
+    "number": 5,
+    "verse": "9.26",
+    "sanskrit": "पत्रं पुष्पं फलं तोयं",
+    "message": {
+      "hi": "प्रेम से दिया एक पत्ता या फूल भी मुझे स्वीकार है।",
+      "en": "Even a leaf or a flower, given with love, I accept."
+    },
+    "practice": {
+      "hi": "आज किसी को कुछ छोटा, पर प्रेम से दें।",
+      "en": "Give someone something small today, with love."
+    }
+  },
+  {
+    "id": "bhakti-06",
+    "path": "bhakti",
+    "number": 6,
+    "verse": "9.27",
+    "sanskrit": "तत्कुरुष्व मदर्पणम्",
+    "message": {
+      "hi": "जो भी करो, उसे मुझे अर्पित कर दो।",
+      "en": "Whatever you do, make it an offering to me."
+    },
+    "practice": {
+      "hi": "आज का भोजन कृतज्ञता के एक पल से शुरू करें।",
+      "en": "Begin today's meal with a moment of gratitude."
+    }
+  },
+  {
+    "id": "bhakti-07",
+    "path": "bhakti",
+    "number": 7,
+    "verse": "9.29",
+    "sanskrit": "समोऽहं सर्वभूतेषु",
+    "message": {
+      "hi": "मैं सबमें समान हूँ, मेरे लिए कोई पराया नहीं।",
+      "en": "I am the same in all beings; no one is a stranger to me."
+    },
+    "practice": {
+      "hi": "जिससे मन नहीं मिलता, उससे आज नरमी से बात करें।",
+      "en": "Speak gently today to someone you find difficult."
+    }
+  },
+  {
+    "id": "bhakti-08",
+    "path": "bhakti",
+    "number": 8,
+    "verse": "9.31",
+    "sanskrit": "न मे भक्तः प्रणश्यति",
+    "message": {
+      "hi": "मेरा भक्त कभी नष्ट नहीं होता।",
+      "en": "My devotee is never lost."
+    },
+    "practice": {
+      "hi": "एक पुरानी गलती के लिए आज खुद को माफ़ करें।",
+      "en": "Forgive yourself for one old mistake today."
+    }
+  },
+  {
+    "id": "bhakti-09",
+    "path": "bhakti",
+    "number": 9,
+    "verse": "12.13",
+    "sanskrit": "मैत्रः करुण एव च",
+    "message": {
+      "hi": "किसी से द्वेष नहीं, सबसे मित्रता और करुणा रखो।",
+      "en": "Hate no one; be a friend to all, and kind."
+    },
+    "practice": {
+      "hi": "जिससे नाराज़ हैं, उसके लिए मन में एक अच्छी कामना करें।",
+      "en": "Wish well, silently, to someone you are upset with."
+    }
+  },
+  {
+    "id": "bhakti-10",
+    "path": "bhakti",
+    "number": 10,
+    "verse": "12.15",
+    "sanskrit": "यस्मान्नोद्विजते लोकः",
+    "message": {
+      "hi": "जो किसी को परेशान नहीं करता और खुद भी परेशान नहीं होता, वह मुझे प्रिय है।",
+      "en": "One who troubles no one, and whom no one troubles, is dear to me."
+    },
+    "practice": {
+      "hi": "आज बोलने से पहले एक पल रुककर शब्द चुनें।",
+      "en": "Pause for a moment before you speak today."
+    }
+  },
+  {
+    "id": "bhakti-11",
+    "path": "bhakti",
+    "number": 11,
+    "verse": "18.58",
+    "sanskrit": "मत्प्रसादात्तरिष्यसि",
+    "message": {
+      "hi": "मुझमें मन लगाओ, सब कठिनाइयाँ पार हो जाएँगी।",
+      "en": "Keep your mind on me and you will cross every difficulty."
+    },
+    "practice": {
+      "hi": "आज की सबसे कठिन बात से पहले एक बार ईश्वर को याद करें।",
+      "en": "Remember God once before the hardest part of your day."
+    }
+  },
+  {
+    "id": "bhakti-12",
+    "path": "bhakti",
+    "number": 12,
+    "verse": "18.65",
+    "sanskrit": "मामेवैष्यसि सत्यं ते",
+    "message": {
+      "hi": "मन मुझमें लगाओ, तुम मुझे ही पाओगे; तुम मुझे प्रिय हो।",
+      "en": "Fix your mind on me and you will reach me; you are dear to me."
+    },
+    "practice": {
+      "hi": "आज दो मिनट अपने इष्ट का नाम लें।",
+      "en": "Spend two minutes today with the name you hold sacred."
+    }
+  },
+  {
+    "id": "bhakti-13",
+    "path": "bhakti",
+    "number": 13,
+    "verse": "18.66",
+    "sanskrit": "मामेकं शरणं व्रज",
+    "message": {
+      "hi": "मेरी शरण में आओ, शोक मत करो।",
+      "en": "Come to me for refuge; do not grieve."
+    },
+    "practice": {
+      "hi": "जो आपके बस में नहीं, उसे आज एक बार छोड़कर देखें।",
+      "en": "Let go, just for today, of one thing you cannot control."
+    }
+  },
+  {
+    "id": "jnana-01",
+    "path": "jnana",
+    "number": 1,
+    "verse": "2.13",
+    "sanskrit": "धीरस्तत्र न मुह्यति",
+    "message": {
+      "hi": "शरीर बदलता है, भीतर वाला नहीं।",
+      "en": "The body changes; the one within does not."
+    },
+    "practice": {
+      "hi": "अपनी बचपन की एक फ़ोटो देखें और सोचें: क्या है जो नहीं बदला?",
+      "en": "Look at a childhood photo and ask: what has not changed?"
+    }
+  },
+  {
+    "id": "jnana-02",
+    "path": "jnana",
+    "number": 2,
+    "verse": "2.20",
+    "sanskrit": "न हन्यते हन्यमाने शरीरे",
+    "message": {
+      "hi": "आत्मा न जन्म लेती है, न मरती है।",
+      "en": "The self is never born and never dies."
+    },
+    "practice": {
+      "hi": "जिसे खोया है, उसकी एक अच्छी याद आज किसी से बाँटें।",
+      "en": "Share one good memory of someone you have lost."
+    }
+  },
+  {
+    "id": "jnana-03",
+    "path": "jnana",
+    "number": 3,
+    "verse": "2.23",
+    "sanskrit": "नैनं छिन्दन्ति शस्त्राणि",
+    "message": {
+      "hi": "आत्मा को न शस्त्र काट सकते हैं, न आग जला सकती है।",
+      "en": "No weapon can cut the self and no fire can burn it."
+    },
+    "practice": {
+      "hi": "याद करें कि आप किस मुश्किल से पहले भी निकल चुके हैं।",
+      "en": "Recall one hard time you have already come through."
+    }
+  },
+  {
+    "id": "jnana-04",
+    "path": "jnana",
+    "number": 4,
+    "verse": "4.34",
+    "sanskrit": "परिप्रश्नेन सेवया",
+    "message": {
+      "hi": "विनम्र होकर पूछो, जानने वाले तुम्हें राह दिखाएँगे।",
+      "en": "Ask with humility, and those who know will show the way."
+    },
+    "practice": {
+      "hi": "जो नहीं समझ आता, वह आज किसी जानकार से पूछें।",
+      "en": "Ask someone who knows about a thing you do not understand."
+    }
+  },
+  {
+    "id": "jnana-05",
+    "path": "jnana",
+    "number": 5,
+    "verse": "4.38",
+    "sanskrit": "न हि ज्ञानेन सदृशं पवित्रम्",
+    "message": {
+      "hi": "ज्ञान जैसा पवित्र करने वाला कुछ नहीं।",
+      "en": "Nothing purifies like knowledge."
+    },
+    "practice": {
+      "hi": "आज दस मिनट कुछ अच्छा पढ़ें।",
+      "en": "Read something worthwhile for ten minutes today."
+    }
+  },
+  {
+    "id": "jnana-06",
+    "path": "jnana",
+    "number": 6,
+    "verse": "4.39",
+    "sanskrit": "श्रद्धावाँल्लभते ज्ञानम्",
+    "message": {
+      "hi": "श्रद्धा रखने वाला ज्ञान पाता है, और ज्ञान से शांति।",
+      "en": "Faith leads to knowledge, and knowledge to peace."
+    },
+    "practice": {
+      "hi": "जो सीख रहे हैं, उस पर आज अपना भरोसा बनाए रखें।",
+      "en": "Stay with what you are learning today, and trust it."
+    }
+  },
+  {
+    "id": "jnana-07",
+    "path": "jnana",
+    "number": 7,
+    "verse": "15.7",
+    "sanskrit": "ममैवांशो जीवलोके",
+    "message": {
+      "hi": "हर जीव मेरा ही सनातन अंश है।",
+      "en": "Every living being is an eternal part of me."
+    },
+    "practice": {
+      "hi": "जिनका काम अक्सर अनदेखा रहता है, उन्हें आज धन्यवाद दें।",
+      "en": "Thank someone today whose work usually goes unnoticed."
+    }
+  },
+  {
+    "id": "jnana-08",
+    "path": "jnana",
+    "number": 8,
+    "verse": "10.20",
+    "sanskrit": "अहमात्मा गुडाकेश",
+    "message": {
+      "hi": "मैं हर प्राणी के हृदय में बसी आत्मा हूँ।",
+      "en": "I am the self that lives in the heart of every being."
+    },
+    "practice": {
+      "hi": "आज किसी एक व्यक्ति की बात बिना टोके पूरी सुनें।",
+      "en": "Hear one person out fully today, without interrupting."
+    }
+  },
+  {
+    "id": "jnana-09",
+    "path": "jnana",
+    "number": 9,
+    "verse": "13.29",
+    "sanskrit": "न हिनस्त्यात्मनाऽऽत्मानम्",
+    "message": {
+      "hi": "जो सबमें ईश्वर देखता है, वह खुद को भी चोट नहीं पहुँचाता।",
+      "en": "One who sees God in all does not harm even their own self."
+    },
+    "practice": {
+      "hi": "आज अपने लिए एक कठोर शब्द कम कहें।",
+      "en": "Say one harsh word less to yourself today."
+    }
+  },
+  {
+    "id": "jnana-10",
+    "path": "jnana",
+    "number": 10,
+    "verse": "15.15",
+    "sanskrit": "सर्वस्य चाहं हृदि सन्निविष्टः",
+    "message": {
+      "hi": "मैं सबके हृदय में बसा हूँ।",
+      "en": "I am seated in the heart of everyone."
+    },
+    "practice": {
+      "hi": "आँखें बंद करके एक मिनट अपने भीतर की शांति सुनें।",
+      "en": "Close your eyes for a minute and listen to the quiet within."
+    }
+  },
+  {
+    "id": "jnana-11",
+    "path": "jnana",
+    "number": 11,
+    "verse": "16.21",
+    "sanskrit": "कामः क्रोधस्तथा लोभः",
+    "message": {
+      "hi": "काम, क्रोध और लोभ, इन तीनों को छोड़ दो।",
+      "en": "Desire, anger and greed: let go of all three."
+    },
+    "practice": {
+      "hi": "इन तीनों में से आज कौन सबसे पास आया, उसे पहचानें।",
+      "en": "Notice which of the three came closest to you today."
+    }
+  },
+  {
+    "id": "jnana-12",
+    "path": "jnana",
+    "number": 12,
+    "verse": "18.37",
+    "sanskrit": "परिणामेऽमृतोपमम्",
+    "message": {
+      "hi": "जो शुरू में कड़वा लगे, उसका अंत अमृत हो सकता है।",
+      "en": "What feels bitter at first can end like nectar."
+    },
+    "practice": {
+      "hi": "जो कठिन है पर अच्छा है, उसे आज थोड़ा-सा करें।",
+      "en": "Do a little of something hard but good for you today."
+    }
+  },
+  {
+    "id": "jnana-13",
+    "path": "jnana",
+    "number": 13,
+    "verse": "18.63",
+    "sanskrit": "यथेच्छसि तथा कुरु",
+    "message": {
+      "hi": "पूरा विचार करो, फिर जैसा चाहो वैसा करो।",
+      "en": "Think it over fully, then do as you choose."
+    },
+    "practice": {
+      "hi": "एक अटके हुए फैसले के दोनों पक्ष आज कागज़ पर लिखें।",
+      "en": "Write down both sides of a decision you are stuck on."
+    }
+  },
+  {
+    "id": "dhyana-01",
+    "path": "dhyana",
+    "number": 1,
+    "verse": "2.14",
+    "sanskrit": "आगमापायिनोऽनित्याः",
+    "message": {
+      "hi": "सुख-दुख आते-जाते रहते हैं, धैर्य से सहो।",
+      "en": "Joy and sorrow come and go; bear them with patience."
+    },
+    "practice": {
+      "hi": "जो आज भारी लग रहा है, उससे कहें: यह भी बीत जाएगा।",
+      "en": "Tell what feels heavy today: this too will pass."
+    }
+  },
+  {
+    "id": "dhyana-02",
+    "path": "dhyana",
+    "number": 2,
+    "verse": "2.56",
+    "sanskrit": "दुःखेष्वनुद्विग्नमनाः",
+    "message": {
+      "hi": "दुख में न घबराना और सुख में न बहना ही स्थिर मन है।",
+      "en": "A steady mind does not shake in sorrow or crave in joy."
+    },
+    "practice": {
+      "hi": "अगली प्रतिक्रिया देने से पहले तीन गहरी साँसें लें।",
+      "en": "Take three deep breaths before you next react."
+    }
+  },
+  {
+    "id": "dhyana-03",
+    "path": "dhyana",
+    "number": 3,
+    "verse": "2.58",
+    "sanskrit": "कूर्मोऽङ्गानीव सर्वशः",
+    "message": {
+      "hi": "कछुए की तरह इंद्रियों को भीतर समेटना सीखो।",
+      "en": "Learn to draw the senses in, as a tortoise draws in its limbs."
+    },
+    "practice": {
+      "hi": "आज आधा घंटा फ़ोन से दूर रहें।",
+      "en": "Stay away from your phone for half an hour today."
+    }
+  },
+  {
+    "id": "dhyana-04",
+    "path": "dhyana",
+    "number": 4,
+    "verse": "2.64",
+    "sanskrit": "प्रसादमधिगच्छति",
+    "message": {
+      "hi": "राग और द्वेष से मुक्त मन प्रसन्न रहता है।",
+      "en": "A mind free of craving and aversion finds clarity."
+    },
+    "practice": {
+      "hi": "आज एक चीज़ को अच्छा या बुरा कहे बिना बस देखें।",
+      "en": "Look at one thing today without calling it good or bad."
+    }
+  },
+  {
+    "id": "dhyana-05",
+    "path": "dhyana",
+    "number": 5,
+    "verse": "2.70",
+    "sanskrit": "स शान्तिमाप्नोति",
+    "message": {
+      "hi": "समुद्र की तरह भरे रहो, शांत रहो।",
+      "en": "Be like the ocean: always being filled, always calm."
+    },
+    "practice": {
+      "hi": "आज कोई एक इच्छा उठे तो उसे बिना पूरा किए जाने दें।",
+      "en": "Let one passing desire go by today without acting on it."
+    }
+  },
+  {
+    "id": "dhyana-06",
+    "path": "dhyana",
+    "number": 6,
+    "verse": "5.29",
+    "sanskrit": "सुहृदं सर्वभूतानाम्",
+    "message": {
+      "hi": "मैं सबका मित्र हूँ, यह जानकर शांति पाओ।",
+      "en": "Know me as the friend of every being and find peace."
+    },
+    "practice": {
+      "hi": "अकेला लगे तो आज किसी अपने को फ़ोन करें।",
+      "en": "If you feel alone today, call someone close to you."
+    }
+  },
+  {
+    "id": "dhyana-07",
+    "path": "dhyana",
+    "number": 7,
+    "verse": "6.5",
+    "sanskrit": "उद्धरेदात्मनाऽऽत्मानम्",
+    "message": {
+      "hi": "खुद को खुद ही ऊपर उठाओ, तुम ही अपने मित्र हो।",
+      "en": "Lift yourself up; you are your own friend."
+    },
+    "practice": {
+      "hi": "आज खुद से वैसे बात करें जैसे अच्छे मित्र से करते हैं।",
+      "en": "Talk to yourself today as you would to a good friend."
+    }
+  },
+  {
+    "id": "dhyana-08",
+    "path": "dhyana",
+    "number": 8,
+    "verse": "6.17",
+    "sanskrit": "युक्ताहारविहारस्य",
+    "message": {
+      "hi": "खाना, सोना और काम, सब में संतुलन रखो।",
+      "en": "Keep a balance in food, sleep and work."
+    },
+    "practice": {
+      "hi": "आज सोने का समय तय करें और उसी समय सोएँ।",
+      "en": "Choose a bedtime today and keep it."
+    }
+  },
+  {
+    "id": "dhyana-09",
+    "path": "dhyana",
+    "number": 9,
+    "verse": "6.19",
+    "sanskrit": "यथा दीपो निवातस्थः",
+    "message": {
+      "hi": "साधा हुआ मन बिना हवा के दीये जैसा स्थिर होता है।",
+      "en": "A trained mind is steady, like a lamp where no wind blows."
+    },
+    "practice": {
+      "hi": "दो मिनट एक दीये या साँस पर ध्यान टिकाएँ।",
+      "en": "Rest your attention on a flame or your breath for two minutes."
+    }
+  },
+  {
+    "id": "dhyana-10",
+    "path": "dhyana",
+    "number": 10,
+    "verse": "6.26",
+    "sanskrit": "यतो यतो निश्चरति",
+    "message": {
+      "hi": "मन जहाँ भी भटके, उसे धीरे से वापस ले आओ।",
+      "en": "Wherever the mind wanders, bring it gently back."
+    },
+    "practice": {
+      "hi": "ध्यान भटके तो खुद को डाँटें नहीं, बस लौट आएँ।",
+      "en": "When your attention drifts, do not scold yourself; just return."
+    }
+  },
+  {
+    "id": "dhyana-11",
+    "path": "dhyana",
+    "number": 11,
+    "verse": "6.32",
+    "sanskrit": "आत्मौपम्येन सर्वत्र",
+    "message": {
+      "hi": "दूसरे के सुख-दुख को अपने जैसा समझो।",
+      "en": "Feel another's joy and sorrow as your own."
+    },
+    "practice": {
+      "hi": "आज किसी से पूछें कि वे सच में कैसे हैं।",
+      "en": "Ask someone today how they really are."
+    }
+  },
+  {
+    "id": "dhyana-12",
+    "path": "dhyana",
+    "number": 12,
+    "verse": "6.35",
+    "sanskrit": "अभ्यासेन तु कौन्तेय",
+    "message": {
+      "hi": "चंचल मन भी अभ्यास से वश में आता है।",
+      "en": "Even a restless mind can be trained with practice."
+    },
+    "practice": {
+      "hi": "रोज़ एक ही समय पर पाँच मिनट शांत बैठना शुरू करें।",
+      "en": "Start sitting quietly for five minutes at the same time each day."
+    }
+  },
+  {
+    "id": "dhyana-13",
+    "path": "dhyana",
+    "number": 13,
+    "verse": "17.16",
+    "sanskrit": "मनःप्रसादः सौम्यत्वम्",
+    "message": {
+      "hi": "प्रसन्न मन, नरम स्वभाव और मौन, यही मन का तप है।",
+      "en": "A calm mind, gentleness and silence are the mind's discipline."
+    },
+    "practice": {
+      "hi": "आज दस मिनट मौन रहें।",
+      "en": "Keep silence for ten minutes today."
+    }
+  }
+]

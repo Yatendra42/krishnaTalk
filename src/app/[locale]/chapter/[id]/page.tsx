@@ -9,6 +9,7 @@ import { VerseCard } from '@/app/components/VerseCard';
 import { ChapterSidebar } from '@/app/components/ChapterSidebar';
 import { SidebarWrapper } from '@/app/components/SidebarWrapper';
 import { VerseNavigator } from '@/app/components/VerseNavigator';
+import { ChapterQuiz } from '@/app/components/ChapterQuiz';
 import { AudioProvider } from '@/contexts/AudioContext';
 
 interface PageProps {
@@ -85,6 +86,8 @@ export default async function ChapterPage({ params }: PageProps) {
                     </button>
                   </div>
                 )}
+
+                <ChapterQuiz chapter={chapter.number} nextTitle={allChapters[chapter.number]?.title} />
               </div>
             </div>
 

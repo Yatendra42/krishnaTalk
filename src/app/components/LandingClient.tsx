@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { VideoPlayer } from '@/app/components/VideoPlayer';
 import { Volume2, VolumeX, BookOpen, Library, ScrollText, Headphones, Users, ChevronRight } from 'lucide-react';
+import { TodayPractice } from '@/app/components/TodayPractice';
 import '@/styles/components/landing.scss';
 
 interface LandingClientProps {
@@ -65,6 +66,8 @@ export function LandingClient({ chapters }: LandingClientProps) {
 
                 </div>
             </section>
+
+            <TodayPractice />
 
             {/* Companion */}
             <section className="landing-companion">

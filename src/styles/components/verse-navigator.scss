@@ -77,6 +77,12 @@
       box-shadow: $shadow-sm;
     }
 
+    &--read {
+      background: $color-primary-lighter;
+      border-color: $color-primary-lighter;
+      color: $color-primary-text;
+    }
+
     &--active {
       background: $color-primary;
       color: white;

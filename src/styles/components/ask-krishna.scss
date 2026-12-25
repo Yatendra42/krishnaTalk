@@ -1,0 +1,440 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+// Pair of the orange "Chapters" button: same shape, on the other corner on phones
+.ask-toggle {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 50px;
+  border: 2px solid $color-primary;
+  background: $color-background;
+  color: $color-primary-text;
+  font-weight: $font-weight-semibold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  @include smooth-transition(background);
+
+  &:hover {
+    background: $color-primary-light;
+  }
+
+  @include focus-visible;
+
+  @include mobile {
+    right: auto;
+    left: 24px;
+
+    &--compact {
+      width: 48px;
+      padding: 0;
+      justify-content: center;
+
+      span {
+        @include visually-hidden;
+      }
+    }
+  }
+}
+
+.ask-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: $z-modal;
+  display: flex;
+  flex-direction: column;
+  width: 416px;
+  height: min(680px, calc(100dvh - 48px));
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  animation: ask-open $transition-slow ease-out;
+
+  @include mobile {
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    border: none;
+    border-radius: 0;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    padding: $spacing-sm $spacing-sm $spacing-sm $spacing-lg;
+    border-bottom: 1px solid $color-border;
+
+    h2 {
+      font-size: 20px;
+      font-weight: $font-weight-semibold;
+    }
+  }
+
+  &__tag {
+    padding: 4px 12px;
+    border-radius: $radius-sm;
+    background: $color-primary-light;
+    color: $color-primary-text;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__close {
+    @include button-reset;
+    @include flex-center;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    color: $color-muted;
+
+    &:hover {
+      color: $color-primary;
+    }
+
+    @include focus-visible;
+  }
+}
+
+@keyframes ask-open {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+// Set like the Gita itself: a question, then the answer in verses
+.ask-talk {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+
+  &__log {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: $spacing-lg;
+  }
+
+  &__hello {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    line-height: 1.3;
+  }
+
+  &__note {
+    margin-top: $spacing-lg;
+    font-size: $font-size-sm;
+    color: $color-soft-text;
+  }
+
+  &__turn {
+    margin-top: $spacing-xl;
+    padding-top: $spacing-lg;
+    border-top: 1px solid $color-border;
+
+    &:last-child:not(:nth-child(2)) {
+      min-height: 100%;
+    }
+  }
+
+  &__question {
+    font-size: 20px;
+    font-weight: $font-weight-semibold;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+
+    small {
+      display: block;
+      margin-bottom: $spacing-xs;
+      font-size: $font-size-sm;
+      font-weight: $font-weight-medium;
+      color: $color-soft-text;
+    }
+  }
+
+  &__answer {
+    display: grid;
+    gap: $spacing-md;
+    margin-top: $spacing-md;
+    line-height: 1.7;
+  }
+
+  &__waiting {
+    color: $color-soft-text;
+    animation: ask-wait 1s ease-in-out infinite alternate;
+  }
+
+  &__step strong {
+    display: block;
+    color: $color-primary-text;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__text-button {
+    @include button-reset;
+    min-height: 44px;
+    color: $color-primary-text;
+    font-weight: $font-weight-medium;
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    @include focus-visible;
+  }
+
+  &__form {
+    display: grid;
+    grid-template-columns: 1fr 48px;
+    gap: $spacing-sm;
+    padding: $spacing-md $spacing-lg;
+    border-top: 1px solid $color-border;
+
+    textarea {
+      min-height: 48px;
+      max-height: 128px;
+      padding: 11px $spacing-md;
+      resize: none;
+      field-sizing: content;
+      line-height: 1.5;
+      color: $color-foreground;
+      background: $color-background;
+      border: 1px solid $color-muted;
+      border-radius: $radius-md;
+
+      &:focus {
+        outline: none;
+        border-color: $color-primary;
+        box-shadow: 0 0 0 3px rgba($color-primary, 0.2);
+      }
+
+      &::placeholder {
+        color: $color-muted;
+      }
+    }
+
+    button {
+      @include flex-center;
+      height: 48px;
+      border-radius: $radius-md;
+      background: $color-primary;
+      color: white;
+      @include smooth-transition(background);
+
+      &:hover {
+        background: $color-primary-dark;
+      }
+
+      &:disabled {
+        cursor: default;
+        background: $color-border;
+        color: $color-muted;
+      }
+
+      @include focus-visible;
+    }
+
+    p {
+      grid-column: 1 / -1;
+      font-size: $font-size-sm;
+      color: $color-soft-text;
+    }
+  }
+}
+
+@keyframes ask-wait {
+  from {
+    opacity: 0.4;
+  }
+}
+
+// A verse in the answer, set apart like the text blocks of a verse card
+.ask-verse {
+  padding: $spacing-md 20px;
+  border-radius: $radius-md;
+  background: $color-muted-background;
+
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $spacing-xs 12px;
+    margin-top: $spacing-sm;
+  }
+
+  cite {
+    font-size: $font-size-sm;
+    font-style: normal;
+    color: $color-soft-text;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 32px;
+    padding: 0 $spacing-sm 0 12px;
+    border-radius: $radius-sm;
+    background: $color-primary-lighter;
+    color: $color-primary-text;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    @include smooth-transition(background);
+
+    &:hover {
+      background: #fed7aa;
+    }
+
+    @include focus-visible;
+  }
+}
+
+.ask-suggestions {
+  margin-top: $spacing-md;
+  border-top: 1px solid $color-border;
+
+  button {
+    @include button-reset;
+    width: 100%;
+    min-height: 44px;
+    padding: $spacing-sm 0;
+    border-bottom: 1px solid $color-border;
+    text-align: left;
+    line-height: 1.5;
+    color: $color-primary-text;
+    font-weight: $font-weight-medium;
+
+    &:hover {
+      background: $color-primary-light;
+    }
+
+    @include focus-visible;
+  }
+
+  .ask-talk__answer & {
+    margin-top: 0;
+  }
+}
+
+.ask-care {
+  display: grid;
+  gap: $spacing-md;
+
+  &__call {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    min-height: 56px;
+    padding: $spacing-sm $spacing-md;
+    border-radius: $radius-lg;
+    background: #15803d;
+    color: white;
+    font-weight: $font-weight-semibold;
+
+    small {
+      display: block;
+      font-size: $font-size-md;
+      font-weight: $font-weight-normal;
+    }
+
+    &--plain {
+      background: $color-background;
+      color: $color-foreground;
+      border: 1px solid $color-muted;
+    }
+
+    @include focus-visible;
+  }
+}
+
+// Full page
+.ask-page {
+  .ask-talk {
+    height: min(720px, 78dvh);
+
+    @include mobile {
+      margin: 0 10px;
+    }
+
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    overflow: hidden;
+
+    &__log {
+      padding: $spacing-xl;
+
+      @include mobile {
+        padding: $spacing-lg $spacing-md;
+      }
+    }
+
+    &__form {
+      padding: $spacing-md $spacing-xl;
+
+      @include mobile {
+        padding: $spacing-md;
+      }
+    }
+
+    &__answer {
+      max-width: 640px;
+    }
+  }
+
+  &__topics {
+    @include mobile {
+      margin-top: $spacing-lg;
+      padding: 0 $spacing-md;
+    }
+
+    h2 {
+      font-size: $font-size-md;
+      font-weight: $font-weight-semibold;
+      margin-bottom: $spacing-sm;
+    }
+
+    ul {
+      max-height: min(684px, calc(78dvh - 36px));
+      overflow-y: auto;
+      border-top: 1px solid $color-border;
+
+      @include mobile {
+        max-height: none;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: $spacing-md;
+      }
+    }
+
+    button {
+      @include button-reset;
+      width: 100%;
+      min-height: 44px;
+      padding: $spacing-sm;
+      border-bottom: 1px solid $color-border;
+      text-align: left;
+      font-size: $font-size-lg;
+
+      &:hover {
+        background: $color-primary-light;
+        color: $color-primary-text;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-primary;
+        outline-offset: -2px;
+      }
+    }
+  }
+}

@@ -3,12 +3,15 @@
 import { Share2, Bookmark, Copy, Check } from 'lucide-react';
 import { useState } from 'react';
 import type { Verse } from '@/services/dataService';
+import { useGitaLocale } from '@/hooks/useGitaLocale';
+import { MarkRead } from './ReadingProgress';
 
 interface VerseActionsProps {
   verse: Verse;
 }
 
 export function VerseActions({ verse }: VerseActionsProps) {
+  const { t } = useGitaLocale();
   const [copied, setCopied] = useState(false);
   const [bookmarked, setBookmarked] = useState(false);
 
@@ -56,7 +59,7 @@ export function VerseActions({ verse }: VerseActionsProps) {
         aria-label="Share verse"
         style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
       >
-        <Share2 size={16} /> Share Verse
+        <Share2 size={16} /> {t('verse.share')}
       </button>
       
       <button 
@@ -66,7 +69,7 @@ export function VerseActions({ verse }: VerseActionsProps) {
         style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
       >
         <Bookmark size={16} fill={bookmarked ? "currentColor" : "none"} /> 
-        {bookmarked ? 'Saved' : 'Bookmark'}
+        {t(bookmarked ? 'verse.saved' : 'verse.bookmark')}
       </button>
       
       <button 
@@ -76,8 +79,10 @@ export function VerseActions({ verse }: VerseActionsProps) {
         style={{ display: 'flex', alignItems: 'center', gap: '8px' }}
       >
         {copied ? <Check size={16} /> : <Copy size={16} />}
-        {copied ? 'Copied!' : 'Copy Text'}
+        {t(copied ? 'verse.copied' : 'verse.copy')}
       </button>
+
+      <MarkRead verse={verse.number} />
     </div>
   );
 }
